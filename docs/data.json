@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04 19:56",
-  "analysis_date": "2026-12-04",
+  "generated_at": "2026-12-05 12:21",
+  "analysis_date": "2026-12-05",
   "project_overview": {
     "project_name": "경제 뉴스 브리프",
     "purpose": "국내외 경제·증시·금리·부동산·기업 뉴스를 자동 수집·분석하여 투자 판단에 참고할 수 있는 일일 브리프를 제공하는 시스템",
@@ -13,14 +13,14 @@
     "final_deliverable": "Economic_News 홈페이지용 data.json"
   },
   "brief": {
-    "총평": "연준의 금리 인상 확실시와 코스피 5%대 급락이 겹치며 시장 변동성이 극도로 확대된 하루였습니다.",
-    "국내거시경제": "코스피 5% 폭락 충격으로 원·달러 환율이 장 막판 급반등하며 외국인 자금 이탈 우려가 커지고 있습니다.",
-    "글로벌경제": "미 연준의 금리 인상 확실시 및 고용보고서 발표를 앞둔 사이버 보안 리스크로 미국 주요 지수 선물이 하락세를 보이고 있습니다.",
-    "증시금리": "통화 긴축 기조와 오픈AI 매출 정체 우려로 인한 반도체주 매물 폭탄이 증시 전반에 강한 하방 압력으로 작용하고 있습니다.",
-    "부동산정책": "산업부가 내년 예산을 역대 최대인 13.4조 원으로 편성해 반도체·제조AI·지방투자에 집중하며 정책 수혜가 기대됩니다.",
-    "기업산업": "AI 산업 성장성 의구심으로 대형 반도체주가 타격을 입었으나, 정부의 대규모 예산 지원이 새로운 성장 동력이 될 전망입니다.",
-    "오늘의투자시사점": "금리 인상 우려와 국내외 증시 급락세에 대응하여 리스크 관리를 최우선으로 하되, 정부 정책 수혜가 예상되는 미래 산업을 중심으로 선별적 접근이 필요합니다.",
-    "오늘의한줄": "금리 인상과 반도체 매물 폭탄이 겹친 국내외 증시의 하방 압력 속에서 철저한 리스크 관리가 요구됩니다."
+    "총평": "엔비디아 급락 및 오픈AI 쇼크로 국내외 반도체 및 기술주가 큰 타격을 입었으나, OECD의 성장률 상향과 반도체 수출 호조에 따른 원화 강세 등 긍정적 거시 요인이 혼재된 하루입니다.",
+    "국내거시경제": "OECD가 한국의 올해 경제성장률을 3.8%, 내년을 3.1%로 상향 조정했으며, 반도체 수출 호조로 원/달러 환율이 1320원대로 하락 안정세를 보이고 있습니다.",
+    "글로벌경제": "미국 기술주 약세와 부진한 고용 지표가 겹치며 글로벌 증시가 하락했고, 향후 트럼프 관세 정책에 따른 인플레이션 재발 및 연준 금리 경로 불확실성이 리스크로 작용하고 있습니다.",
+    "증시금리": "엔비디아 8% 급락 여파로 국내 대형 반도체주(삼성전자, SK하이닉스)가 급락하며 외국인 수급 이탈 및 투자 심리가 급랭했습니다.",
+    "부동산정책": "관련 뉴스 없음",
+    "기업산업": "AI 성장 둔화 우려와 오픈AI 관련 악재가 글로벌 기술주 전반의 투자 심리를 위축시키며 반도체 업종 중심의 단기 변동성이 확대되었습니다.",
+    "오늘의투자시사점": "AI 및 반도체 섹터의 단기 모멘텀 둔화와 글로벌 기술주 조정을 주의하되, 거시경제 지표 및 수출 호조에 따른 섹터별 차별화 대응이 필요합니다.",
+    "오늘의한줄": "AI 쇼크와 기술주 약세가 국내 증시를 강타한 가운데, 거시경제 지표와 환율 흐름을 주시하며 변동성 관리에 집중해야 합니다."
   },
   "top_news": [
     {
@@ -28,36 +28,36 @@
       "region": "해외",
       "classification": "해외",
       "source": "Google News Global",
-      "title": "연준 다음 주 금리 인상 확실시, 주식 시장에 미칠 영향은 (부정적)",
-      "display_title": "연준 다음 주 금리 인상 확실시, 주식 시장에 미칠 영향은 (부정적)",
-      "original_title": "The Federal Reserve Looks Certain to Hike Interest Rates Next Week, and Here's What It Means for the Stock Market (Hint: It's Not Good News) - The Motley Fool",
+      "title": "엔비디아 8% 급락, 트레이더들의 AI 성장 전망 의구심 반영",
+      "display_title": "엔비디아 8% 급락, 트레이더들의 AI 성장 전망 의구심 반영",
+      "original_title": "Nasdaq Index: Nvidia Slides 8% as Traders Question AI Growth Outlook - FXEmpire",
       "summary": [
-        "미 연준의 다음 주 금리 인상 전망이 확실시되고 있음",
-        "통화 긴축 기조가 주식 시장의 반등세를 시험하는 국면임",
-        "증시 전반에 추가적인 하방 압력으로 작용할 가능성이 큼"
+        "엔비디아 주가가 AI 성장 둔화 우려로 8% 급락함",
+        "투자자들 사이에서 인공지능(AI) 산업의 고속 성장 지속성에 대한 의문 제기",
+        "글로벌 기술주 전반에 대한 투자 심리 위축 초래"
       ],
-      "summary_text": "미 연준의 다음 주 금리 인상 전망이 확실시되고 있음 통화 긴축 기조가 주식 시장의 반등세를 시험하는 국면임 증시 전반에 추가적인 하방 압력으로 작용할 가능성이 큼",
-      "description": "미 연방준비제도(Fed)의 다음 주 금리 인상이 확실시되면서 주식 시장에 미칠 파장에 대한 우려가 커지고 있습니다.",
+      "summary_text": "엔비디아 주가가 AI 성장 둔화 우려로 8% 급락함 투자자들 사이에서 인공지능(AI) 산업의 고속 성장 지속성에 대한 의문 제기 글로벌 기술주 전반에 대한 투자 심리 위축 초래",
+      "description": "AI 성장성에 대한 의구심이 대두되면서 엔비디아 주가가 8% 급락하고 나스닥 지수에도 하방 압력을 가했습니다.",
       "category": "증시·금리",
       "importance": 9,
       "market_impact": "부정",
-      "related_sector": "금융·증시",
+      "related_sector": "반도체·AI",
       "related_stocks": [
-        "네이버",
-        "카카오",
-        "삼성전자"
+        "엔비디아",
+        "삼성전자",
+        "SK하이닉스"
       ],
       "investment_view": "주의",
-      "investment_reason": "금리 인상 기조는 글로벌 증시의 밸류에이션 부담을 높이고 투자 심리를 위축시키기 때문입니다.",
-      "key_signal": "연준의 금리 결정 및 관련 통화 정책 성명 발표 주목",
+      "investment_reason": "글로벌 AI 대장주의 급락은 국내 반도체 및 AI 관련주에 직접적인 투자 심리 악영향을 주기 때문입니다.",
+      "key_signal": "엔비디아의 추가 하락 여부와 미국 대형 기술주들의 지지선 방어 여부를 확인해야 합니다.",
       "keywords": [
-        "연준",
-        "금리인상",
-        "증시",
-        "통화정책"
+        "엔비디아",
+        "AI성장",
+        "나스닥",
+        "기술주하락"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLWlpTGNTbjAtMjNrdFI1Q1JaY1FYdTc3QmRZVzdGekh0ckZQY0lFdFJ2cU13N0tydWh3M2xSTEUwNWlvMjROYTJCc0I4RWNYXzhqdURuZ1ZwOV80RHN5eHFLdmRlMTNxaFhCZTBJTzRPWWp3N3Q4YWl3QkpIRXhtcnpGcFNoSnhvLWRTcTE2QzBDczcwNE9zWFBMMWJsX08zM1Vob01Fc3duaHNYZlFaWkdFLVJ0V19WaWpPbWV4bGp4U1k?oc=5",
-      "published": "2026-12-04 18:27",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT3pqVkxLNVRuZFVUdE02U2FqYmNCMmc5V0UwVEx5Smw3QTFqWndtXzBfblhRdHJ4ZUt5UVc3TzZObzZmcXVoSkVyX3lGTmNJYWlKOVBjbFZlRElRSVIyNE9oUFhRUncyRDc1NlIzR3VaYUNnUGtJREdJUUJ1Z1RaYlFBREkxY2sxYTVhbHM4MmdYa0lyeXlFZ3ZLS0swdnZwTmhvZ2pjUHUxY2ExaXh6WHZwdE4yQnRQ?oc=5",
+      "published": "2026-12-05 11:42",
       "quality": {
         "title_status": "번역완료",
         "summary_status": "AI요약",
@@ -69,16 +69,16 @@
       "region": "국내",
       "classification": "국내",
       "source": "Google News Korea",
-      "title": "코스피 5.01% 급락…오픈AI 매출 정체 우려에 반도체주 매물 폭탄",
-      "display_title": "코스피 5.01% 급락…오픈AI 매출 정체 우려에 반도체주 매물 폭탄",
-      "original_title": "[증시 레이더] 코스피 5.01% 급락⋯오픈AI 매출 정체 우려에 반도체주 매물 - 포커스온경제",
+      "title": "삼전·닉스 덮친 '오픈AI 쇼크'…반등 하루 만에 무너진 국내 증시",
+      "display_title": "삼전·닉스 덮친 '오픈AI 쇼크'…반등 하루 만에 무너진 국내 증시",
+      "original_title": "6거래일 반등 하루 만에 무너졌다…삼전닉스 덮친 ‘오픈AI 쇼크’ [주간 증시해설서] - 더스쿠프",
       "summary": [
-        "코스피가 오픈AI 매출 정체 우려 등으로 5.01% 급락함",
-        "AI 산업 성장성에 대한 의구심이 반도체주 매물 폭탄으로 이어짐",
-        "국내 대형 반도체주들의 주가 타격이 불가피한 상황"
+        "글로벌 AI 및 반도체 관련 악재로 국내 대형 반도체주 급락",
+        "상승세를 타던 국내 증시가 단 하루 만에 하락 반전",
+        "외국인 수급 이탈 및 투자 심리 급랭 현상 발생"
       ],
-      "summary_text": "코스피가 오픈AI 매출 정체 우려 등으로 5.01% 급락함 AI 산업 성장성에 대한 의구심이 반도체주 매물 폭탄으로 이어짐 국내 대형 반도체주들의 주가 타격이 불가피한 상황",
-      "description": "오픈AI의 매출 정체 우려와 글로벌 기술주 부진의 영향으로 코스피가 5% 이상 급락하며 반도체주를 중심으로 대규모 매물이 출회되었습니다.",
+      "summary_text": "글로벌 AI 및 반도체 관련 악재로 국내 대형 반도체주 급락 상승세를 타던 국내 증시가 단 하루 만에 하락 반전 외국인 수급 이탈 및 투자 심리 급랭 현상 발생",
+      "description": "오픈AI 관련 악재와 글로벌 기술주 충격 여파로 삼성전자와 SK하이닉스 등 국내 반도체 주가가 급락하며 6거래일 만의 반등이 하루 만에 무너졌습니다.",
       "category": "증시·금리",
       "importance": 9,
       "market_impact": "부정",
@@ -88,16 +88,16 @@
         "SK하이닉스"
       ],
       "investment_view": "주의",
-      "investment_reason": "AI 관련 모멘텀 둔화 우려는 국내 핵심 반도체 수출주의 단기 실적 및 주가에 직접적인 타격을 주기 때문입니다.",
-      "key_signal": "글로벌 AI 관련주 주가 흐름 및 국내 반도체 수급",
+      "investment_reason": "국내 증시 시총 상위인 반도체 투톱의 하락은 지수 전체의 하방 압력을 키우기 때문입니다.",
+      "key_signal": "삼성전자와 SK하이닉스의 지지선 구축 여부와 외국인 순매도 규모를 체크해야 합니다.",
       "keywords": [
-        "코스피",
+        "삼성전자",
+        "SK하이닉스",
         "오픈AI",
-        "반도체주",
-        "급락"
+        "반도체주가"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52VldVU2hBcnlIano1RlVCLVZoc0ZGbmJ3NGxvbmxpN1ZjVFJweV9HQ0F0cWZja0w2OVI5cnJMbkxzME9PM3VpemFIY1hpeFg1ZTRCTFctWmRNQi16YmV3?oc=5",
-      "published": "2026-12-04 15:54",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FRk9oWHhNbWg1UmN5WlBnUXUwMHhTaFFlaVFxY0JaQk9pcl93azZlN3ZpX3BpX0VKR2hQVHlJak16ejNwTlFqdVVodU9VTy1ta0hnYnVMazRVR0lIVVI5b0ZTczV6Q0xlVzQ0OVFB?oc=5",
+      "published": "2026-12-05 09:54",
       "quality": {
         "title_status": "원문한국어",
         "summary_status": "AI요약",
@@ -106,41 +106,37 @@
     },
     {
       "rank": 3,
-      "region": "해외",
-      "classification": "해외",
-      "source": "Google News Global",
-      "title": "미 연준 금리 전망, 미국 증시 반등세 시험대에 오르다",
-      "display_title": "미 연준 금리 전망, 미국 증시 반등세 시험대에 오르다",
-      "original_title": "Fed interest rate outlook set to test US stock market's rebound - Yahoo Finance",
+      "region": "국내",
+      "classification": "국내",
+      "source": "Google News Korea",
+      "title": "OECD, 한국 경제성장률 올해 3.8%·내년 3.1%로 상향",
+      "display_title": "OECD, 한국 경제성장률 올해 3.8%·내년 3.1%로 상향",
+      "original_title": "OECD, 한국 경제성장률 올해 3.8%·내년 3.1%로 상향 - 패트론타임스",
       "summary": [
-        "연준의 금리 전망이 미국 증시 반등의 최대 시험대로 부상함",
-        "인플레이션과 고용 지표에 따라 통화 정책 불확실성이 지속 중",
-        "증시 변동성이 확대될 위험이 상존함"
+        "OECD가 한국의 올해 및 내년 경제성장률 전망치를 상향 조정함",
+        "대외 경제 환경 개선과 수출 회복세가 긍정적 요인으로 작용",
+        "국내 거시경제 안정성과 기업 실적 개선에 긍정적 신호"
       ],
-      "summary_text": "연준의 금리 전망이 미국 증시 반등의 최대 시험대로 부상함 인플레이션과 고용 지표에 따라 통화 정책 불확실성이 지속 중 증시 변동성이 확대될 위험이 상존함",
-      "description": "연준의 향후 금리 인하 및 인상 경로에 대한 전망이 최근 미국 증시의 반등세를 시험하는 주요 변수로 작용하고 있습니다.",
-      "category": "증시·금리",
+      "summary_text": "OECD가 한국의 올해 및 내년 경제성장률 전망치를 상향 조정함 대외 경제 환경 개선과 수출 회복세가 긍정적 요인으로 작용 국내 거시경제 안정성과 기업 실적 개선에 긍정적 신호",
+      "description": "경제협력개발기구(OECD)가 한국의 올해 경제성장률을 3.8%, 내년 성장률을 3.1%로 각각 상향 조정했습니다.",
+      "category": "국내 거시경제",
       "importance": 8,
-      "market_impact": "중립",
-      "related_sector": "금융·증시",
-      "related_stocks": [
-        "미래에셋증권",
-        "한국금융지주",
-        "NH투자증권"
-      ],
-      "investment_view": "중립",
-      "investment_reason": "금리 경로에 대한 시장의 기대치와 연준의 실제 스탠스 간의 괴리가 변동성을 키우기 때문입니다.",
-      "key_signal": "미국 주요 경제 지표 발표 및 연준 인사 발언 확인",
+      "market_impact": "긍정",
+      "related_sector": "거시경제",
+      "related_stocks": [],
+      "investment_view": "관심",
+      "investment_reason": "국가 경제 성장률 상향은 전반적인 내수 및 기업 실적 개선 기대를 높여 증시에 우호적이기 때문입니다.",
+      "key_signal": "국내 거시경제 지표 개선세가 실제 기업 실적으로 이어지는지 확인해야 합니다.",
       "keywords": [
-        "연준",
-        "금리전망",
-        "미국증시",
-        "변동성"
+        "OECD",
+        "경제성장률",
+        "한국경제",
+        "수출회복"
       ],
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdXkwTzhNWFJHTk0yYzdfbGxndHFoUVlrQkFhZVlzRXQzcTFINVp4c19DM1VtRVNzOFFOYUktbmN6Rk1Ea0trM3N1eWZqNTRsN2kxcmNkdko1R2E4V1RKRVFfTzJZbTEtc1VNdktfMkx6amUxUGRTTm4yQmZsTEtMWjlwcWJPakoydG1yWklubUNCamoyemFLeGlB?oc=5",
-      "published": "2026-12-04 19:01",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9peHYyVXgwbzhEYUF5dkpMLVhET003VVl0b3R4cHZwVGx1VGtYUEc3dVZVSWdGWVNmZTFmamFZQ0NQWldJOWQ5SWtOMHRaMFM2d2xF?oc=5",
+      "published": "2026-12-05 08:08",
       "quality": {
-        "title_status": "번역완료",
+        "title_status": "원문한국어",
         "summary_status": "AI요약",
         "analysis_status": "ai"
       }
@@ -150,36 +146,36 @@
       "region": "해외",
       "classification": "해외",
       "source": "Google News Global",
-      "title": "핵심 고용보고서 앞두고 사이버 보안 리스크 부각 속 다우·S&P500·나스닥 선물 하락",
-      "display_title": "핵심 고용보고서 앞두고 사이버 보안 리스크 부각 속 다우·S&P500·나스닥 선물 하락",
-      "original_title": "Dow, S&P 500, Nasdaq Futures Slip Amid Cybersecurity Risks Ahead Of Key Jobs Report: QQQ, SPY, MU, SNDK In Focus - TradingView",
+      "title": "2027 트럼프 관세 우려: 인플레이션, 연준 금리 및 주식시장 리스크",
+      "display_title": "2027 트럼프 관세 우려: 인플레이션, 연준 금리 및 주식시장 리스크",
+      "original_title": "Trump Tariffs 2027: Inflation, Fed Rates & Stock Risks - www.equiti.com",
       "summary": [
-        "미국 주요 지수 선물이 고용보고서 발표를 앞두고 하락함",
-        "사이버 보안 리스크가 시장의 투자 심리를 냉각시킴",
-        "반도체 및 주요 ETF 종목들의 주가 흐름에 관심 집중"
+        "트럼프 관세 정책이 인플레이션을 재발시킬 수 있다는 우려 제기",
+        "연준의 금리 인하 경로에 제동이 걸릴 가능성 대두",
+        "글로벌 증시 전반의 변동성을 키우는 핵심 리스크 요인으로 작용"
       ],
-      "summary_text": "미국 주요 지수 선물이 고용보고서 발표를 앞두고 하락함 사이버 보안 리스크가 시장의 투자 심리를 냉각시킴 반도체 및 주요 ETF 종목들의 주가 흐름에 관심 집중",
-      "description": "주요 고용 지표 발표를 앞두고 사이버 보안 위험이 대두되면서 미국 주요 지수 선물이 하락세를 보이고 있습니다.",
-      "category": "증시·금리",
+      "summary_text": "트럼프 관세 정책이 인플레이션을 재발시킬 수 있다는 우려 제기 연준의 금리 인하 경로에 제동이 걸릴 가능성 대두 글로벌 증시 전반의 변동성을 키우는 핵심 리스크 요인으로 작용",
+      "description": "트럼프 행정부의 관세 정책이 2027년 인플레이션과 연준의 금리 경로, 그리고 주식시장에 미칠 리스크가 주목받고 있습니다.",
+      "category": "글로벌 경제",
       "importance": 8,
       "market_impact": "부정",
-      "related_sector": "IT·보안",
+      "related_sector": "거시경제·무역",
       "related_stocks": [
         "미래에셋증권",
         "한국금융지주",
         "NH투자증권"
       ],
       "investment_view": "주의",
-      "investment_reason": "고용 지표 발표 전 불확실성과 보안 리스크가 겹치며 단기 하방 압력이 커지고 있기 때문입니다.",
-      "key_signal": "미국 고용보고서 결과 및 주요 기술주 주가 동향",
+      "investment_reason": "보호무역주의와 관세 이슈는 글로벌 교역량 감소와 인플레이션을 유발해 증시에 부담을 줍니다.",
+      "key_signal": "미국의 관세 관련 정책 뉴스와 인플레이션 지표의 변화를 모니터링해야 합니다.",
       "keywords": [
-        "미국선물",
-        "고용보고서",
-        "사이버보안",
-        "증시하락"
+        "트럼프관세",
+        "인플레이션",
+        "연준금리",
+        "주식리스크"
       ],
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPM1RzNG9HeWpOeXJMTTFhQXpHNlNJMjJENzFibTQtZjJtWXZ5WDU3TVR6SUlqSzdoVGdzVWNwRExsOFo0ajBLSHpQX19Bd0xDZlp4NjFxVXR2VV9WbjBBU0tXeHJqd3ZQa1RtSS1JSWxyc19RbUczRE9tbjlYN2xsc0tERWRQMHhZUzJtT3BZTFdKa2ZESkczVjZFWkkzTkV3Nm5EcDc4LTFiTW9OY29UbmU3WmFUMGhjbzJpdy1MX2xJS0lMMm1CUVpHX0tNOHF2TTlCaGd2SXlEVEwxYi1fa1ljZUNSZzA2X0dRNk1TM1FfRkdsTVAtMGNwMA?oc=5",
-      "published": "2026-12-04 13:51",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ3RQTHA1azE5Uk1LWmJtYnpmRlQ0eEJEWnBsS1lYazl2THRsSFdtTVJtT2tGWER6VElya1JFRVhtc0JfZUZhY2VhMUNYaXllTDFEd1gtdkFLWU93X2pqTVM1Wi1BWEltdlY4N1M0ZEoxYzBuTmgtaWp5c3FVZEhnRGM1dEJiNmdLcU9lYjYwRVR2TWpLTFUwQWpZRUp0elJD?oc=5",
+      "published": "2026-12-05 10:57",
       "quality": {
         "title_status": "번역완료",
         "summary_status": "AI요약",
@@ -188,40 +184,41 @@
     },
     {
       "rank": 5,
-      "region": "국내",
-      "classification": "국내",
-      "source": "Google News Korea",
-      "title": "산업부 내년 예산 13.4조 역대 최대…반도체·제조AI·지방투자에 재정 집중",
-      "display_title": "산업부 내년 예산 13.4조 역대 최대…반도체·제조AI·지방투자에 재정 집중",
-      "original_title": "산업부 내년 예산 13.4조 역대 최대…반도체·제조AI·지방투자에 재정 집중 - https://www.thedailyeconomy.kr/",
+      "region": "해외",
+      "classification": "해외",
+      "source": "Google News Global",
+      "title": "기술주 우려와 부진한 고용 지표에 글로벌 증시 하락",
+      "display_title": "기술주 우려와 부진한 고용 지표에 글로벌 증시 하락",
+      "original_title": "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap - Bloomberg.com",
       "summary": [
-        "산업부 내년 예산이 역대 최대 규모인 13.4조 원으로 편성됨",
-        "반도체, 제조 AI, 지방 투자 등 핵심 미래 산업에 재정 집중",
-        "관련 산업의 성장 동력 강화 및 정부 정책 수혜 기대"
+        "기술주 약세와 실망스러운 고용 보고서가 동시에 발표됨",
+        "위험 자산 회피 심리가 확산되며 주요 증시 지수 하락",
+        "매크로 지표와 기업 실적 우려가 복합적으로 작용"
       ],
-      "summary_text": "산업부 내년 예산이 역대 최대 규모인 13.4조 원으로 편성됨 반도체, 제조 AI, 지방 투자 등 핵심 미래 산업에 재정 집중 관련 산업의 성장 동력 강화 및 정부 정책 수혜 기대",
-      "description": "산업통상자원부가 내년 예산을 역대 최대 규모인 13조 4000억 원으로 편성하고 반도체, 제조 AI, 지방 투자 등에 재정을 집중합니다.",
-      "category": "부동산·정책",
+      "summary_text": "기술주 약세와 실망스러운 고용 보고서가 동시에 발표됨 위험 자산 회피 심리가 확산되며 주요 증시 지수 하락 매크로 지표와 기업 실적 우려가 복합적으로 작용",
+      "description": "기술주 중심의 우려와 고용 지표 부진이 겹치면서 글로벌 증시가 하락세를 기록했습니다.",
+      "category": "글로벌 경제",
       "importance": 8,
-      "market_impact": "긍정",
-      "related_sector": "정부정책·반도체",
+      "market_impact": "부정",
+      "related_sector": "글로벌 증시",
       "related_stocks": [
-        "삼성전자",
-        "SK하이닉스"
+        "미래에셋증권",
+        "한국금융지주",
+        "NH투자증권"
       ],
-      "investment_view": "관심",
-      "investment_reason": "정부의 대규모 예산 지원이 반도체 및 AI 관련 기업들의 실질적인 수혜로 이어질 수 있기 때문입니다.",
-      "key_signal": "정부 예산 집행 구체화 및 관련 기업 수혜 여부",
+      "investment_view": "주의",
+      "investment_reason": "대외 매크로 환경 악화는 국내 증시의 외국인 수급에 부정적인 영향을 미치기 때문입니다.",
+      "key_signal": "글로벌 증시의 낙폭 확대 여부와 안전자산 선호 심리 강화 추이를 점검해야 합니다.",
       "keywords": [
-        "산업부",
-        "예산",
-        "반도체",
-        "제조AI"
+        "기술주우려",
+        "고용지표",
+        "증시하락",
+        "매크로"
       ],
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBadWh4eTRSX29GWlpNeUE5ZUlMV0dub2xLeXpPbDFDTVFiQjliUG9QejRhQzROV2VzNUtUU0VQN04wcm16M2laUW1NdU5DTUxVSWMyc25KbHAtWHVaVnc2Nk84aTdLVF9VbXNUMlhYdmI?oc=5",
-      "published": "2026-12-04 17:46",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5",
+      "published": "2026-12-05 06:58",
       "quality": {
-        "title_status": "원문한국어",
+        "title_status": "번역완료",
         "summary_status": "AI요약",
         "analysis_status": "ai"
       }
@@ -231,36 +228,35 @@
       "region": "국내",
       "classification": "국내",
       "source": "Google News Korea",
-      "title": "코스피 5% 폭락에 원화도 출렁…환율 장 막판 급반등",
-      "display_title": "코스피 5% 폭락에 원화도 출렁…환율 장 막판 급반등",
-      "original_title": "코스피 5% 폭락에 원화도 출렁…환율 장 막판 급반등 [김혜란의 FX] - 서울경제",
+      "title": "반도체 수출 호조에 원화값 1320원대…내년 1200원대 전망도",
+      "display_title": "반도체 수출 호조에 원화값 1320원대…내년 1200원대 전망도",
+      "original_title": "반도체가 벌어온 달러에 원화값 1320원대로…내년 1200원대 전망도 - 뉴시스",
       "summary": [
-        "코스피 5%대 폭락 충격으로 원달러 환율 변동성 확대",
-        "장 막판 원화 약세가 심화되며 환율이 급반등함",
-        "외국인 자금 이탈 우려가 환율 상승 압력으로 작용"
+        "반도체 수출 호조로 달러 공급이 늘어나며 원화 가치 상승",
+        "원/달러 환율이 1320원대로 하락 안정세 기록",
+        "내년 추가적인 환율 하락(원화 강세) 전망 제기"
       ],
-      "summary_text": "코스피 5%대 폭락 충격으로 원달러 환율 변동성 확대 장 막판 원화 약세가 심화되며 환율이 급반등함 외국인 자금 이탈 우려가 환율 상승 압력으로 작용",
-      "description": "코스피가 5% 넘게 폭락하면서 원화 가치도 크게 흔들렸으며, 원달러 환율은 장 막판 급반등하는 등 외환시장이 큰 변동성을 보였습니다.",
-      "category": "증시·금리",
+      "summary_text": "반도체 수출 호조로 달러 공급이 늘어나며 원화 가치 상승 원/달러 환율이 1320원대로 하락 안정세 기록 내년 추가적인 환율 하락(원화 강세) 전망 제기",
+      "description": "반도체 수출이 벌어들인 달러 유입에 힘입어 원/달러 환율이 1320원대로 내려앉았으며, 내년에는 1200원대 진입 전망까지 나오고 있습니다.",
+      "category": "국내 거시경제",
       "importance": 8,
-      "market_impact": "부정",
-      "related_sector": "외환·증시",
+      "market_impact": "긍정",
+      "related_sector": "환율·거시경제",
       "related_stocks": [
-        "미래에셋증권",
-        "한국금융지주",
-        "NH투자증권"
+        "삼성전자",
+        "SK하이닉스"
       ],
-      "investment_view": "주의",
-      "investment_reason": "국내 증시 급락과 원화 약세가 동시에 진행될 경우 외국인 자금의 추가 이탈을 부를 수 있기 때문입니다.",
-      "key_signal": "원달러 환율 추이 및 외국인 순매도 규모",
+      "investment_view": "관심",
+      "investment_reason": "환율 하락은 외국인 자본 유입에 우호적이며, 국내 경제 펀더멘털 개선을 시사합니다.",
+      "key_signal": "원/달러 환율의 1320원선 안착 여부와 외국인 순매수 추이를 확인해야 합니다.",
       "keywords": [
-        "코스피폭락",
-        "원화",
-        "환율",
-        "외국인자금"
+        "반도체수출",
+        "원화값",
+        "환율전망",
+        "원달러"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kZmR4QTdjUlhWZUhsQ2lJQTdTQ01nV01WS3JWcVZobmE0T1Ita2FDRUl2dVVySEVTbDZsQkdrS25lSzdncUt6R0xaWGhIRXprV0hZ0gFTQVVfeXFMTWRmZHhBN2NSWFZlSGxDaUlBN1NDTWdXTVZLclZxVmhuYTRPUi1rYUNFSXZ1VXJIRVNsNmxCR2tLbmVLN2dxS3pHTFpYaEhFemtXSFk?oc=5",
-      "published": "2026-12-04 16:07",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJTHJPTnI3RHFldmdZOHRUbkV2eXVJUmp2Y2ZWdG9GZ1JYZnN4NE1kMExYamRBd2s4RjZXYjN0WGNrTExEcVNyVVQteXd1WVc4dTEwTWpTU1lxa0gzSFRIRNIBeEFVX3lxTFBhTzVTN3lyenBMaGlENjM2UExrbGFYQlBSd2RkVExzYllBOWEwRnFWN3dMTkZGdXhCcXh6X3FWS0FPdzhWUDYwbXp3OG1iN1hTcXh3azhBdHljR0daLTExaGpxcXhuRnJWb092dzlsWkxfYi00T1gzeA?oc=5",
+      "published": "2026-12-05 07:00",
       "quality": {
         "title_status": "원문한국어",
         "summary_status": "AI요약",
@@ -275,15 +271,14 @@
       "market": "KOSPI",
       "sector": "반도체",
       "opinion": "주의",
-      "reason": "오픈AI 매출 정체 우려에 따른 반도체주 매물 폭탄과 연준의 금리 인상 기조가 겹쳐 단기 하방 압력이 커지고 있으나, 정부의 반도체 부문 예산 집중 지원이 하단 지지력으로 작용할 수 있습니다.",
+      "reason": "엔비디아 급락 및 오픈AI 관련 우려로 인한 글로벌 AI 성장성 의구심이 국내 반도체 투톱의 하방 압력으로 작용하고 있습니다.",
       "check_points": [
-        "외국인 및 기관의 수급 동향",
-        "AI 모멘텀 둔화 우려에 따른 추가 뉴스 플로우"
+        "미국 기술주 및 엔비디아 주가 추가 변동성",
+        "외국인 및 기관 수급 동향"
       ],
       "related_news_titles": [
-        "연준 다음 주 금리 인상 확실시, 주식 시장에 미칠 영향은 (부정적)",
-        "코스피 5.01% 급락…오픈AI 매출 정체 우려에 반도체주 매물 폭탄",
-        "산업부 내년 예산 13.4조 역대 최대…반도체·제조AI·지방투자에 재정 집중"
+        "엔비디아 8% 급락, 트레이더들의 AI 성장 전망 의구심 반영",
+        "삼전·닉스 덮친 '오픈AI 쇼크'…반등 하루 만에 무너진 국내 증시"
       ]
     },
     {
@@ -292,46 +287,46 @@
       "market": "KOSPI",
       "sector": "반도체",
       "opinion": "주의",
-      "reason": "AI 관련 모멘텀 둔화 우려로 국내 핵심 반도체 수출주에 대한 단기 실적 및 주가 타격이 우려되는 한편, 정부의 대규모 재정 집중 지원에 따른 정책적 수혜 가능성도 공존합니다.",
+      "reason": "글로벌 AI 및 반도체 섹터 전반의 투자 심리 위축으로 단기적인 주가 조정을 경계해야 할 시점입니다.",
       "check_points": [
-        "글로벌 반도체 업황 및 실적 전망",
-        "정부 정책 구체화 일정"
+        "글로벌 반도체 공급망 및 AI 수요 관련 뉴스",
+        "국내 지수 연동성 및 지지선 방어 여부"
       ],
       "related_news_titles": [
-        "코스피 5.01% 급락…오픈AI 매출 정체 우려에 반도체주 매물 폭탄",
-        "산업부 내년 예산 13.4조 역대 최대…반도체·제조AI·지방투자에 재정 집중"
+        "엔비디아 8% 급락, 트레이더들의 AI 성장 전망 의구심 반영",
+        "삼전·닉스 덮친 '오픈AI 쇼크'…반등 하루 만에 무너진 국내 증시"
       ]
     },
     {
       "rank": 3,
       "name": "미래에셋증권",
       "market": "KOSPI",
-      "sector": "금융·증시",
-      "opinion": "중립",
-      "reason": "미 연준 금리 전망에 따른 증시 변동성 확대와 환율 장 막판 급반등 등 대내외 불확실성이 혼재되어 있어 증권업종 전반의 신중한 모니터링이 필요합니다.",
+      "sector": "증권",
+      "opinion": "주의",
+      "reason": "기술주 우려, 고용 지표 부진, 그리고 트럼프 관세 우려 등 글로벌 매크로 리스크가 증권주 전반의 투자 심리에 부담을 주고 있습니다.",
       "check_points": [
-        "미국 고용보고서 발표 결과",
-        "원·달러 환율 및 외국인 자금 이탈 여부"
+        "대외 경제 지표 발표 및 글로벌 증시 흐름",
+        "국내 증시 거래대금 및 외국인 자금 이탈 여부"
       ],
       "related_news_titles": [
-        "미 연준 금리 전망, 미국 증시 반등세 시험대에 오르다",
-        "핵심 고용보고서 앞두고 사이버 보안 리스크 부각 속 다우·S&P500·나스닥 선물 하락",
-        "코스피 5% 폭락에 원화도 출렁…환율 장 막판 급반등"
+        "2027 트럼프 관세 우려: 인플레이션, 연준 금리 및 주식시장 리스크",
+        "기술주 우려와 부진한 고용 지표에 글로벌 증시 하락"
       ]
     },
     {
       "rank": 4,
-      "name": "카카오",
+      "name": "한국금융지주",
       "market": "KOSPI",
-      "sector": "IT·플랫폼",
+      "sector": "증권",
       "opinion": "주의",
-      "reason": "연준의 금리 인상 기조 확정으로 인해 글로벌 증시의 밸류에이션 부담이 높아지고 투자 심리가 위축됨에 따라 성장주 중심의 단기 변동성에 유의해야 합니다.",
+      "reason": "글로벌 인플레이션 및 금리 리스크, 무역 갈등 우려가 증권 업종의 변동성을 키우고 있어 주의가 필요합니다.",
       "check_points": [
-        "국내외 금리 관련 뉴스 및 채권금리 추이",
-        "성장주 전반의 투자 심리 개선 여부"
+        "연방준비제도(Fed) 금리 정책 전망",
+        "환율 및 대외 매크로 변수 변화"
       ],
       "related_news_titles": [
-        "연준 다음 주 금리 인상 확실시, 주식 시장에 미칠 영향은 (부정적)"
+        "2027 트럼프 관세 우려: 인플레이션, 연준 금리 및 주식시장 리스크",
+        "기술주 우려와 부진한 고용 지표에 글로벌 증시 하락"
       ]
     }
   ],
