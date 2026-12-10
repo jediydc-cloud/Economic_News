@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09 15:27",
-  "analysis_date": "2026-12-09",
+  "generated_at": "2026-12-10 19:09",
+  "analysis_date": "2026-12-10",
   "project_overview": {
     "project_name": "경제 뉴스 브리프",
     "purpose": "국내외 경제·증시·금리·부동산·기업 뉴스를 자동 수집·분석하여 투자 판단에 참고할 수 있는 일일 브리프를 제공하는 시스템",
@@ -13,14 +13,14 @@
     "final_deliverable": "Economic_News 홈페이지용 data.json"
   },
   "brief": {
-    "총평": "정부의 첨단산업 규제 완화 및 16조 원 투자 지원은 긍정적이나, FOMC 경계감과 미 국채금리 5% 상회, K자형 성장 우려 등 매크로 불확실성이 국내 증시의 상단을 제한하고 있습니다.",
-    "국내거시경제": "글로벌 신용평가사들이 반도체 의존도 심화와 내수 침체에 따른 'K자형 성장'을 경고하며 경제 구조적 양극화 우려를 높였습니다.",
-    "글로벌경제": "미 연준의 금리 결정을 앞두고 트럼프 전 대통령의 금리 인하 압박과 국채 금리 5% 상회가 겹치며 매크로 변동성이 확대되었습니다.",
-    "증시금리": "FOMC 경계감으로 원·달러 환율이 1320원대 초반으로 상승한 가운데, 반도체 약세와 맞물려 외국인 수급 이탈 우려가 제기됩니다.",
-    "부동산정책": "해당 사항 없음",
-    "기업산업": "정부가 반도체, 사용후 배터리, 데이터센터 등 첨단 산업 규제를 대폭 완화하고 16조 원 규모의 기업 투자를 뒷받침할 계획입니다.",
-    "오늘의투자시사점": "대형 AI 기술주의 반등 모멘텀이 유효하나, 고금리 장기화 우려와 환율 상승에 따른 외국인 수급 변동성에 주의해야 합니다.",
-    "오늘의한줄": "첨단산업 규제 완화 기대감과 미 FOMC 경계감이 팽팽하게 맞서는 하루입니다."
+    "총평": "AI 투자 심리 개선으로 코스피가 5350선을 회복하며 상승했으나, 연준의 추가 금리 인상 시그널과 국고채 금리 상승 등 긴축 우려가 상존하는 혼조세 장세입니다.",
+    "국내거시경제": "국내 증시는 대형 기술주와 반도체 업종의 견인으로 강세를 보였으나, 미 연준의 통화정책 긴축 장기화 우려가 거시경제 전반의 부담 요인으로 작용하고 있습니다.",
+    "글로벌경제": "IMF는 AI 기술 격차로 인해 전 세계 경제 성장의 95%를 단 32개국이 주도하는 구조적 양극화가 발생하고 있다고 경고했습니다.",
+    "증시금리": "코스피는 1.71% 상승하며 5350선을 회복했으나, 미 연준의 추가 금리 인상 시사 및 국고채 금리 상승으로 인해 위험자산 선호 심리가 제약을 받고 있습니다.",
+    "부동산정책": "관련 뉴스 없음",
+    "기업산업": "삼성그룹이 엔비디아 부품 협력, AI 데이터센터 구축 및 바이오 펩타이드 기업 인수 등 미래 먹거리 확보를 위한 가속도를 내고 있습니다.",
+    "오늘의투자시사점": "AI 관련 모멘텀이 지수 반등을 이끌고 있으나, 금리 인상 가능성에 따른 변동성이 확대되고 있으므로 선별적이고 보수적인 접근이 필요합니다.",
+    "오늘의한줄": "AI 훈풍에 5350선 회복한 코스피, 고개 드는 금리 리스크 속 선별적 대응이 필요한 시점입니다."
   },
   "top_news": [
     {
@@ -28,36 +28,35 @@
       "region": "국내",
       "classification": "국내",
       "source": "Google News Korea",
-      "title": "정부, 사용후 배터리·반도체·데이터센터 규제 완화 및 16조 원 기업 투자 지원",
-      "display_title": "정부, 사용후 배터리·반도체·데이터센터 규제 완화 및 16조 원 기업 투자 지원",
-      "original_title": "사용후 배터리·반도체·데이터센터 규제 풀고 '한국형 에코디자인' 도입...정부, 16조 기업투자 지원 - 생생비즈플러스",
+      "title": "코스피, AI 투자심리 개선에 1.71% 상승하며 5350선 회복",
+      "display_title": "코스피, AI 투자심리 개선에 1.71% 상승하며 5350선 회복",
+      "original_title": "[마감시황] 코스피, AI 투자심리 개선에 1.71% 상승...5350선 회복 - 한양경제",
       "summary": [
-        "정부가 반도체, 배터리, 데이터센터 등 첨단 산업 규제를 대폭 완화함.",
-        "한국형 에코디자인 도입과 함께 총 16조 원 규모의 기업 투자를 뒷받침할 계획임.",
-        "친환경 및 첨단 인프라 산업의 성장에 강력한 모멘텀이 될 전망임."
+        "AI 관련 투자 심리 개선으로 코스피 1.71% 동반 상승",
+        "지수가 5350선을 회복하며 매수세 유입 확인",
+        "대형 기술주 및 반도체 업종이 지수 상승을 견인"
       ],
-      "summary_text": "정부가 반도체, 배터리, 데이터센터 등 첨단 산업 규제를 대폭 완화함. 한국형 에코디자인 도입과 함께 총 16조 원 규모의 기업 투자를 뒷받침할 계획임. 친환경 및 첨단 인프라 산업의 성장에 강력한 모멘텀이 될 전망임.",
-      "description": "정부가 사용후 배터리, 반도체, 데이터센터 관련 규제를 풀고 '한국형 에코디자인'을 도입하며 16조 원 규모의 기업 투자를 지원합니다.",
-      "category": "기업·산업",
+      "summary_text": "AI 관련 투자 심리 개선으로 코스피 1.71% 동반 상승 지수가 5350선을 회복하며 매수세 유입 확인 대형 기술주 및 반도체 업종이 지수 상승을 견인",
+      "description": "글로벌 AI 투자 심리가 개선된 힘입어 코스피가 1.71% 상승하며 5350선을 회복했습니다.",
+      "category": "증시·금리",
       "importance": 9,
       "market_impact": "긍정",
-      "related_sector": "이차전지·반도체",
+      "related_sector": "반도체·IT",
       "related_stocks": [
         "삼성전자",
-        "SK하이닉스",
-        "LG에너지솔루션"
+        "SK하이닉스"
       ],
       "investment_view": "관심",
-      "investment_reason": "정부의 규제 혁신과 대규모 투자 지원은 관련 산업의 실적 개선과 밸류업에 직접적인 호재입니다.",
-      "key_signal": "규제 완화 법안 통과 및 세부 지원 정책 집행 속도",
+      "investment_reason": "AI 투자 심리 회복은 국내 대형 IT 및 반도체주의 실적 기대감과 직결되므로 적극적인 관심이 필요합니다.",
+      "key_signal": "외국인과 기관의 연속적인 순매수 유입 여부를 확인해야 합니다.",
       "keywords": [
-        "규제완화",
+        "코스피",
+        "AI",
         "반도체",
-        "이차전지",
-        "데이터센터"
+        "상승마감"
       ],
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93X2dvSVNPRlZGNEpyYU1FOHRfX0I3N05DZDdzdnhoMkhWSnJ0TG1fdi1nZ19CdUNoNGFWTmx0bGVGUjNkNHhiUWJQTlpqZy0xaFVtb1RyRTd6akZjc1I1Z1lOQlh2WEwwVTlidA?oc=5",
-      "published": "2026-12-09 09:48",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTX2RGSklxQktGQ1BhaHUwM3BSU3lNRVNEa05oVTMtYzh1WVJDU1lkb0hqZFpmVUYwa2dmR0JLV0pNLWtrNGdTRm92Qjlpd2d6ZmFKalFpdm9oZnZNX1VWd0x6Y090Z2NueUJZUUdCVU5PQQ?oc=5",
+      "published": "2026-12-10 17:04",
       "quality": {
         "title_status": "원문한국어",
         "summary_status": "AI요약",
@@ -69,36 +68,36 @@
       "region": "해외",
       "classification": "해외",
       "source": "Google News Global",
-      "title": "연준 금리 결정을 앞두고 다우·S&P500·나스닥 선물 하락… 트럼프는 '세계 최저 금리' 요구",
-      "display_title": "연준 금리 결정을 앞두고 다우·S&P500·나스닥 선물 하락… 트럼프는 '세계 최저 금리' 요구",
-      "original_title": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’ - Yahoo Finance",
+      "title": "IMF 경고: AI가 격차 벌리면서 단 32개국이 글로벌 성장의 95% 주도",
+      "display_title": "IMF 경고: AI가 격차 벌리면서 단 32개국이 글로벌 성장의 95% 주도",
+      "original_title": "Just 32 countries now drive 95% of global growth as AI widens the gap, IMF warns - investingLive",
       "summary": [
-        "미 연준의 금리 결정을 앞두고 미국 증시 주요 선물이 하락세를 보임.",
-        "트럼프 전 대통령이 세계 최저 수준의 금리를 요구하며 통화 정책에 압박을 가함.",
-        "매크로 불확실성에 따른 투자 심리 위축으로 변동성 확대가 예상됨."
+        "IMF가 AI로 인한 글로벌 경제 성장의 국가 간 격차 심화를 경고함",
+        "전 세계 성장의 95%를 단 32개국이 주도하는 구조적 양극화 발생",
+        "기술력을 보유한 선진국 및 관련 산업 중심의 투자 집중 불가피"
       ],
-      "summary_text": "미 연준의 금리 결정을 앞두고 미국 증시 주요 선물이 하락세를 보임. 트럼프 전 대통령이 세계 최저 수준의 금리를 요구하며 통화 정책에 압박을 가함. 매크로 불확실성에 따른 투자 심리 위축으로 변동성 확대가 예상됨.",
-      "description": "미 연방공개시장위원회(FOMC) 금리 결정을 앞두고 주요 지수 선물이 하락세를 보였으며, 트럼프는 각국 중 가장 낮은 금리를 요구하고 나섰습니다.",
-      "category": "증시·금리",
+      "summary_text": "IMF가 AI로 인한 글로벌 경제 성장의 국가 간 격차 심화를 경고함 전 세계 성장의 95%를 단 32개국이 주도하는 구조적 양극화 발생 기술력을 보유한 선진국 및 관련 산업 중심의 투자 집중 불가피",
+      "description": "AI 기술 격차로 인해 소수의 국가만이 전 세계 경제 성장의 대부분을 견인하고 있다고 IMF가 경고했습니다.",
+      "category": "글로벌 경제",
       "importance": 8,
-      "market_impact": "부정",
-      "related_sector": "금융·증권",
+      "market_impact": "중립",
+      "related_sector": "IT·인공지능",
       "related_stocks": [
-        "미래에셋증권",
-        "한국금융지주",
-        "NH투자증권"
+        "네이버",
+        "카카오",
+        "삼성전자"
       ],
-      "investment_view": "주의",
-      "investment_reason": "미 연준의 통화정책 불확실성과 정치적 압박이 맞물려 글로벌 증시 변동성을 키우고 있습니다.",
-      "key_signal": "연준의 금리 결정 및 향후 통화정책 가이던스 확인",
+      "investment_view": "관심",
+      "investment_reason": "AI 기술력 유무에 따른 국가 및 기업별 양극화가 심화되므로 기술 경쟁력을 갖춘 우량주 중심의 선별적 접근이 필요합니다.",
+      "key_signal": "글로벌 AI 투자 트렌드와 기술 패권 변화 추이를 모니터링해야 합니다.",
       "keywords": [
-        "연준",
-        "FOMC",
-        "금리",
-        "미국증시"
+        "IMF",
+        "AI",
+        "글로벌경제",
+        "성장격차"
       ],
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVFnS2x4UkhvMFVoM3Exc2FmS19DaURtYmc1dXdOTUU3eXczcm1pYVJVSXI0Wk53N0sweHhYWW41dUhjdmNDVGtGeS1lV0Mxc192c1VFRDlBSl9lMGZWbW9Ob2ZaWmk2Y0txVzVKX1dXTjhwd3RKWFpLMlNRWVo5ZVg1OHNILW05RE1RWEU1OFRwUUU?oc=5",
-      "published": "2026-12-09 12:52",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeUF3X2UzUGRKdjBmNVZlRnBQUTcxWGFGbzgtU05BaktKc1pEUDNyZVVtTG9pNkRNbEpJRzdRRkthRUZfaTFmYkJYeWhDbFJsNVhzeDd0SUd1UG5iLVo4aVZaT2dCYm5LTVZ6RWxlVFlpVW5KVU9SbWhGTDR6WVljc05xWURURS1UMDc1emU1YXJpSW1Ia01JN3d0LUx5ck5ySVlpdkI1eGFFbXJjRHhR?oc=5",
+      "published": "2026-12-10 14:41",
       "quality": {
         "title_status": "번역완료",
         "summary_status": "AI요약",
@@ -107,122 +106,122 @@
     },
     {
       "rank": 3,
-      "region": "해외",
-      "classification": "해외",
-      "source": "Google News Global",
-      "title": "미국 증시 동향: 기술주 반등 속 국채 금리 5% 상회",
-      "display_title": "미국 증시 동향: 기술주 반등 속 국채 금리 5% 상회",
-      "original_title": "US Stock Market today: Tech stocks rebound, Treasury yields top 5% - Beinsure",
+      "region": "국내",
+      "classification": "국내",
+      "source": "Google News Korea",
+      "title": "삼성그룹: 장덕현 엔비디아 부품 협력·이준희 AI 데이터센터 구축 등 미래 먹거리 가속화",
+      "display_title": "삼성그룹: 장덕현 엔비디아 부품 협력·이준희 AI 데이터센터 구축 등 미래 먹거리 가속화",
+      "original_title": "[삼성 역할추적]② 장덕현 엔비디아 부품 공급 협력·이준희 AI 데이터센터 구축… 존 림 펩타이드 기업 인수 추진 - 뉴스클레임",
       "summary": [
-        "기술주 반등에도 불구하고 미 국채 금리가 5%를 넘어섬.",
-        "고금리 환경이 고착화될 수 있다는 우려가 상존함.",
-        "주식 시장과 채권 시장 간의 엇갈린 신호로 투자자들의 고민이 깊어짐."
+        "삼성의 주요 계열사들이 AI와 바이오 등 미래 성장 동력 확보 추진",
+        "엔비디아 부품 공급 협력 및 AI 데이터센터 구축 관련 모멘텀 부각",
+        "바이오 부문에서도 펩타이드 기업 인수 등 적극적인 M&A 시도"
       ],
-      "summary_text": "기술주 반등에도 불구하고 미 국채 금리가 5%를 넘어섬. 고금리 환경이 고착화될 수 있다는 우려가 상존함. 주식 시장과 채권 시장 간의 엇갈린 신호로 투자자들의 고민이 깊어짐.",
-      "description": "미국 증시에서 기술주가 반등했으나, 미 국채 금리가 5%를 상회하면서 시장의 긴장감이 지속되고 있습니다.",
-      "category": "증시·금리",
+      "summary_text": "삼성의 주요 계열사들이 AI와 바이오 등 미래 성장 동력 확보 추진 엔비디아 부품 공급 협력 및 AI 데이터센터 구축 관련 모멘텀 부각 바이오 부문에서도 펩타이드 기업 인수 등 적극적인 M&A 시도",
+      "description": "삼성 계열사들이 엔비디아 부품 공급 협력, AI 데이터센터 구축, 펩타이드 기업 인수 추진 등 신사업 확장에 박차를 가하고 있습니다.",
+      "category": "기업·산업",
       "importance": 8,
-      "market_impact": "중립",
-      "related_sector": "채권·금리",
+      "market_impact": "긍정",
+      "related_sector": "반도체·바이오",
       "related_stocks": [
-        "미래에셋증권",
-        "한국금융지주",
-        "NH투자증권"
+        "삼성전자",
+        "삼성바이오로직스"
       ],
-      "investment_view": "주의",
-      "investment_reason": "국채 금리 5% 상회는 위험자산 밸류에이션에 부담을 주므로 유의해야 합니다.",
-      "key_signal": "미 국채 10년물 금리 추이",
+      "investment_view": "관심",
+      "investment_reason": "대기업의 AI 및 바이오 신사업 진출은 관련 공급망 및 밸류체인 전반에 긍정적인 파급효과를 줍니다.",
+      "key_signal": "실제 계약 체결 및 가시적인 실적 가이던스 발표 여부를 확인해야 합니다.",
       "keywords": [
-        "국채금리",
-        "5%",
-        "기술주",
-        "증시동향"
+        "삼성",
+        "엔비디아",
+        "AI데이터센터",
+        "바이오"
       ],
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc1hEYlROZXNSN3lsNlV4cEhyNmJtS0IwWXJmLWtreEZEVU1ZOTA5NFBhUmZCWTFtNHFZNng3bEtIZC1NbjZ6ZzJocnpWQzYtTHMxOWxIb1BOWDFncGhqRUNRWjE0dzBuSDJZLUFyVGF6Z0NtMTV6aDNYNUxISjZqa2VsTDlCOHMzQUtkcw?oc=5",
-      "published": "2026-12-09 13:14",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rVVg2RWF1TldmMnBJU0ZPamw5b0ZqYUNqNmZqY2NlYmJNeGxvQnpUTkM5WExpNF81QUkwcy1SN2NTVU12WG9TV1owSXBiR0pYUGNwaFVpTkhBNGtnbm02bUlVaGFnNF9WNnRNeEVyWmrSAXRBVV95cUxQRmJsQ1F6SFdTbllzd3lLTENMckxuRWNpd3R1a2QtR3RhemJVS0oxMkpzRjUzcHliOFRNTHFsbW9kd3A4V2ZTczZJU0JFZEpyeXZaWmhSVk5IRDktcjBwbGJ6WmhDbE5faVJwSThXNzduVEdvYQ?oc=5",
+      "published": "2026-12-10 16:20",
       "quality": {
-        "title_status": "번역완료",
+        "title_status": "원문한국어",
         "summary_status": "AI요약",
         "analysis_status": "ai"
       }
     },
     {
       "rank": 4,
-      "region": "해외",
-      "classification": "해외",
-      "source": "Google News Global",
-      "title": "대형 AI 기술주로 투자자 복귀하며 나스닥 종합지수 반등",
-      "display_title": "대형 AI 기술주로 투자자 복귀하며 나스닥 종합지수 반등",
-      "original_title": "Nasdaq Composite (IXIC) rebounds as investors returned to large-cap AI technology stocks - Beinsure",
+      "region": "국내",
+      "classification": "국내",
+      "source": "Google News Korea",
+      "title": "미국 기준금리 인상 재개 가능성 대두… 긴축 시계 빨라지나",
+      "display_title": "미국 기준금리 인상 재개 가능성 대두… 긴축 시계 빨라지나",
+      "original_title": "긴축시계 빨라지나… 미 기준금리 인상 재개 - 매일신문",
       "summary": [
-        "투자자들이 대형 AI 관련 기술주를 다시 매수하기 시작함.",
-        "나스닥 종합지수가 하락세를 딛고 반등에 성공함.",
-        "AI 모멘텀이 여전히 시장의 핵심 주도 테마임을 증명함."
+        "미국 연준의 추가 기준금리 인상 가능성 및 시그널 포착",
+        "글로벌 통화정책의 긴축 장기화 우려 대두",
+        "위험자산 선호 심리에 부담으로 작용할 수 있는 요인 발생"
       ],
-      "summary_text": "투자자들이 대형 AI 관련 기술주를 다시 매수하기 시작함. 나스닥 종합지수가 하락세를 딛고 반등에 성공함. AI 모멘텀이 여전히 시장의 핵심 주도 테마임을 증명함.",
-      "description": "투자자들이 대형 AI 기술주로 다시 몰리면서 나스닥 종합지수가 반등세를 기록했습니다.",
+      "summary_text": "미국 연준의 추가 기준금리 인상 가능성 및 시그널 포착 글로벌 통화정책의 긴축 장기화 우려 대두 위험자산 선호 심리에 부담으로 작용할 수 있는 요인 발생",
+      "description": "연방준비제도의 추가 금리 인상 시그널이 나오면서 글로벌 긴축 기조가 다시 강화될지에 대한 우려가 커지고 있습니다.",
       "category": "증시·금리",
       "importance": 8,
-      "market_impact": "긍정",
-      "related_sector": "인공지능",
+      "market_impact": "부정",
+      "related_sector": "금융·금리",
       "related_stocks": [
-        "엔비디아",
-        "마이크로소프트",
-        "알파벳"
+        "미래에셋증권",
+        "한국금융지주",
+        "NH투자증권"
       ],
-      "investment_view": "관심",
-      "investment_reason": "AI 주도주의 수급 유입은 국내 관련 소부장 및 반도체 기업에 긍정적인 트리거가 됩니다.",
-      "key_signal": "AI 대장주들의 거래대금 및 주가 회복 강도",
+      "investment_view": "주의",
+      "investment_reason": "금리 인상 재개 가능성은 글로벌 증시의 밸류에이션 조정 압력을 높이므로 보수적인 자산 배분이 필요합니다.",
+      "key_signal": "미국 연준 위원들의 발언과 향후 물가 지표 발표를 주의 깊게 봐야 합니다.",
       "keywords": [
-        "AI",
-        "기술주",
-        "나스닥",
-        "수급"
+        "기준금리",
+        "미국연준",
+        "긴축",
+        "통화정책"
       ],
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdnp0MUp0VzVLcHVoLV8yS0ZzTEJrczl3a2MwaGlRdVljaUttVEZ0X0p4cWRheFBncDhxXzgzYW5RU2xMS2JELXVEdEswSFdEN3E3ODdETEdrU20zLXppRDM2MWV6eTlOblVfNzlnZ2F0WDhneU54VmFtdjB3bmlYV2tYWTFPZ2hzNVJWZnQ3QWtPOVVqdTVuZElGOS01Y3c?oc=5",
-      "published": "2026-12-09 12:49",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mb29sQUMyS2RlVm9lMUFieG90bWxyeDFiYWdWY1JXRjRkZE5IaTBnRmExRE5FX2hGMGkwaTQ0SEdXVzV4Z1JyOV95bVhLN3dKdFl1VnMwVExpWXRnVWNrZlR3?oc=5",
+      "published": "2026-12-10 16:18",
       "quality": {
-        "title_status": "번역완료",
+        "title_status": "원문한국어",
         "summary_status": "AI요약",
         "analysis_status": "ai"
       }
     },
     {
       "rank": 5,
-      "region": "국내",
-      "classification": "국내",
-      "source": "Google News Korea",
-      "title": "S&P·나신평, \"반도체 꺾이면 어쩌나\"… 한국 경제 'K자형 성장' 경고",
-      "display_title": "S&P·나신평, \"반도체 꺾이면 어쩌나\"… 한국 경제 'K자형 성장' 경고",
-      "original_title": "\"반도체 꺾이면 어쩌나\"…S&P·나신평, 韓 경제 'K자형 성장' 경고 - 뉴시스",
+      "region": "해외",
+      "classification": "해외",
+      "source": "Google News Global",
+      "title": "다우존스, 500포인트 급락 딛고 반등… 연준, 2027년 추가 금리 인상 두 차례 시그널",
+      "display_title": "다우존스, 500포인트 급락 딛고 반등… 연준, 2027년 추가 금리 인상 두 차례 시그널",
+      "original_title": "US Stock Market Today: Dow Jones Recovers From 500-Point Drop as Fed Signals Two More Rate Hikes in 2027 - Stocks Down Under",
       "summary": [
-        "글로벌 신용평가사들이 한국 경제의 양극화 현상인 'K자형 성장'을 경고함.",
-        "반도체 등 특정 수출 산업에 대한 과도한 의존과 내수 침체가 주원인으로 지목됨.",
-        "반도체 경기 변동성에 따라 국가 경제 전체가 큰 타격을 받을 수 있다는 우려임."
+        "다우존스 지수가 장중 500포인트 급락을 극복하고 저가 매수세로 반등",
+        "연준이 향후 2027년까지 두 차례 추가 금리 인상 가능성 시사",
+        "매파적 통화정책 신호와 증시 하방 방어력이 팽팽히 맞서는 중"
       ],
-      "summary_text": "글로벌 신용평가사들이 한국 경제의 양극화 현상인 'K자형 성장'을 경고함. 반도체 등 특정 수출 산업에 대한 과도한 의존과 내수 침체가 주원인으로 지목됨. 반도체 경기 변동성에 따라 국가 경제 전체가 큰 타격을 받을 수 있다는 우려임.",
-      "description": "S&P와 나이스신용평가가 반도체 수출 호조 이면에 가려진 내수 부진 등을 지적하며 한국 경제의 'K자형 성장' 위험을 경고했습니다.",
-      "category": "국내 거시경제",
+      "summary_text": "다우존스 지수가 장중 500포인트 급락을 극복하고 저가 매수세로 반등 연준이 향후 2027년까지 두 차례 추가 금리 인상 가능성 시사 매파적 통화정책 신호와 증시 하방 방어력이 팽팽히 맞서는 중",
+      "description": "미국 증시에서 다우존스가 장중 500포인트 낙폭을 회복하며 반등했으나, 연준이 2027년까지 추가 금리 인상을 시사했습니다.",
+      "category": "증시·금리",
       "importance": 8,
-      "market_impact": "부정",
-      "related_sector": "거시경제",
+      "market_impact": "중립",
+      "related_sector": "글로벌증시",
       "related_stocks": [
-        "삼성전자",
-        "SK하이닉스"
+        "미래에셋증권",
+        "한국금융지주",
+        "NH투자증권"
       ],
       "investment_view": "주의",
-      "investment_reason": "반도체 업황 둔화 시 국내 경제 전반으로 충격이 확산될 수 있어 매크로 리스크 관리가 필요합니다.",
-      "key_signal": "수출 데이터 및 내수 소비 지표의 동반 부진 여부",
+      "investment_reason": "미국 연준의 장기적인 금리 인상 경로 시그널은 글로벌 증시의 상단을 제한하는 요인이므로 주의가 필요합니다.",
+      "key_signal": "미국 국채 금리 움직임과 뉴욕증시의 지지선 방어력을 확인해야 합니다.",
       "keywords": [
-        "K자형성장",
-        "반도체",
-        "SP",
-        "내수부진"
+        "다우존스",
+        "미국연준",
+        "금리인상",
+        "뉴욕증시"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KUUlJVThCeVRoMjZiVUxiOWw4YWJ4UHpQUHZETnNqRUwzQTJoY2FfWFd6VHE4dGhkMHF1Zno1SzNKcldfaW9sTEVtVlJkMjdiZWVEMXpPTXFSWUQtc1RIbNIBeEFVX3lxTE9qeWtPUktNTXRVMzJyWFY1a3RVbEs5RWxkN0JnY3BGNXZkTjhPSVo1VDJWVDIyNG5NYmxNTmtBTUo0UVBXLU91S1I2LXpISlVKbFhPYlJoc0Z0NEZRUC1nUW9fTG1EX1hycU1vWTUxRnJ5TXFzclZDcQ?oc=5",
-      "published": "2026-12-09 11:31",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53MXRsb0NhajA5T2ZpeFU4WjRmQllDRXhCT05EYk9OVzA4TjV0YnFxSVFfTnR3LVloZWVKZENjLXVKRlBZYjdqM2RFSjZWVmcteVR0aktDOS1XVlJ1YXY2eXNKcGNJa2Nmdjh1RkdQVzNxeld0RE9UOFdwbHFyZ00?oc=5",
+      "published": "2026-12-10 06:56",
       "quality": {
-        "title_status": "원문한국어",
+        "title_status": "번역완료",
         "summary_status": "AI요약",
         "analysis_status": "ai"
       }
@@ -232,35 +231,36 @@
       "region": "국내",
       "classification": "국내",
       "source": "Google News Korea",
-      "title": "원·달러 환율, FOMC 경계 속 1320원대 초반 상승… 반도체 약세에 외국인 이탈 우려",
-      "display_title": "원·달러 환율, FOMC 경계 속 1320원대 초반 상승… 반도체 약세에 외국인 이탈 우려",
-      "original_title": "환율, FOMC 경계 속 1320원대 초반 상승…반도체주 약세에 외국인 이탈 우려 - 아주경제",
+      "title": "국고채 금리 대체로 상승…FOMC 결과 및 코스피 상승 소화",
+      "display_title": "국고채 금리 대체로 상승…FOMC 결과 및 코스피 상승 소화",
+      "original_title": "국고채 금리 대체로 상승…FOMC 결과·코스피 상승 소화(종합) - 매일경제 마켓",
       "summary": [
-        "FOMC 경계감과 강달러 압력으로 원·달러 환율이 1320원대 초반으로 상승함.",
-        "국내 반도체 주가 약세와 맞물려 증시에서 외국인 투자자 이탈 우려가 제기됨.",
-        "환율 상승이 외국인의 수급 이탈을 부추기는 악순환 우려가 존재함."
+        "미국 FOMC 결과 및 국내 주식시장 강세 반영",
+        "국고채 금리가 대체로 상승세를 기록하며 채권시장 영향 소화",
+        "금리 변동성에 따른 채권 및 주식시장 간 자금 이동 주목"
       ],
-      "summary_text": "FOMC 경계감과 강달러 압력으로 원·달러 환율이 1320원대 초반으로 상승함. 국내 반도체 주가 약세와 맞물려 증시에서 외국인 투자자 이탈 우려가 제기됨. 환율 상승이 외국인의 수급 이탈을 부추기는 악순환 우려가 존재함.",
-      "description": "미국 FOMC를 앞둔 경계감과 반도체주 약세가 겹치면서 원·달러 환율이 1320원대 초반으로 상승하고 외국인 자금 이탈 우려가 커지고 있습니다.",
+      "summary_text": "미국 FOMC 결과 및 국내 주식시장 강세 반영 국고채 금리가 대체로 상승세를 기록하며 채권시장 영향 소화 금리 변동성에 따른 채권 및 주식시장 간 자금 이동 주목",
+      "description": "미국 FOMC 결과와 국내 증시 상승세를 소화하며 국고채 금리가 대체로 상승 마감했습니다.",
       "category": "증시·금리",
-      "importance": 8,
-      "market_impact": "부정",
-      "related_sector": "외환·증권",
+      "importance": 7,
+      "market_impact": "중립",
+      "related_sector": "채권·금융",
       "related_stocks": [
-        "삼성전자",
-        "SK하이닉스"
+        "미래에셋증권",
+        "한국금융지주",
+        "NH투자증권"
       ],
-      "investment_view": "주의",
-      "investment_reason": "환율 상승과 외국인 순매도 전환은 대형주 중심의 국내 증시에 직접적인 하방 압력으로 작용합니다.",
-      "key_signal": "원·달러 환율의 1320원 선 안착 여부 및 외국인 수급 동향",
+      "investment_view": "중립",
+      "investment_reason": "금리 움직임은 증시 밸류에이션에 직접적인 영향을 주므로 채권 금리 추이를 주시해야 합니다.",
+      "key_signal": "국고채 금리 추이와 통화정책 방향의 연계성을 점검해야 합니다.",
       "keywords": [
-        "환율",
+        "국고채",
+        "금리",
         "FOMC",
-        "외국인수급",
-        "반도체약세"
+        "채권시장"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ieVpReE1TN0o1WG9fV1VMLVhuVHNONUJfaHFxSzZ6d1VRRjFLWDlfUjJXc0lkdnF5WlREWmE1RlV4UlVCbVpZV0c4ZjJkSDdIYjM5dDVjMndFZ9IBWEFVX3lxTE9laWQwQ3lLN2tOT0pwTlAwOUFCdHU1aVA5X2ZEX3pQdFpTMXRhWWFPa0hZOTJNMm5OaXNZdEc5MTFEOEhmQkE1ektLc1RzbHpMNHotazBHVHM?oc=5",
-      "published": "2026-12-09 09:54",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvenVsQjJkcVo3dGpfaVNxRVlKOURoSWpOaGQ4UzRRaEFxci1vdU5qM3F4YkxVZTNmQmRrTWtjRlNLTk1QZDVkRHVOdUUtSkM2X0E?oc=5",
+      "published": "2026-12-10 17:18",
       "quality": {
         "title_status": "원문한국어",
         "summary_status": "AI요약",
@@ -273,48 +273,46 @@
       "rank": 1,
       "name": "삼성전자",
       "market": "KOSPI",
-      "sector": "반도체",
+      "sector": "반도체·IT",
       "opinion": "관심",
-      "reason": "정부의 반도체 산업 규제 완화 및 16조 원 규모의 투자 지원 소식이 호재로 작용할 수 있으나, 외국인 수급 및 환율 변동성 모니터링이 필요합니다.",
+      "reason": "AI 투자 심리 개선과 엔비디아 부품 협력 등 미래 먹거리 가속화 소식이 겹치며 대형 IT주 전반에 긍정적인 모멘텀이 작용하고 있습니다.",
       "check_points": [
-        "정부 투자 지원 정책의 세부 집행 계획",
-        "외국인 수급 동향 및 원·달러 환율 추이"
+        "외국인 및 기관의 수급 동향",
+        "AI 반도체 관련 밸류에이션 실적 가시화 여부"
       ],
       "related_news_titles": [
-        "정부, 사용후 배터리·반도체·데이터센터 규제 완화 및 16조 원 기업 투자 지원",
-        "원·달러 환율, FOMC 경계 속 1320원대 초반 상승… 반도체 약세에 외국인 이탈 우려"
+        "코스피, AI 투자심리 개선에 1.71% 상승하며 5350선 회복",
+        "삼성그룹: 장덕현 엔비디아 부품 협력·이준희 AI 데이터센터 구축 등 미래 먹거리 가속화"
       ]
     },
     {
       "rank": 2,
-      "name": "LG에너지솔루션",
+      "name": "SK하이닉스",
       "market": "KOSPI",
-      "sector": "이차전지",
+      "sector": "반도체·IT",
       "opinion": "관심",
-      "reason": "사용후 배터리 및 관련 첨단산업에 대한 정부의 규제 혁신과 대규모 투자 지원이 실적 개선 및 밸류업 기대로 이어질 수 있습니다.",
+      "reason": "코스피 상승세를 이끈 AI 투자 심리 회복의 직접적인 수혜주로, 국내 대형 반도체주 중심의 실적 기대감이 유효합니다.",
       "check_points": [
-        "사용후 배터리 관련 법안 및 규제 완화 속도",
-        "기관 및 외국인의 수급 유입 여부"
+        "글로벌 AI 수요 지속성",
+        "메모리 반도체 업황 개선 추이"
       ],
       "related_news_titles": [
-        "정부, 사용후 배터리·반도체·데이터센터 규제 완화 및 16조 원 기업 투자 지원"
+        "코스피, AI 투자심리 개선에 1.71% 상승하며 5350선 회복"
       ]
     },
     {
       "rank": 3,
-      "name": "SK하이닉스",
+      "name": "삼성바이오로직스",
       "market": "KOSPI",
-      "sector": "반도체",
-      "opinion": "주의",
-      "reason": "미국 대형 AI 기술주의 반등은 긍정적이나, 국내에서는 'K자형 성장' 우려와 환율 상승에 따른 외국인 이탈 가능성 등 매크로 리스크가 공존하고 있습니다.",
+      "sector": "바이오",
+      "opinion": "관심",
+      "reason": "삼성그룹 차원의 미래 먹거리 육성 기조 속에서 바이오 신사업 진출 및 관련 밸류에이션 파급효과가 기대됩니다.",
       "check_points": [
-        "글로벌 AI 및 반도체 섹터의 주가 흐름",
-        "환율 변동에 따른 외국인 순매도세 지속 여부"
+        "그룹사 신사업 투자 진행 상황",
+        "바이오 업종 전반의 투자 심리"
       ],
       "related_news_titles": [
-        "대형 AI 기술주로 투자자 복귀하며 나스닥 종합지수 반등",
-        "S&P·나신평, \"반도체 꺾이면 어쩌나\"… 한국 경제 'K자형 성장' 경고",
-        "원·달러 환율, FOMC 경계 속 1320원대 초반 상승… 반도체 약세에 외국인 이탈 우려"
+        "삼성그룹: 장덕현 엔비디아 부품 협력·이준희 AI 데이터센터 구축 등 미래 먹거리 가속화"
       ]
     },
     {
@@ -323,14 +321,14 @@
       "market": "KOSPI",
       "sector": "금융·증권",
       "opinion": "주의",
-      "reason": "미 연준의 금리 결정을 앞둔 불확실성과 국채 금리 5% 상회 등으로 인해 증시 변동성이 확대되어 증권업 전반의 투자 심리에 부담이 될 수 있습니다.",
+      "reason": "미국 기준금리 인상 재개 가능성 및 연준의 추가 금리 인상 시그널로 인해 증시 밸류에이션 조정 압력이 높아져 보수적인 접근이 필요합니다.",
       "check_points": [
-        "FOMC 회의 결과 및 파월 의장 발언",
-        "글로벌 국채 금리 안정화 여부"
+        "국고채 금리 변동성",
+        "미국 연방준비제도(Fed) 통화정책 관련 추가 발언"
       ],
       "related_news_titles": [
-        "연준 금리 결정을 앞두고 다우·S&P500·나스닥 선물 하락… 트럼프는 '세계 최저 금리' 요구",
-        "미국 증시 동향: 기술주 반등 속 국채 금리 5% 상회"
+        "미국 기준금리 인상 재개 가능성 대두… 긴축 시계 빨라지나",
+        "다우존스, 500포인트 급락 딛고 반등… 연준, 2027년 추가 금리 인상 두 차례 시그널"
       ]
     }
   ],
