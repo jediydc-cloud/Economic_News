@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11 20:23",
-  "analysis_date": "2026-12-11",
+  "generated_at": "2026-12-12 20:42",
+  "analysis_date": "2026-12-12",
   "project_overview": {
     "project_name": "경제 뉴스 브리프",
     "purpose": "국내외 경제·증시·금리·부동산·기업 뉴스를 자동 수집·분석하여 투자 판단에 참고할 수 있는 일일 브리프를 제공하는 시스템",
@@ -13,93 +13,94 @@
     "final_deliverable": "Economic_News 홈페이지용 data.json"
   },
   "brief": {
-    "총평": "국내 증시가 외국인의 대규모 순매도와 함께 5% 넘게 폭락하며 패닉셀 양상을 보이고 있습니다. 미국 증시 역시 기술주 매도세와 연준 정책 우려로 급락하며 국내외 시장 전반에 강한 하방 압력이 가해지고 있습니다.",
-    "국내거시경제": "외국인 투자자의 '셀 코리아' 기조가 10개월째 이어지며 올해 국내 증시에서 무려 233조 원의 자금이 순유출되어 국내 자본시장의 구조적 수급 취약성이 심화되고 있습니다.",
-    "글로벌경제": "미국 증시가 연준의 긴축 기조와 장기 강세장 종료 공포 속에서 전면 급락세를 보이고 있으며, 물가 둔화에도 불구하고 트럼프의 연준 금리 정책 비판 등 정치·경제적 불확실성이 확대되고 있습니다.",
-    "증시금리": "코스피가 5.36% 폭락하며 '검은 금요일'을 맞이한 가운데, 뉴욕증시에서도 엔비디아 등 주요 빅테크 기술주를 중심으로 매도 폭이 깊어지고 국채 금리 하락과 AI 자금 조달 리스크가 겹쳤습니다.",
+    "총평": "뉴욕증시가 AI 이슈와 기술주 중심의 매수세에 힘입어 혼조세로 마감한 가운데, 미 국채 금리 하락과 유가 안정은 국내 증시에 우호적인 환경을 제공할 것으로 보입니다.",
+    "국내거시경제": "미 연준 긴축 경계감과 외국인 이탈 압력이 존재하나, 수출업체 네고 물량이 유입되며 원달러 환율은 1320~1350원 박스권 공방이 예상됩니다.",
+    "글로벌경제": "미국 10년·30년·2년물 국채 수익률이 동반 하락하며 통화정책 완화 기대를 반영했고, 국제 유가 하락이 인플레이션 압력을 완화하고 있습니다.",
+    "증시금리": "나스닥은 기술주 매수세로 1.09% 상승한 반면 다우는 0.31% 하락하는 등 업종별 차별화 장세가 이어지고 있습니다.",
     "부동산정책": "관련 뉴스 없음",
-    "기업산업": "AI 생태계의 자금 조달 우려가 심화되면서 엔비디아를 비롯한 주요 빅테크 종목들의 주가 움직임이 글로벌 증시의 핵심 리스크 요인으로 부각되고 있습니다.",
-    "오늘의투자시사점": "국내외 증시가 동반 급락하며 투자 심리가 극도로 얼어붙었으므로, 추가적인 수급 이탈 여부와 글로벌 기술주 및 연준 정책 방향을 주시하며 철저한 리스크 관리가 필요합니다.",
-    "오늘의한줄": "국내외 증시를 강타한 패닉셀과 외국인 대규모 이탈 속에 철저한 리스크 관리가 최우선인 국면입니다."
+    "기업산업": "K-방산의 단기 수주 둔화 우려 속에서 업계는 AI 및 무인체계 등 첨단 기술 융합을 통해 글로벌 경쟁력 강화와 돌파구 마련에 나서고 있습니다.",
+    "오늘의투자시사점": "미 국채 금리와 유가 하락은 성장주 부담을 낮추는 요인이지만, 환율 변동성에 따른 외국인 수급 변화와 업종별 차별화 흐름에 유의해야 합니다.",
+    "오늘의한줄": "금리와 유가 안정세 속 기술주 중심의 수급 변화와 환율 흐름을 주시하며 대응해야 합니다."
   },
   "top_news": [
     {
       "rank": 1,
-      "region": "국내",
-      "classification": "국내",
-      "source": "Google News Korea",
-      "title": "또 찾아온 '검은 금요일'... 코스피 5.36% 폭락, 외국인 2조 7천억 원 순매도",
-      "display_title": "또 찾아온 '검은 금요일'... 코스피 5.36% 폭락, 외국인 2조 7천억 원 순매도",
-      "original_title": "또다시 ‘검은 금요일’...코스피 5.36% 폭락, 외국인 약 2조7000억원 순매도 - 위키리크스한국",
+      "region": "해외",
+      "classification": "해외",
+      "source": "Google News Global",
+      "title": "AI 충격 이후 월스트리트 혼조 마감: 나스닥 1.09% 상승, 다우 0.31% 하락",
+      "display_title": "AI 충격 이후 월스트리트 혼조 마감: 나스닥 1.09% 상승, 다우 0.31% 하락",
+      "original_title": "Stocks Mixed on Wall Street After AI Shock; Nasdaq Gains 1.09%, Dow Falls 0.31% - www.theconnectmoney.com",
       "summary": [
-        "코스피가 급격한 하락세를 보이며 5% 넘게 폭락했습니다.",
-        "외국인 투자자가 하루 만에 약 2조 7천억 원을 순매도하며 지수를 끌어내렸습니다.",
-        "패닉셀 양상이 나타나며 투자 심리가 크게 얼어붙었습니다."
+        "AI 관련 시장의 기대와 우려가 교차하는 가운데 뉴욕증시가 차별화된 흐름을 보였습니다.",
+        "나스닥 지수는 기술주 매수세에 힘입어 1.09% 상승한 반면, 전통주 위주의 다우 지수는 0.31% 하락했습니다.",
+        "AI 관련 이슈가 주식시장 내 업종별 명암을 가르는 주요 변수로 작용하고 있습니다."
       ],
-      "summary_text": "코스피가 급격한 하락세를 보이며 5% 넘게 폭락했습니다. 외국인 투자자가 하루 만에 약 2조 7천억 원을 순매도하며 지수를 끌어내렸습니다. 패닉셀 양상이 나타나며 투자 심리가 크게 얼어붙었습니다.",
-      "description": "국내 증시가 또다시 '검은 금요일'을 맞이하며 코스피가 5.36% 폭락했고, 외국인 투자자들은 약 2조 7천억 원어치를 순매도하며 대거 이탈했습니다.",
+      "summary_text": "AI 관련 시장의 기대와 우려가 교차하는 가운데 뉴욕증시가 차별화된 흐름을 보였습니다. 나스닥 지수는 기술주 매수세에 힘입어 1.09% 상승한 반면, 전통주 위주의 다우 지수는 0.31% 하락했습니다. AI 관련 이슈가 주식시장 내 업종별 명암을 가르는 주요 변수로 작용하고 있습니다.",
+      "description": "인공지능(AI) 관련 충격과 이슈 이후 뉴욕증시가 혼조세를 보인 가운데, 나스닥은 1%대 상승한 반면 다우 지수는 하락 마감함.",
       "category": "증시·금리",
-      "importance": 10,
-      "market_impact": "부정",
-      "related_sector": "국내증시",
+      "importance": 9,
+      "market_impact": "중립",
+      "related_sector": "인공지능·기술",
       "related_stocks": [
-        "삼성전자",
-        "SK하이닉스"
+        "엔비디아",
+        "테슬라",
+        "알파벳"
       ],
-      "investment_view": "주의",
-      "investment_reason": "외국인의 대규모 이탈과 급락 장세에서는 리스크 관리가 최우선이며 무리한 저가 매수는 자제해야 합니다.",
-      "key_signal": "외국인 순매도 규모 지속 여부 및 국내 증시 지지선",
+      "investment_view": "관심",
+      "investment_reason": "AI 관련 섹터의 변동성은 국내 반도체 및 AI 연관 종목들의 주가에 직접적인 파급력을 갖습니다.",
+      "key_signal": "AI 관련 글로벌 빅테크 기업들의 주가 변동성 및 뉴스 플로우",
       "keywords": [
-        "검은금요일",
-        "코스피폭락",
-        "외국인순매도",
-        "패닉셀"
+        "AI충격",
+        "나스닥",
+        "다우존스",
+        "월스트리트"
       ],
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HZjV4aEVSSTRYS3dUZWExaTlWQmRIbE1zeWc3aDZ1OFo4NjlJd3M3LUVBaEFtaWFIMFg1UG01V3hEWFZDMWMtUzZWcU9yYjN5dFFNZlQ2cGpZWmp0QWUwQVNvdlZOb3YwQUtINWlCeFc?oc=5",
-      "published": "2026-12-11 18:14",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HQ1YzV29maXRnYWcyREY0NXEtSHlEakQzdWhta1VIQ0pZTWlWZUJSTjZCRW1Xa3kzUkdEbmFkMGlJX2x4dzFKNGhWQ2RRbDN2c3lCaGFORnZuM2dET3N1Vg?oc=5",
+      "published": "2026-12-12 08:28",
       "quality": {
-        "title_status": "원문한국어",
+        "title_status": "번역완료",
         "summary_status": "AI요약",
         "analysis_status": "ai"
       }
     },
     {
       "rank": 2,
-      "region": "해외",
-      "classification": "해외",
-      "source": "Google News Global",
-      "title": "'이번 하락은 다르다': 미 증시 전면 급락 속 연준의 장기 강세장 종료 공포 확산",
-      "display_title": "'이번 하락은 다르다': 미 증시 전면 급락 속 연준의 장기 강세장 종료 공포 확산",
-      "original_title": "\"This Dip Is Different\": U.S. Stocks Slump Across the Board – Wall Street Fears Fed Will End the Decade-Long Bull Market - eu.36kr.com",
+      "region": "국내",
+      "classification": "국내",
+      "source": "Google News Korea",
+      "title": "美 긴축 경계·외국인 이탈 vs 수출 네고…환율 1320~1350원 공방 전망",
+      "display_title": "美 긴축 경계·외국인 이탈 vs 수출 네고…환율 1320~1350원 공방 전망",
+      "original_title": "美 긴축 경계·외국인 이탈 vs 수출 네고…환율 1320~1350원 공방 전망 - 세계비즈",
       "summary": [
-        "미국 증시가 전방위적인 급락 국면에 접어들었습니다.",
-        "월가 전문가들은 연준의 긴축적 기조가 장기 강세장을 마감시킬지 우려하고 있습니다.",
-        "과거의 단순 조정 장세와는 다른 구조적 경계감이 형성되고 있습니다."
+        "미국 연준의 긴축 경계감과 국내 증시 외국인 순매도세가 환율 상승 압력으로 작용하고 있습니다.",
+        "반면 수출 업체의 달러 매도(네고) 물량이 상단을 제한하며 1320~1350원 박스권 공방이 예상됩니다.",
+        "환율 변동성은 외국인 투자자의 국내 증시 수급에 직접적인 영향을 미칩니다."
       ],
-      "summary_text": "미국 증시가 전방위적인 급락 국면에 접어들었습니다. 월가 전문가들은 연준의 긴축적 기조가 장기 강세장을 마감시킬지 우려하고 있습니다. 과거의 단순 조정 장세와는 다른 구조적 경계감이 형성되고 있습니다.",
-      "description": "미국 증시가 전면적인 급락세를 보이고 있는 가운데, 월가에서는 연방준비제도(Fed)의 정책이 지난 10년간 이어져 온 강세장을 끝낼 수 있다는 공포가 확산되고 있습니다.",
+      "summary_text": "미국 연준의 긴축 경계감과 국내 증시 외국인 순매도세가 환율 상승 압력으로 작용하고 있습니다. 반면 수출 업체의 달러 매도(네고) 물량이 상단을 제한하며 1320~1350원 박스권 공방이 예상됩니다. 환율 변동성은 외국인 투자자의 국내 증시 수급에 직접적인 영향을 미칩니다.",
+      "description": "미국 통화정책 긴축 우려와 외국인 자금 이탈 압속 속에서도 수출업체 네고 물량 유입으로 원달러 환율이 공방을 벌일 것이라는 전망.",
       "category": "증시·금리",
-      "importance": 9,
-      "market_impact": "부정",
-      "related_sector": "글로벌증시",
+      "importance": 8,
+      "market_impact": "중립",
+      "related_sector": "외환·금융",
       "related_stocks": [
         "미래에셋증권",
         "한국금융지주",
         "NH투자증권"
       ],
-      "investment_view": "주의",
-      "investment_reason": "글로벌 매크로 환경 악화와 연준 정책에 대한 불안감은 국내 증시의 외국인 수급에 직접적 타격을 줍니다.",
-      "key_signal": "연준 통화정책 기조 변화와 뉴욕증시 지지선 방어 여부",
+      "investment_view": "관심",
+      "investment_reason": "환율 흐름에 따라 외국인 수급 및 대형 수출주의 주가 변동성이 확대되기 때문입니다.",
+      "key_signal": "원달러 환율의 1350원 선 돌파 여부 및 외국인 현선물 순매매",
       "keywords": [
-        "미국증시",
-        "연준",
-        "강세장종료",
-        "월가공포"
+        "원달러환율",
+        "미국긴축",
+        "외국인수급",
+        "수출네고"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15RUl5dEFKandKZkVzOEpCdGtSU1M1VDVFWU5yUUlmZGdyZV9ZOUJzSThkVG5RaWliLVdjT1JUcEFmd056OUdiWEV5M3VyWFhMYWRF?oc=5",
-      "published": "2026-12-11 12:14",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkRnYxMG1tQ3Rwemt5U2x2WVVsdU5oN2E2Z25EOXdZcjBOT1V2TWJVM252dkk1cUhERnEwREpJODR2YXd4R2lBcE5kZFJQS21ETkI2Z2daNkYzWUFl?oc=5",
+      "published": "2026-12-12 16:00",
       "quality": {
-        "title_status": "번역완료",
+        "title_status": "원문한국어",
         "summary_status": "AI요약",
         "analysis_status": "ai"
       }
@@ -109,36 +110,36 @@
       "region": "해외",
       "classification": "해외",
       "source": "Google News Global",
-      "title": "물가 둔화에도 나스닥·다우·S&P500 선물 매도세 연장... 트럼프는 연준 금리정책 맹비난",
-      "display_title": "물가 둔화에도 나스닥·다우·S&P500 선물 매도세 연장... 트럼프는 연준 금리정책 맹비난",
-      "original_title": "Nasdaq, Dow, S&P 500 Futures Extend Selloff Despite Cooler Inflation, Nvidia-Led Tech Rout Deepens — Trump Slams Fed’s ‘INSANE’ Rate Policy - Yahoo Finance",
+      "title": "기술주가 주도한 월스트리트 상승세 속 유가 하락 마감",
+      "display_title": "기술주가 주도한 월스트리트 상승세 속 유가 하락 마감",
+      "original_title": "Tech Stocks Drive Wall Street Gains As Oil Tumbles: Markets Wrap - NDTV Profit",
       "summary": [
-        "물가 지표 둔화에도 불구하고 뉴욕증시 선물은 매도세가 지속되었습니다.",
-        "엔비디아를 필두로 한 기술주 매도 폭이 한층 더 깊어졌습니다.",
-        "정치권(트럼프)까지 가세해 연준의 금리 정책을 강도 높게 비판했습니다."
+        "국제 유가 하락이 인플레이션 압력을 완화하며 증시에 호재로 작용했습니다.",
+        "기술주 중심의 매수세가 유입되면서 월스트리트 주요 지수가 상승세를 기록했습니다.",
+        "에너지 가격 안정은 연방준비은행의 금리 정책에도 긍정적인 영향을 미칩니다."
       ],
-      "summary_text": "물가 지표 둔화에도 불구하고 뉴욕증시 선물은 매도세가 지속되었습니다. 엔비디아를 필두로 한 기술주 매도 폭이 한층 더 깊어졌습니다. 정치권(트럼프)까지 가세해 연준의 금리 정책을 강도 높게 비판했습니다.",
-      "description": "인플레이션 압력이 완화되었음에도 불구하고 미국 주가지수 선물의 매도세가 이어졌으며, 엔비디아 중심의 기술주 약세가 심화되는 가운데 트럼프는 연준의 금리 정책을 강하게 비판했습니다.",
+      "summary_text": "국제 유가 하락이 인플레이션 압력을 완화하며 증시에 호재로 작용했습니다. 기술주 중심의 매수세가 유입되면서 월스트리트 주요 지수가 상승세를 기록했습니다. 에너지 가격 안정은 연방준비은행의 금리 정책에도 긍정적인 영향을 미칩니다.",
+      "description": "유가 하락 안정세에 힘입어 기술주가 뉴욕증시의 상승을 주도했다는 시장 종합 마감 리포트.",
       "category": "증시·금리",
-      "importance": 9,
-      "market_impact": "부정",
-      "related_sector": "기술주",
+      "importance": 8,
+      "market_impact": "긍정",
+      "related_sector": "IT·기술",
       "related_stocks": [
-        "미래에셋증권",
-        "한국금융지주",
-        "NH투자증권"
+        "애플",
+        "마이크로소프트",
+        "엔비디아"
       ],
-      "investment_view": "주의",
-      "investment_reason": "정치적 마찰과 기술주 중심의 차익실현 물량이 글로벌 증시 전반의 변동성을 키우고 있습니다.",
-      "key_signal": "미국 기술주 밸류에이션 조정 압력 및 정치적 리스크",
+      "investment_view": "관심",
+      "investment_reason": "기술주 중심의 상승세는 국내 성장주 및 반도체 섹터에 긍정적인 투자 심리를 전파합니다.",
+      "key_signal": "국제유가(WTI 등) 하락세 지속 여부 및 미국 기술주 실적",
       "keywords": [
-        "기술주매도",
-        "물가둔화",
-        "트럼프",
-        "연준금리"
+        "기술주",
+        "월스트리트",
+        "유가하락",
+        "뉴욕증시"
       ],
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWmhWeHBvV2JMYlFzUzBqX3N6MUc5T1p1eWdGZzc2NDZDdnEyZnJFMWo2NWlPTXp4c0hselN5NXBZNTBRS3d5ejRsbHp0dy03M1lGTXVBVGl0VGdGZTZuaGhfWkVLTUFvdDlUUFg0YWRPTU1ORFB2bU1nWFRzUF9IMkxxS1ctTF9hR2F4UnkzclMyZUE?oc=5",
-      "published": "2026-12-11 11:49",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcDFtM1NYcWdDZmhabWc4VnJLQlY2ZzAyTFV4ejRrdDVFVXR4MThFRUR1a0V1RkxWR21vSmxtSXh3NzM0T2NEdUN3a0Uwenh6TXozdllqLUdudnJjYWxzdy1TTlU4cWFOMzJMUlBiNWVhdGNPazlOQ0dmVXEyQmRtZ19mX2RjeDFMdGtiV0FVM3JWb2hmNkN5dEM1eUUyTWtHOTgyM2hGYjlHMVnSAbMBQVVfeXFMTld0V3p3dlJnbmgtT3JsTFBqWFpjcTBSeFBMTE9xVHdXd29JVlZLZWloVzY2b1d3LWlIcENUZF9fYzdGc1BTQ3VDS3VVUXBkV1pSdm9DYlNkYW9ZbklsbkhwTGZRNzZNdnFJRU5FOHFoc1RrSmU3a3lyQ09MR2ZkeGNCbjl6eDhDTnpnbm1FNWZLQ0FFOU5oVS1zUWw2Vm85S3ktaC1GMzdNLXQ2Y2owWVJ6c3M?oc=5",
+      "published": "2026-12-12 10:11",
       "quality": {
         "title_status": "번역완료",
         "summary_status": "AI요약",
@@ -150,36 +151,36 @@
       "region": "국내",
       "classification": "국내",
       "source": "Google News Korea",
-      "title": "외인 '셀 코리아' 10개월째 지속... 올해 국내 증시서 233조 원 순유출",
-      "display_title": "외인 '셀 코리아' 10개월째 지속... 올해 국내 증시서 233조 원 순유출",
-      "original_title": "外人 ‘셀코리아’ 10개월째…올해 증시서 233조 순유출 - 매일경제",
+      "title": "K-방산의 새로운 시험대…수주 둔화 속 AI·무인체계로 돌파구 찾는다",
+      "display_title": "K-방산의 새로운 시험대…수주 둔화 속 AI·무인체계로 돌파구 찾는다",
+      "original_title": "[방산 WEEKLY KOREA] K-방산의 새로운 시험대…수주 둔화 속 AI·무인체계로 돌파구 찾는다 - https://www.climatepol.com/",
       "summary": [
-        "외국인의 한국 증시 순매도 기조가 10개월 연속 이어지고 있습니다.",
-        "올해 한 해 동안 빠져나간 자금만 233조 원 규모에 달합니다.",
-        "국내 자본시장의 구조적 수급 취약성이 심화되고 있습니다."
+        "K-방산의 단기 수주 증가세가 둔화 국면에 접어들면서 새로운 성장 동력이 요구되고 있습니다.",
+        "업계는 AI와 무인 체계 등 첨단 기술 융합을 통해 글로벌 경쟁력 강화에 나서고 있습니다.",
+        "방산 섹터의 중장기 투자 가치는 단순 무기 수출에서 첨단 기술력 확보로 전환되고 있습니다."
       ],
-      "summary_text": "외국인의 한국 증시 순매도 기조가 10개월 연속 이어지고 있습니다. 올해 한 해 동안 빠져나간 자금만 233조 원 규모에 달합니다. 국내 자본시장의 구조적 수급 취약성이 심화되고 있습니다.",
-      "description": "외국인 투자자들의 '셀 코리아' 기조가 10개월째 이어지면서, 올해 국내 증시에서 유출된 자금 규모가 233조 원에 달하는 것으로 집계되었습니다.",
-      "category": "증시·금리",
-      "importance": 9,
-      "market_impact": "부정",
-      "related_sector": "국내증시",
+      "summary_text": "K-방산의 단기 수주 증가세가 둔화 국면에 접어들면서 새로운 성장 동력이 요구되고 있습니다. 업계는 AI와 무인 체계 등 첨단 기술 융합을 통해 글로벌 경쟁력 강화에 나서고 있습니다. 방산 섹터의 중장기 투자 가치는 단순 무기 수출에서 첨단 기술력 확보로 전환되고 있습니다.",
+      "description": "K-방위산업이 전통적 수주 모멘텀 둔화를 극복하기 위해 인공지능(AI)과 무인체계를 결합한 미래 기술력으로 돌파구를 모색하고 있다는 분석.",
+      "category": "기업·산업",
+      "importance": 8,
+      "market_impact": "긍정",
+      "related_sector": "방위산업",
       "related_stocks": [
-        "미래에셋증권",
-        "한국금융지주",
-        "NH투자증권"
+        "한화에어로스페이스",
+        "KAI",
+        "현대로템"
       ],
-      "investment_view": "주의",
-      "investment_reason": "장기적인 외국인 자금 이탈은 대형주 중심의 밸류에이션 하락 압력으로 작용하므로 보수적 접근이 필요합니다.",
-      "key_signal": "외국인 자금의 국내 증시 복귀 시그널 및 수급 개선 여부",
+      "investment_view": "관심",
+      "investment_reason": "방산 기업들의 AI 및 무인체계 투자 확대는 향후 밸류에이션 리레이팅의 계기가 될 수 있습니다.",
+      "key_signal": "방산 기업들의 신기술 개발 및 해외 공동 연구 성과",
       "keywords": [
-        "셀코리아",
-        "외국인순유출",
-        "국내증시",
-        "자본유출"
+        "K방산",
+        "AI",
+        "무인체계",
+        "방위산업"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHS1pWOW9SZjdQVjZkOWVpek9GalRJWlJFeGRfODFYNXZFV3pXS0UtR00tWWlKSmJkWHNJVG13ZEFXeGRpaHdpejVwR0dtNTlpazdTQQ?oc=5",
-      "published": "2026-12-11 17:03",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42X3JxU1J2SlhON29ScHgwclpDOWNhaHlacEN6VW9pZTR5WkU1VEZBRkNONHpnc3pkeHdfZ3VBdTNxQmcyRzJBTEltZndId3lLNkt6OEdwOGRhM0ZyelNCbG41RC1HQXNITW44cQ?oc=5",
+      "published": "2026-12-12 13:25",
       "quality": {
         "title_status": "원문한국어",
         "summary_status": "AI요약",
@@ -191,36 +192,36 @@
       "region": "해외",
       "classification": "해외",
       "source": "Google News Global",
-      "title": "AI 자금 조달 우려 심화와 국채 금리·유가 하락 속 미국 주식 선물 하락",
-      "display_title": "AI 자금 조달 우려 심화와 국채 금리·유가 하락 속 미국 주식 선물 하락",
-      "original_title": "US Stock Futures Fall as AI Financing Concerns Deepen, Treasury Yields Decline and Oil Prices Slide: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance",
+      "title": "미국 채권시장 금리 하락세: 10년·30년·2년물 국채 수익률 동반 하락",
+      "display_title": "미국 채권시장 금리 하락세: 10년·30년·2년물 국채 수익률 동반 하락",
+      "original_title": "US bond market hit by lower yields: Benchmark 10-year Treasury note, 30-year, 2-year yield note down - The Economic Times",
       "summary": [
-        "미국 주요 주식 선물 시장이 일제히 하락세를 기록했습니다.",
-        "AI 자금 조달 우려와 국채 금리 및 유가 하락이 복합적으로 작용했습니다.",
-        "월가에서는 기술주 중심의 매도세가 심화되는 양상입니다."
+        "미국 국채 금리가 전반적으로 하락(채권 가격 상승)하며 채권 시장에 매수세가 유입되었습니다.",
+        "금리 하락은 시장의 통화정책 완화 기대를 반영하며 증시에 안도감을 제공하고 있습니다.",
+        "국채 수익률의 하향 안정은 성장주 밸류에이션 부담을 낮추는 요인입니다."
       ],
-      "summary_text": "미국 주요 주식 선물 시장이 일제히 하락세를 기록했습니다. AI 자금 조달 우려와 국채 금리 및 유가 하락이 복합적으로 작용했습니다. 월가에서는 기술주 중심의 매도세가 심화되는 양상입니다.",
-      "description": "AI 자금 조달 리스크가 대두되고 국채 금리와 유가가 하락하는 가운데, 다우존스, S&P 500, 나스닥 등 미국 주식 선물이 하락세를 보였습니다.",
+      "summary_text": "미국 국채 금리가 전반적으로 하락(채권 가격 상승)하며 채권 시장에 매수세가 유입되었습니다. 금리 하락은 시장의 통화정책 완화 기대를 반영하며 증시에 안도감을 제공하고 있습니다. 국채 수익률의 하향 안정은 성장주 밸류에이션 부담을 낮추는 요인입니다.",
+      "description": "미국 국채 시장에서 벤치마크인 10년물과 30년물, 2년물 국채 수익률이 모두 하락하며 채권 가격이 강세를 보였다는 소식.",
       "category": "증시·금리",
       "importance": 8,
-      "market_impact": "부정",
-      "related_sector": "빅테크·AI",
+      "market_impact": "긍정",
+      "related_sector": "채권·금융",
       "related_stocks": [
-        "SK이노베이션",
-        "S-Oil",
-        "한국전력"
+        "미래에셋증권",
+        "한국금융지주",
+        "NH투자증권"
       ],
-      "investment_view": "주의",
-      "investment_reason": "글로벌 기술주 전반의 투자 심리 위축이 국내 증시에도 하방 압력으로 작용할 수 있습니다.",
-      "key_signal": "미국 기술주 중심의 변동성과 AI 관련 자금줄 경색 여부",
+      "investment_view": "관심",
+      "investment_reason": "미 국채 금리 하락은 주식시장, 특히 성장주와 기술주의 투자 심리를 개선시키는 핵심 요인입니다.",
+      "key_signal": "미국 10년물 국채 금리의 추가 하락 안정 여부",
       "keywords": [
-        "미국증시",
-        "AI자금조달",
-        "기술주하락",
-        "주식선물"
+        "미국국채",
+        "국채금리",
+        "채권시장",
+        "수익률하락"
       ],
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY3lST2g4UXhXRF9wWF9GeWdvZ0Ytcm5QNk1qQ2pmc0xzLWw2UE55c0R3RGFSbVVVY3FwY0ROeHZlazZJclU5TmxBZDBDRkVaS2JsYTdPclJLLW1kbUdsM2xOQWFnc2h2Q0FXdjdTeFhIb2JZeE1pSU8yLURiVThWRXVGb2R3TDhsT182SWxKdlMyN1k?oc=5",
-      "published": "2026-12-11 18:58",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNY1NmNy1WZHVrSVBzeEJOTkRad2o5cGZMeWRKU2t1OXBLMzYxZlpRWUpGR09HdVMteDJaSXJiQnlXcVhyWWZmeUxZbDNHVE5obW5RdG1EOTdKcEhUNWtUYV85MXB4VjRzZkt2WUNGMXJnVUx2LTdQWkpKNldnOFQ1OGhBWUJaTG51aEJWSnBxSDZyTlZNbFg5SGJUUGZBVVU0MWFUNXhHZDFPQ2VBN3pUdGtPa3V4SmUzTlVub1RXcUlEYnpKNkdIZ3JLZ3FWUHl4bnFhaFdQcWVLbjE0Vi15QVJRcmlVaDRDUkd0cTdWYWFHRzE0VmlERnZB0gH_AUFVX3lxTFBVTk9fazNjV1BBWklSMzkxaGJEOGdXcnNSRXlmamJ6anlpSENDTV9YaFM2UENnXzdKRjdZUFpab1VCa2U0SWN1bXRwM3ZQSEVWXzU5djU3aW9KMm9oVVZBYWUyaENocHpIYjdBb3gwcWZOR0R3XzhuVm9NRnc3bWNtbDlfNVFtWUdycTVkZHFZenM1enVYUmlMeDJUNnpZZjdEdzl1Y0lRSkFTcGNuWWlVN3lrWDNveE1XdVZnTEoyMVZ0bXNBQzBiQ183OHhBMzZ3dXZYUjRaSTZmUjNFdmNZVzFQc0dvY3dpbHgxbkhGenhnU3ZOT0hJTEl0M3dVRQ?oc=5",
+      "published": "2026-12-12 08:35",
       "quality": {
         "title_status": "번역완료",
         "summary_status": "AI요약",
@@ -232,36 +233,36 @@
       "region": "해외",
       "classification": "해외",
       "source": "Google News Global",
-      "title": "추가 금리 인상 베팅 속 AI 자금 조달 리스크 부각에 S&P500·나스닥 선물 약세",
-      "display_title": "추가 금리 인상 베팅 속 AI 자금 조달 리스크 부각에 S&P500·나스닥 선물 약세",
-      "original_title": "S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes — NVDA, AFRM, HIMS, CAT In Focus - Yahoo Finance",
+      "title": "다우·S&P500·나스닥 전망: 산타 랠리에 제동이 걸렸나?",
+      "display_title": "다우·S&P500·나스닥 전망: 산타 랠리에 제동이 걸렸나?",
+      "original_title": "Dow Jones, S&P 500 and Nasdaq Forecast: Is the Santa Claus Rally in Trouble? - CryptoRank",
       "summary": [
-        "금리 인상 베팅이 강화되는 와중에 AI 생태계의 자금 조달 우려가 부각되었습니다.",
-        "S&P500 및 나스닥 선물이 동반 하락세를 기록했습니다.",
-        "엔비디아를 비롯한 주요 빅테크 종목들의 주가 움직임이 시장의 핵심 관전 포인트입니다."
+        "연말 주식시장의 핵심 이벤트인 산타 랠리의 지속 여부에 대한 우려와 기대가 공존하고 있습니다.",
+        "최근 증시 변동성 확대 속에서 주요 지수들의 향방에 투자자들의 이목이 집중되고 있습니다.",
+        "연말 수급 변화와 매크로 지표에 따른 증시 변동성에 대비할 필요가 있습니다."
       ],
-      "summary_text": "금리 인상 베팅이 강화되는 와중에 AI 생태계의 자금 조달 우려가 부각되었습니다. S&P500 및 나스닥 선물이 동반 하락세를 기록했습니다. 엔비디아를 비롯한 주요 빅테크 종목들의 주가 움직임이 시장의 핵심 관전 포인트입니다.",
-      "description": "추가 금리 인상 전망이 이어지는 가운데 AI 자금 조달 관련 위험이 대두되면서 S&P500과 나스닥 선물이 하락세를 보였고, 엔비디아(NVDA) 등이 주목받고 있습니다.",
+      "summary_text": "연말 주식시장의 핵심 이벤트인 산타 랠리의 지속 여부에 대한 우려와 기대가 공존하고 있습니다. 최근 증시 변동성 확대 속에서 주요 지수들의 향방에 투자자들의 이목이 집중되고 있습니다. 연말 수급 변화와 매크로 지표에 따른 증시 변동성에 대비할 필요가 있습니다.",
+      "description": "다우존스, S&P 500, 나스닥 지수의 향방과 연말 산타 랠리의 가능성에 대한 시장 분석 기사.",
       "category": "증시·금리",
-      "importance": 8,
-      "market_impact": "부정",
-      "related_sector": "AI·반도체",
+      "importance": 7,
+      "market_impact": "중립",
+      "related_sector": "증권",
       "related_stocks": [
-        "네이버",
-        "카카오",
-        "삼성전자"
+        "미래에셋증권",
+        "한국금융지주",
+        "NH투자증권"
       ],
-      "investment_view": "주의",
-      "investment_reason": "AI 관련 투자의 지속 가능성에 대한 의구심이 관련 밸류체인 전반에 부담을 주고 있습니다.",
-      "key_signal": "AI 관련주 수급 동향 및 추가 금리 인상 가능성",
+      "investment_view": "중립",
+      "investment_reason": "연말 증시 방향성을 가늠할 수 있는 중요한 변곡점으로 단기 변동성에 유의해야 합니다.",
+      "key_signal": "주요 지수들의 연말 저항선 돌파 여부와 외국인 수급 동향",
       "keywords": [
-        "AI자금조달",
-        "금리인상",
-        "나스닥선물",
-        "엔비디아"
+        "산타랠리",
+        "월스트리트",
+        "증시전망",
+        "나스닥"
       ],
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMVRjQVFuSDN5U0Zvb1hpbUN5MjJYR2QwS181TzRpbV9XR21XZVNsbURVekE2WFhpYXR2UTAxdTAtOVI4R1JPQk1ma0VaSTdIcGN0dEU0Q1lqbklnUVFFaV9jZnc5WGFtbXY0ZHhrbjhRNU81VHkzVml5UzhfYXg0eGhCd05kM09aTW9WTFdnTktXZms?oc=5",
-      "published": "2026-12-11 09:12",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMFRzc09LdnA2N09HRUUxVU9nbVFyVGUwNWp5TGpEdFFyUkh3QVNyUTVDaXdTT2R6Q3pIZHBaY1JKb2FiWHc3Q0JLR2o5UTM2LU4yUzUyNjZvZkpPUmtvQ3VnaURDb2gtWkVKUkE0WGRqbnhBdzdKNDNfaFlPX1hsNXhsdjFfR08wZGk2S3BGQTBJWXFqbmZaU2d0OG9VdlpNX1dFWlJOak9aQk5pWEluWElvX0RNQQ?oc=5",
+      "published": "2026-12-12 13:56",
       "quality": {
         "title_status": "번역완료",
         "summary_status": "AI요약",
@@ -272,18 +273,17 @@
   "watchlist": [
     {
       "rank": 1,
-      "name": "삼성전자",
+      "name": "한화에어로스페이스",
       "market": "KOSPI",
-      "sector": "반도체",
-      "opinion": "주의",
-      "reason": "외국인의 대규모 순매도와 AI 자금 조달 리스크가 겹치며 국내 증시 하락을 주도하고 있어 보수적인 접근이 필요합니다.",
+      "sector": "방위산업",
+      "opinion": "관심",
+      "reason": "방산 기업들의 AI 및 무인체계 투자 확대 뉴스가 전해지면서 향후 기술 경쟁력 강화에 따른 밸류에이션 리레이팅 가능성이 주목받고 있습니다.",
       "check_points": [
-        "외국인 수급 동향 및 추가 이탈 여부",
-        "글로벌 AI 및 반도체 섹터 투자 심리 회복 여부"
+        "AI 및 무인체계 관련 신규 수주 모멘텀",
+        "방산 섹터 전반의 수출 둔화 우려 완화 여부"
       ],
       "related_news_titles": [
-        "또 찾아온 '검은 금요일'... 코스피 5.36% 폭락, 외국인 2조 7천억 원 순매도",
-        "추가 금리 인상 베팅 속 AI 자금 조달 리스크 부각에 S&P500·나스닥 선물 약세"
+        "K-방산의 새로운 시험대…수주 둔화 속 AI·무인체계로 돌파구 찾는다"
       ]
     },
     {
@@ -291,46 +291,46 @@
       "name": "SK하이닉스",
       "market": "KOSPI",
       "sector": "반도체",
-      "opinion": "주의",
-      "reason": "글로벌 기술주 조정 및 외국인 '셀 코리아' 기조 속에서 대형 반도체주 중심의 밸류에이션 하락 압력이 커지고 있습니다.",
+      "opinion": "관심",
+      "reason": "월스트리트의 기술주 중심 상승세와 나스닥 반등이 국내 대형 반도체 및 AI 연관 종목들의 투자 심리에 긍정적인 영향을 미칠 것으로 예상됩니다.",
       "check_points": [
-        "글로벌 기술주 선물 지수 흐름",
-        "단기 급락에 따른 저가 매수세 유입 여부"
+        "미국 증시의 AI 및 기술주 흐름 지속 여부",
+        "외국인 수급 유입 강도"
       ],
       "related_news_titles": [
-        "또 찾아온 '검은 금요일'... 코스피 5.36% 폭락, 외국인 2조 7천억 원 순매도"
+        "AI 충격 이후 월스트리트 혼조 마감: 나스닥 1.09% 상승, 다우 0.31% 하락",
+        "기술주가 주도한 월스트리트 상승세 속 유가 하락 마감"
       ]
     },
     {
       "rank": 3,
       "name": "미래에셋증권",
       "market": "KOSPI",
-      "sector": "증권",
-      "opinion": "주의",
-      "reason": "미 증시 급락과 외국인의 장기적인 국내 증시 자금 이탈로 인해 증권 업종 전반의 투자 심리가 위축되고 있습니다.",
+      "sector": "증권·금융",
+      "opinion": "관심",
+      "reason": "미 국채 금리 하락세가 증권주를 포함한 금융시장의 투자 심리 개선에 우호적인 환경을 조성하고 있습니다.",
       "check_points": [
-        "국내 증시 거래대금 감소 추이",
-        "글로벌 매크로 지표 및 미 연준 정책 변화"
+        "미국 국채 수익률 하락세 안착 여부",
+        "환율 변동에 따른 외국인 자금 이탈 압력 완화"
       ],
       "related_news_titles": [
-        "'이번 하락은 다르다': 미 증시 전면 급락 속 연준의 장기 강세장 종료 공포 확산",
-        "외인 '셀 코리아' 10개월째 지속... 올해 국내 증시서 233조 원 순유출"
+        "미국 채권시장 금리 하락세: 10년·30년·2년물 국채 수익률 동반 하락",
+        "美 긴축 경계·외국인 이탈 vs 수출 네고…환율 1320~1350원 공방 전망"
       ]
     },
     {
       "rank": 4,
-      "name": "네이버",
+      "name": "현대차",
       "market": "KOSPI",
-      "sector": "IT/AI",
-      "opinion": "주의",
-      "reason": "AI 자금 조달 우려와 기술주 중심의 차익실현 물량이 출회되면서 국내 성장주 전반에 하방 압력으로 작용하고 있습니다.",
+      "sector": "자동차·수출",
+      "opinion": "관심",
+      "reason": "원달러 환율 공방 속에서 대형 수출주의 주가 변동성 확대가 예상됨에 따라 실적과 환율 연동 효과를 점검할 필요가 있습니다.",
       "check_points": [
-        "미국 빅테크 및 AI 관련주 주가 흐름",
-        "성장주 밸류에이션 부담 완화 여부"
+        "원달러 환율 1320~1350원 구간 내 등락 추이",
+        "외국인 및 기관의 대형 수출주 수급 동향"
       ],
       "related_news_titles": [
-        "물가 둔화에도 나스닥·다우·S&P500 선물 매도세 연장... 트럼프는 연준 금리정책 맹비난",
-        "추가 금리 인상 베팅 속 AI 자금 조달 리스크 부각에 S&P500·나스닥 선물 약세"
+        "美 긴축 경계·외국인 이탈 vs 수출 네고…환율 1320~1350원 공방 전망"
       ]
     }
   ],
