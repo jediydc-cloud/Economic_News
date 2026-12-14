@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13 18:26",
-  "analysis_date": "2026-12-13",
+  "generated_at": "2026-12-14 18:50",
+  "analysis_date": "2026-12-14",
   "project_overview": {
     "project_name": "경제 뉴스 브리프",
     "purpose": "국내외 경제·증시·금리·부동산·기업 뉴스를 자동 수집·분석하여 투자 판단에 참고할 수 있는 일일 브리프를 제공하는 시스템",
@@ -13,55 +13,54 @@
     "final_deliverable": "Economic_News 홈페이지용 data.json"
   },
   "brief": {
-    "총평": "미 연준의 금리 인상 기조와 AI 자금난 우려로 글로벌 증시가 큰 폭으로 조정을 받았으며, 국내 증시와 부동산 시장 역시 하방 압력을 받고 있습니다.",
-    "국내거시경제": "연준의 금리 인상과 AI 관련 자금 경색 우려가 겹치면서 코스피 급락 및 서울 집값 2주 연속 하락 등 국내 거시경제 지표가 다소 위축된 모습을 보이고 있습니다.",
-    "글로벌경제": "뉴욕증시에서 다우 지수가 급락세를 보였고, 연준의 매파적 스탠스와 중앙은행들의 정책 결정을 앞둔 경계감이 글로벌 시장 전반을 지배하고 있습니다.",
-    "증시금리": "미국 증시의 급락과 연준의 매파적 기조, S&P 500의 약세장 진입 우려 등이 맞물려 국내외 증시와 금리 관련 변동성이 확대되었습니다.",
-    "부동산정책": "금리 인상 여파로 서울 집값이 2주째 하락세를 기록하며 부동산 시장의 조정 국면이 이어지고 있습니다.",
-    "기업산업": "삼성전자와 SK하이닉스가 반도체 초호황의 수혜를 입는 반면, LG는 보안 비상, 현대차는 미래 투자를 지속하는 등 기업별 차별화가 진행 중입니다.",
-    "오늘의투자시사점": "대외 불확실성과 금리 리스크가 상존하는 구간인 만큼, 변동성에 대비하고 실적이 뒷받침되는 우량주 위주로 보수적인 접근이 필요합니다.",
-    "오늘의한줄": "매파적 연준과 AI 자금난 우려에 따른 글로벌 증시 변동성 확대 속에서 리스크 관리가 최우선인 시점입니다."
+    "총평": "외국인의 대규모 순매도에도 불구하고 저가 매수세가 유입되며 국내 증시는 반등에 성공했으나, 글로벌 시장은 연준의 금리 정책과 AI 주도주 매도세로 변동성이 확대되는 혼조세를 보이고 있습니다.",
+    "국내거시경제": "코스피는 외국인의 1조 원대 순매도에도 불구하고 개인과 기관의 방어로 1.32% 반등하며 5130선을 회복했고, 코스닥은 3.71% 급등하며 강한 하방 경직성과 기술적 반등의 탄력을 증명했습니다.",
+    "글로벌경제": "미국 증시는 반등 모멘텀이 주춤하며 주요 지수 핵심 지지선 테스트를 임박해 있고, 연준의 금리 정책 우려와 AI 관련주 매도세가 집중되면서 글로벌 증시 전반의 변동성 확대 요인으로 작용하고 있습니다.",
+    "증시금리": "미국 채권 수익률 곡선 평탄화로 사이클 바닥 시그널이 포착되어 시장이 바닥 국면에 근접했다는 분석이 나오는 가운데, 반등 시 고베타주와 성장주 중심의 접근이 제안되고 있습니다.",
+    "부동산정책": "관련 뉴스 없음",
+    "기업산업": "베인앤컴퍼니는 올 한해 AI 인프라 분야에 7,800억 달러의 막대한 투자가 집행되며 향후 6조 달러 규모의 거대 시장을 창출할 것으로 전망해 관련 밸류체인의 장기 성장 동력을 확인했습니다.",
+    "오늘의투자시사점": "글로벌 증시의 변동성과 AI 관련주 매도세에 주의하되, 국내 증시의 기술적 반등 흐름과 채권 시장의 바닥 시그널을 참고하여 낙폭 과대 성장주 및 AI 인프라 밸류체인에 대한 선별적 관심을 유지해야 합니다.",
+    "오늘의한줄": "글로벌 변동성 속에서도 국내 증시의 하방 경직성이 확인된 만큼, 낙폭 과대 성장주와 AI 인프라 밸류체인을 중심으로 한 선별적 접근이 필요합니다."
   },
   "top_news": [
     {
       "rank": 1,
-      "region": "해외",
-      "classification": "해외",
-      "source": "Google News Global",
-      "title": "Warren Buffett Called Economic Forecasts an \"Expensive Distraction.\" History Says He Was Right About the Stock Market. - Nasdaq",
-      "display_title": "Warren Buffett Called Economic Forecasts an \"Expensive Distraction.\" History Says He Was Right About the Stock Market. - Nasdaq",
-      "original_title": "Warren Buffett Called Economic Forecasts an \"Expensive Distraction.\" History Says He Was Right About the Stock Market. - Nasdaq",
+      "region": "국내",
+      "classification": "국내",
+      "source": "Google News Korea",
+      "title": "베인앤컴퍼니: 올해 AI 인프라 7,800억 달러… 6조 달러 시장 창출 시기",
+      "display_title": "베인앤컴퍼니: 올해 AI 인프라 7,800억 달러… 6조 달러 시장 창출 시기",
+      "original_title": "[베인의 위닝 전략] AI 인프라에 올해만 7800억달러…이제는 ‘6조달러 시장’을 창출할 때 - Bain & Company",
       "summary": [
-        "Warren Buffett Called Economic Forecasts an \"Expensive Distraction.\" History Says He Was Right About the Stock Market.",
-        "Nasdaq",
-        "증시·금리 관점에서 후속 흐름을 지켜볼 필요가 있습니다."
+        "올 한해 AI 인프라 분야에 막대한 7,800억 달러 투자 집행",
+        "향후 6조 달러 규모의 거대 시장 창출 가능성 제기",
+        "관련 밸류체인 기업들의 장기 성장 동력 확보 확인"
       ],
-      "summary_text": "Warren Buffett Called Economic Forecasts an \"Expensive Distraction.\" History Says He Was Right About the Stock Market. Nasdaq 증시·금리 관점에서 후속 흐름을 지켜볼 필요가 있습니다.",
-      "description": "Warren Buffett Called Economic Forecasts an \"Expensive Distraction.\" History Says He Was Right About the Stock Market. Nasdaq",
-      "category": "증시·금리",
-      "importance": 5,
-      "market_impact": "중립",
-      "related_sector": "금융/증권",
+      "summary_text": "올 한해 AI 인프라 분야에 막대한 7,800억 달러 투자 집행 향후 6조 달러 규모의 거대 시장 창출 가능성 제기 관련 밸류체인 기업들의 장기 성장 동력 확보 확인",
+      "description": "글로벌 컨설팅업체 베인은 올해 AI 인프라 투자가 7,800억 달러에 달하며 이제 거대한 6조 달러 시장을 열어갈 때라고 진단했습니다.",
+      "category": "기업·산업",
+      "importance": 9,
+      "market_impact": "긍정",
+      "related_sector": "AI·인프라",
       "related_stocks": [
-        "미래에셋증권",
-        "한국금융지주",
-        "NH투자증권"
+        "삼성전자",
+        "SK하이닉스"
       ],
-      "investment_view": "중립",
-      "investment_reason": "금리와 유동성 변화는 시장 전반 밸류에이션과 자금 흐름에 직접 영향을 줄 수 있어 주목할 필요가 있습니다.",
-      "key_signal": "금리 방향성과 시장 유동성 흐름 확인",
+      "investment_view": "관심",
+      "investment_reason": "구조적 성장이 기대되는 AI 인프라 시장의 확장성에 주목할 필요가 있습니다.",
+      "key_signal": "AI 인프라 관련 기업들의 수주 및 투자 집행 속도",
       "keywords": [
-        "an",
-        "buffett",
-        "called",
-        "distraction"
+        "AI인프라",
+        "베인앤컴퍼니",
+        "반도체",
+        "장기성장"
       ],
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc20wUXRjTFNMV3dya2Vmd3ZlSHVUNDkyVEs5LWpOOXR3OGFqcmotdGRIRXZsM0ZYUWV4Mmo4Zm1neXU0NTRoRUpLU0N2X25lNVBCSENvcU1rVDZScG1jbXF3a2R5S1daZGVxeVVhdnlxT0xvaDR4S1pEOGxleHhWQTUzelAyaVFhcUR6WllZWDluaW5IVHJWR0xoRTVBbjN1RlUzWExDZ3pRbWYybnQtMm1Ob0p2T2JKZTdKeg?oc=5",
-      "published": "2026-12-13 13:33",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWam9XR0dUNUM1bTN0cWk2WnBrWHllc0x5QWNpRkVUYkZpWUFPcEs4ZXItclA2ZHdHSlRGVkVFSHcycWQza3BOc2t4bEd1dEtRdTlPV1Y5eVJuc2JGWEF1V2E0TS1XeU5vOVdYZg?oc=5",
+      "published": "2026-12-14 14:20",
       "quality": {
-        "title_status": "원문표시",
-        "summary_status": "기본정리",
-        "analysis_status": "fallback"
+        "title_status": "원문한국어",
+        "summary_status": "AI요약",
+        "analysis_status": "ai"
       }
     },
     {
@@ -69,40 +68,40 @@
       "region": "해외",
       "classification": "해외",
       "source": "Google News Global",
-      "title": "Dow Tumbles 1,587 Points; AI Funding Fears and Fed Hike Drive Sell-off - scanx.trade",
-      "display_title": "Dow Tumbles 1,587 Points; AI Funding Fears and Fed Hike Drive Sell-off - scanx.trade",
-      "original_title": "Dow Tumbles 1,587 Points; AI Funding Fears and Fed Hike Drive Sell-off - scanx.trade",
+      "title": "주간 시장 동향: 연준 금리 인상 및 AI 관련 매도세 집중",
+      "display_title": "주간 시장 동향: 연준 금리 인상 및 AI 관련 매도세 집중",
+      "original_title": "Weekly market news: Fed hike and AI selloff in focus - ThinkMarkets",
       "summary": [
-        "Dow Tumbles 1,587 Points; AI Funding Fears and Fed Hike Drive Sell-off - scanx.trade",
-        "Dow Tumbles 1,587 Points; AI Funding Fears and Fed Hike Drive Sell-off scanx.trade",
-        "증시·금리 관련 투자 판단에 참고할 만한 흐름입니다."
+        "연준의 금리 정책 방향에 시장의 이목이 집중됨",
+        "그동안 주도주였던 AI 관련주를 중심으로 매도세 출회",
+        "글로벌 증시 전반의 변동성 확대 요인으로 작용"
       ],
-      "summary_text": "Dow Tumbles 1,587 Points; AI Funding Fears and Fed Hike Drive Sell-off - scanx.trade Dow Tumbles 1,587 Points; AI Funding Fears and Fed Hike Drive Sell-off scanx.trade 증시·금리 관련 투자 판단에 참고할 만한 흐름입니다.",
-      "description": "Dow Tumbles 1,587 Points; AI Funding Fears and Fed Hike Drive Sell-off scanx.trade",
+      "summary_text": "연준의 금리 정책 방향에 시장의 이목이 집중됨 그동안 주도주였던 AI 관련주를 중심으로 매도세 출회 글로벌 증시 전반의 변동성 확대 요인으로 작용",
+      "description": "연방준비제도의 금리 움직임과 AI 섹터의 차익실현 매도세가 이번 주 글로벌 증시의 핵심 화두로 떠올랐습니다.",
       "category": "증시·금리",
-      "importance": 5,
-      "market_impact": "중립",
-      "related_sector": "AI/소프트웨어",
+      "importance": 8,
+      "market_impact": "부정",
+      "related_sector": "기술주",
       "related_stocks": [
         "네이버",
         "카카오",
         "삼성전자"
       ],
-      "investment_view": "중립",
-      "investment_reason": "금리와 유동성 변화는 시장 전반 밸류에이션과 자금 흐름에 직접 영향을 줄 수 있어 주목할 필요가 있습니다.",
-      "key_signal": "금리 방향성과 시장 유동성 흐름 확인",
+      "investment_view": "주의",
+      "investment_reason": "AI 섹터의 일시적 조정과 금리 불확실성이 겹치며 리스크 관리가 필요하기 때문입니다.",
+      "key_signal": "연준 주요 인사의 발언 및 AI 관련 대형주 주가 흐름",
       "keywords": [
-        "587",
-        "ai",
-        "dow",
-        "drive"
+        "연준",
+        "금리인상",
+        "AI매도세",
+        "글로벌증시"
       ],
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYTZxSkNCTllPT3cxNEpPRTdJdkNwQ3JHeVNVTVVkRXhhVGlWVDVvMlVVd242NmFyaDhrSm5fVmlzVXg4Tkl6NE03aGVCb3Z6UDZXcmRpaEIzdUJVTjdDbm9kaFNiNXM5SGQ1N1hZMVFCcF9VazhRX0lWcW1VNlJVRlFkMmROR3BqNGlaQ3pELU5LZXdBN0F5RjJ5WGxuWlRjMnhVdWdBMWJxWmcyQ3h4MnRB?oc=5",
-      "published": "2026-12-13 17:23",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdkh4dWo4SUw4MVlIUXZyWWdaQ2JtRWUzMHQ4YUlIRzhxZXNvZS04TFRKYzVZZW9oR1g5SUxtX1lMWGE5bEtOT0xHampYMkUtaERIcU1FalZSTFo4LWdKWXBfYlNVaXlMQzRNUERKbHR6RHNyQ0dUUTMzTlJFUVBwM3ZnaVRhZzNxV0ZMRm5UWTJscEU?oc=5",
+      "published": "2026-12-14 18:32",
       "quality": {
-        "title_status": "원문표시",
-        "summary_status": "기본정리",
-        "analysis_status": "fallback"
+        "title_status": "번역완료",
+        "summary_status": "AI요약",
+        "analysis_status": "ai"
       }
     },
     {
@@ -110,81 +109,81 @@
       "region": "해외",
       "classification": "해외",
       "source": "Google News Global",
-      "title": "X posts: Fed hawkishness and upcoming central-bank decisions frame the week ahead - Digg",
-      "display_title": "X posts: Fed hawkishness and upcoming central-bank decisions frame the week ahead - Digg",
-      "original_title": "X posts: Fed hawkishness and upcoming central-bank decisions frame the week ahead - Digg",
+      "title": "하나증권: 미국 수익률 곡선 제로 접근, 시장 바닥 근접… 고베타·성장주 주목",
+      "display_title": "하나증권: 미국 수익률 곡선 제로 접근, 시장 바닥 근접… 고베타·성장주 주목",
+      "original_title": "US Yield Curve Nears Zero: Hana Securities Says Market Is Close to a Bottom, Eyes High-Beta and Growth Stocks - BigGo Finance",
       "summary": [
-        "X posts: Fed hawkishness and upcoming central-bank decisions frame the week ahead - Digg",
-        "X posts: Fed hawkishness and upcoming central-bank decisions frame the week ahead Digg",
-        "증시·금리 관련 투자 판단에 참고할 만한 흐름입니다."
+        "미국 채권 수익률 곡선 평탄화로 사이클 바닥 시그널 포착",
+        "하나증권, 시장이 바닥 국면에 근접했다고 분석",
+        "반등 시 낙폭이 컸던 고베타주와 성장주 중심의 접근 제안"
       ],
-      "summary_text": "X posts: Fed hawkishness and upcoming central-bank decisions frame the week ahead - Digg X posts: Fed hawkishness and upcoming central-bank decisions frame the week ahead Digg 증시·금리 관련 투자 판단에 참고할 만한 흐름입니다.",
-      "description": "X posts: Fed hawkishness and upcoming central-bank decisions frame the week ahead Digg",
+      "summary_text": "미국 채권 수익률 곡선 평탄화로 사이클 바닥 시그널 포착 하나증권, 시장이 바닥 국면에 근접했다고 분석 반등 시 낙폭이 컸던 고베타주와 성장주 중심의 접근 제안",
+      "description": "미국 국채 수익률 곡선이 제로에 수렴하면서 시장이 바닥권에 근접했다고 하나증권이 진단하며 고베타 및 성장주를 주목할 것을 권고했습니다.",
       "category": "증시·금리",
-      "importance": 5,
-      "market_impact": "중립",
-      "related_sector": "은행",
+      "importance": 8,
+      "market_impact": "긍정",
+      "related_sector": "증권·성장주",
       "related_stocks": [
-        "KB금융",
-        "신한지주",
-        "하나금융지주"
+        "미래에셋증권",
+        "한국금융지주",
+        "NH투자증권"
       ],
-      "investment_view": "중립",
-      "investment_reason": "금리와 유동성 변화는 시장 전반 밸류에이션과 자금 흐름에 직접 영향을 줄 수 있어 주목할 필요가 있습니다.",
-      "key_signal": "금리 방향성과 시장 유동성 흐름 확인",
+      "investment_view": "관심",
+      "investment_reason": "하락 국면 진정 후 반등 시 탄력성이 좋은 성장주 선점 기회가 될 수 있습니다.",
+      "key_signal": "미국 국채 금리 및 장단기 스프레드 동향",
       "keywords": [
-        "ahead",
-        "bank",
-        "central",
-        "decisions"
+        "하나증권",
+        "수익률곡선",
+        "바닥론",
+        "성장주"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkeU4xNzV4RS02REQxSkoxYVdicWI1MzJUenFMM3I1bEstZ1h0Sjh1TXJxSGxNUmVHcVZRbWhtc0w2YmhvQUhvSTlJUUJEX1VrYlE?oc=5",
-      "published": "2026-12-13 16:21",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5saWNnR1RjdjI3emdfTzVic3hxcklWR1pqQVpjT2NTSDRFMG15WVo0dU85ZXNEeHJ3YXExbTlRVTNjLUlvd29SS0dzV1pWRnp0U1lWU3QxVHJDWTBvRVk1MnprZENITk1ZdE5KdVJ4MjhJRzlCaUE?oc=5",
+      "published": "2026-12-14 11:55",
       "quality": {
-        "title_status": "원문표시",
-        "summary_status": "기본정리",
-        "analysis_status": "fallback"
+        "title_status": "번역완료",
+        "summary_status": "AI요약",
+        "analysis_status": "ai"
       }
     },
     {
       "rank": 4,
-      "region": "해외",
-      "classification": "해외",
-      "source": "Google News Global",
-      "title": "Is the S&P 500 Heading Into a Bear Market? Bank of America's 10-Point Checklist Weighs In - BeInCrypto",
-      "display_title": "Is the S&P 500 Heading Into a Bear Market? Bank of America's 10-Point Checklist Weighs In - BeInCrypto",
-      "original_title": "Is the S&P 500 Heading Into a Bear Market? Bank of America's 10-Point Checklist Weighs In - BeInCrypto",
+      "region": "국내",
+      "classification": "국내",
+      "source": "Google News Korea",
+      "title": "[마감시황] 코스피, 저가 매수세 유입에 1.32% 반등… 코스닥은 3.71% 급등",
+      "display_title": "[마감시황] 코스피, 저가 매수세 유입에 1.32% 반등… 코스닥은 3.71% 급등",
+      "original_title": "[마감시황] 코스피,저가 매수세에 1.32% 반등...코스닥 3.71% 상승 - 한양경제",
       "summary": [
-        "Is the S&P 500 Heading Into a Bear Market?",
-        "Bank of America's 10-Point Checklist Weighs In BeInCrypto",
-        "증시·금리 관점에서 후속 흐름을 지켜볼 필요가 있습니다."
+        "코스피 저가 매수세 유입으로 1.32% 상승 마감",
+        "코스닥은 3.71% 급등하며 상대적으로 강한 탄력 과시",
+        "국내 증시 낙폭 과대에 따른 기술적 반등 성공"
       ],
-      "summary_text": "Is the S&P 500 Heading Into a Bear Market? Bank of America's 10-Point Checklist Weighs In BeInCrypto 증시·금리 관점에서 후속 흐름을 지켜볼 필요가 있습니다.",
-      "description": "Is the S&P 500 Heading Into a Bear Market? Bank of America's 10-Point Checklist Weighs In BeInCrypto",
+      "summary_text": "코스피 저가 매수세 유입으로 1.32% 상승 마감 코스닥은 3.71% 급등하며 상대적으로 강한 탄력 과시 국내 증시 낙폭 과대에 따른 기술적 반등 성공",
+      "description": "코스피가 저가 매수 유입에 힘입어 1%대 반등에 성공했으며, 코스닥은 3% 넘게 급등하며 강한 회복세를 보였습니다.",
       "category": "증시·금리",
-      "importance": 5,
-      "market_impact": "중립",
-      "related_sector": "은행",
+      "importance": 8,
+      "market_impact": "긍정",
+      "related_sector": "국내증시",
       "related_stocks": [
-        "KB금융",
-        "신한지주",
-        "하나금융지주"
+        "미래에셋증권",
+        "한국금융지주",
+        "NH투자증권"
       ],
-      "investment_view": "중립",
-      "investment_reason": "금리와 유동성 변화는 시장 전반 밸류에이션과 자금 흐름에 직접 영향을 줄 수 있어 주목할 필요가 있습니다.",
-      "key_signal": "금리 방향성과 시장 유동성 흐름 확인",
+      "investment_view": "관심",
+      "investment_reason": "급락 이후 저가 매수세가 유입되며 지지력을 확인했기 때문에 단기 트레이딩 기회 모색이 가능합니다.",
+      "key_signal": "외국인 및 기관의 수급 추이",
       "keywords": [
-        "10",
-        "500",
-        "america",
-        "bank"
+        "코스피",
+        "코스닥",
+        "저가매수",
+        "마감시황"
       ],
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56Z3BrMHlxcE1yTmxBVHhrTGVLOW1zaVpOSDhCUkc4VzctdVVYcmtGWXdjMmc0dGNMbnU1djJuSzJneG5XZmdQZDB5U0VrOXN6SEJIOXRLY0MtSHZnQnJ1aW8wNkczZ2RMOXc0YlJSeVo?oc=5",
-      "published": "2026-12-13 15:27",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuOEVxREtxWG1HeHlYZHppVnlRR3lYTXJUdWVfR0s3SmVhZHNINzI5a2R2NjFFcmJ0bVRqOEZoU2tnNU8xUlNPckdDeGRzLVhoeTNMWUU3X0hXMUVvc2M3YTdyTjFxTkI5WnI2SlpmRUZEZw?oc=5",
+      "published": "2026-12-14 18:08",
       "quality": {
-        "title_status": "원문표시",
-        "summary_status": "기본정리",
-        "analysis_status": "fallback"
+        "title_status": "원문한국어",
+        "summary_status": "AI요약",
+        "analysis_status": "ai"
       }
     },
     {
@@ -192,80 +191,81 @@
       "region": "국내",
       "classification": "국내",
       "source": "Google News Korea",
-      "title": "[위클리 재테크 레터] 금리 올린 연준에 AI 자금난까지…코스피 급락·서울 집값은 2주째 하락 - https://www.theconnectmoney.com/",
-      "display_title": "[위클리 재테크 레터] 금리 올린 연준에 AI 자금난까지…코스피 급락·서울 집값은 2주째 하락 - https://www.theconnectmoney.com/",
-      "original_title": "[위클리 재테크 레터] 금리 올린 연준에 AI 자금난까지…코스피 급락·서울 집값은 2주째 하락 - https://www.theconnectmoney.com/",
+      "title": "코스피, 외국인 1조원대 순매도에도 1.32% 반등하며 5130선 회복",
+      "display_title": "코스피, 외국인 1조원대 순매도에도 1.32% 반등하며 5130선 회복",
+      "original_title": "코스피, 외국인 1조원 매도에도 1.32% 반등…5130선 회복 - 뉴시안",
       "summary": [
-        "[위클리 재테크 레터] 금리 올린 연준에 AI 자금난까지…코스피 급락·서울 집값은 2주째 하락 - https://www.theconnectmoney.com/",
-        "[위클리 재테크 레터] 금리 올린 연준에 AI 자금난까지…코스피 급락·서울 집값은 2주째 하락 https://www.theconnectmoney.com/",
-        "증시·금리 관련 투자 판단에 참고할 만한 흐름입니다."
+        "외국인 주도하에 1조 원 이상의 대규모 순매도 출회",
+        "개인 및 기관의 방어로 코스피 1.32% 상승",
+        "5130선을 방어하며 지수 하방 경직성 증명"
       ],
-      "summary_text": "[위클리 재테크 레터] 금리 올린 연준에 AI 자금난까지…코스피 급락·서울 집값은 2주째 하락 - https://www.theconnectmoney.com/ [위클리 재테크 레터] 금리 올린 연준에 AI 자금난까지…코스피 급락·서울 집값은 2주째 하락 https://www.theconnectmoney.com/ 증시·금리 관련 투자 판단에 참고할 만한 흐름입니다.",
-      "description": "[위클리 재테크 레터] 금리 올린 연준에 AI 자금난까지…코스피 급락·서울 집값은 2주째 하락 https://www.theconnectmoney.com/",
+      "summary_text": "외국인 주도하에 1조 원 이상의 대규모 순매도 출회 개인 및 기관의 방어로 코스피 1.32% 상승 5130선을 방어하며 지수 하방 경직성 증명",
+      "description": "외국인 투자자들이 1조 원이 넘는 대규모 매도세를 보였음에도 불구하고 개인과 기관의 매수세에 힘입어 코스피가 5130선을 회복했습니다.",
       "category": "증시·금리",
-      "importance": 5,
-      "market_impact": "부정",
-      "related_sector": "AI/소프트웨어",
+      "importance": 8,
+      "market_impact": "중립",
+      "related_sector": "국내증시",
       "related_stocks": [
-        "네이버",
-        "카카오",
-        "삼성전자"
+        "미래에셋증권",
+        "한국금융지주",
+        "NH투자증권"
       ],
-      "investment_view": "주의",
-      "investment_reason": "금리와 유동성 변화는 시장 전반 밸류에이션과 자금 흐름에 직접 영향을 줄 수 있어 주목할 필요가 있습니다.",
-      "key_signal": "금리 방향성과 시장 유동성 흐름 확인",
+      "investment_view": "중립",
+      "investment_reason": "외국인 자금 이탈 속에서도 지지가 이루어졌으나 수급 공방이 이어질 수 있어 신중한 접근이 필요합니다.",
+      "key_signal": "외국인 현·선물 순매수 전환 여부",
       "keywords": [
-        "2주째",
-        "ai",
-        "com",
-        "https"
+        "코스피",
+        "외국인매도",
+        "5130선",
+        "수급공방"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1LTdSVXRUZWk5Tl8xUWZ4dzAwY2ZIWTQ1N3VpODExR1JVNk92bG5Cd2tvQVNwUHhnbEN5S3Q0MTdYRjNzNUFqZmQ2UXBTcXRWeFJPT0phNmxRQktBRDdCVA?oc=5",
-      "published": "2026-12-13 06:50",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2eEN2dU8xNFAyaEYxT1p5cFV1R3VBNkVFakZrcE9TSWxqb0lhUlVOc0Vfc3VXTFRXeGtxRTlYU2RUY3h1Q0NxT3RZN2kweVhoY3ZLMG5RV3BzbF9sYUtEdnZBUFR3Qy1oY3lYYQ?oc=5",
+      "published": "2026-12-14 16:49",
       "quality": {
         "title_status": "원문한국어",
-        "summary_status": "기본정리",
-        "analysis_status": "fallback"
+        "summary_status": "AI요약",
+        "analysis_status": "ai"
       }
     },
     {
       "rank": 6,
-      "region": "국내",
-      "classification": "국내",
-      "source": "Google News Korea",
-      "title": "[주간 재계 나침반] 삼성전자·SK하이닉스 반도체 초호황…LG 보안 비상·현대차 미래투자 - 중앙이코노미뉴스",
-      "display_title": "[주간 재계 나침반] 삼성전자·SK하이닉스 반도체 초호황…LG 보안 비상·현대차 미래투자 - 중앙이코노미뉴스",
-      "original_title": "[주간 재계 나침반] 삼성전자·SK하이닉스 반도체 초호황…LG 보안 비상·현대차 미래투자 - 중앙이코노미뉴스",
+      "region": "해외",
+      "classification": "해외",
+      "source": "Google News Global",
+      "title": "월스트리트 반등세 주춤: 주요 지수 핵심 지지선 테스트 임박",
+      "display_title": "월스트리트 반등세 주춤: 주요 지수 핵심 지지선 테스트 임박",
+      "original_title": "S&P 500, Nasdaq, Dow Forecast: Wall Street Rebound Falters—Critical Support Tests Ahead - www.stonex.com",
       "summary": [
-        "[주간 재계 나침반] 삼성전자·SK하이닉스 반도체 초호황…LG 보안 비상·현대차 미래투자 - 중앙이코노미뉴스",
-        "[주간 재계 나침반] 삼성전자·SK하이닉스 반도체 초호황…LG 보안 비상·현대차 미래투자 중앙이코노미뉴스",
-        "기업·산업 관련 투자 판단에 참고할 만한 흐름입니다."
+        "미국 증시의 반등 모멘텀이 다소 약화된 모습",
+        "S&P 500 및 나스닥의 핵심 지지선 테스트 진행 중",
+        "추가 하락 시 단기 변동성 확대 가능성 존재"
       ],
-      "summary_text": "[주간 재계 나침반] 삼성전자·SK하이닉스 반도체 초호황…LG 보안 비상·현대차 미래투자 - 중앙이코노미뉴스 [주간 재계 나침반] 삼성전자·SK하이닉스 반도체 초호황…LG 보안 비상·현대차 미래투자 중앙이코노미뉴스 기업·산업 관련 투자 판단에 참고할 만한 흐름입니다.",
-      "description": "[주간 재계 나침반] 삼성전자·SK하이닉스 반도체 초호황…LG 보안 비상·현대차 미래투자 중앙이코노미뉴스",
-      "category": "기업·산업",
-      "importance": 5,
-      "market_impact": "중립",
-      "related_sector": "반도체",
+      "summary_text": "미국 증시의 반등 모멘텀이 다소 약화된 모습 S&P 500 및 나스닥의 핵심 지지선 테스트 진행 중 추가 하락 시 단기 변동성 확대 가능성 존재",
+      "description": "S&P 500과 나스닥 등 월스트리트 주요 지수의 최근 반등 시도가 힘을 잃으며 주요 지지선 방어 여부가 주목받고 있습니다.",
+      "category": "증시·금리",
+      "importance": 7,
+      "market_impact": "부정",
+      "related_sector": "증권",
       "related_stocks": [
-        "삼성전자",
-        "SK하이닉스"
+        "미래에셋증권",
+        "한국금융지주",
+        "NH투자증권"
       ],
-      "investment_view": "중립",
-      "investment_reason": "반도체 관련 업종과 종목에 직접적인 기대 또는 우려를 반영할 수 있는 뉴스입니다.",
-      "key_signal": "해당 업종 실적 모멘텀과 투자 확대 여부 확인",
+      "investment_view": "주의",
+      "investment_reason": "지지선 이탈 시 추가적인 하방 압력이 커질 수 있어 신규 매수를 보수적으로 접근해야 합니다.",
+      "key_signal": "미국 주요 지수의 지지선 방어 여부",
       "keywords": [
-        "lg",
-        "sk하이닉스",
-        "나침반",
-        "미래투자"
+        "S&P500",
+        "나스닥",
+        "지지선",
+        "월스트리트"
       ],
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yb1ZfZGdmZjdoSHcwTndqM3FaSWo3RTNlSGtZWkplNzlZVWp3bjFFQXZhdXJ2RXVyWVdOV3FaWDZnVXZmWFNfZHBmMTVscE5fNjM0NTlOdnRBZkZWbVdKTW8yN2hjS1FLMFFCbzNXdDlOUQ?oc=5",
-      "published": "2026-12-13 12:00",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTEJhZUdHdGxXQTRmYmsyUjFpV2lQMGlETHBYSDJMVnFmWjhGTmk0XzhzaXlnYU43eDBDRzN3aTAxZ1hGWTRkUktUT09NUlE2akswQnp6ckp0c2phRUlYVFdjSFpSSDNUeTRTMDBMQWlLOFNBZXhvZm5iMWFrN0J5aXQ2bGI3ZDFJWjV1Y05fSUlyRWF6RzFqTmZOcC1LTWtsWUZTSGY0UHRzUHZMN3N0UTBTNm9QTTl4Q2kzR2lQWEx1Z1lKSUwtRjVRWUxYanc?oc=5",
+      "published": "2026-12-14 17:23",
       "quality": {
-        "title_status": "원문한국어",
-        "summary_status": "기본정리",
-        "analysis_status": "fallback"
+        "title_status": "번역완료",
+        "summary_status": "AI요약",
+        "analysis_status": "ai"
       }
     }
   ],
@@ -274,63 +274,62 @@
       "rank": 1,
       "name": "삼성전자",
       "market": "KOSPI",
-      "sector": "반도체",
+      "sector": "AI·인프라 / 기술주",
       "opinion": "관심",
-      "reason": "반도체 업종의 초호황 기대감이 지속되는 한편, 글로벌 증시 변동성 확대에 따른 영향을 함께 점검할 필요가 있습니다.",
+      "reason": "AI 인프라 시장의 구조적 성장 기대감과 저가 매수세 유입이 긍정적이나, 단기 기술주 매도세와 수급 공방을 함께 고려해야 합니다.",
       "check_points": [
-        "반도체 실적 개선 기대감 지속 여부",
-        "글로벌 증시 하락 압력에 따른 수급 영향"
+        "AI 인프라 투자 확대에 따른 수혜 여부",
+        "외국인 수급 동향 및 주요 지지선 방어 여부"
       ],
       "related_news_titles": [
-        "Dow Tumbles 1,587 Points; AI Funding Fears and Fed Hike Drive Sell-off",
-        "[주간 재계 나침반] 삼성전자·SK하이닉스 반도체 초호황…LG 보안 비상·현대차 미래투자"
+        "베인앤컴퍼니: 올해 AI 인프라 7,800억 달러… 6조 달러 시장 창출 시기",
+        "주간 시장 동향: 연준 금리 인상 및 AI 관련 매도세 집중"
       ]
     },
     {
       "rank": 2,
       "name": "SK하이닉스",
       "market": "KOSPI",
-      "sector": "반도체",
+      "sector": "AI·인프라",
       "opinion": "관심",
-      "reason": "반도체 초호황 소식이 전해진 가운데 메모리 반도체 업황의 흐름과 증시 전반의 수급 변화를 주시해야 합니다.",
+      "reason": "글로벌 AI 인프라 시장 확장 시기에 맞춰 메모리 반도체 수요 증가 수혜가 기대되기 때문입니다.",
       "check_points": [
-        "메모리 반도체 수요 및 가격 동향",
-        "매크로 이슈에 따른 주가 변동성"
+        "AI 관련 하드웨어 수요 지속성",
+        "글로벌 기술주 지수 흐름"
       ],
       "related_news_titles": [
-        "[주간 재계 나침반] 삼성전자·SK하이닉스 반도체 초호황…LG 보안 비상·현대차 미래투자"
+        "베인앤컴퍼니: 올해 AI 인프라 7,800억 달러… 6조 달러 시장 창출 시기"
       ]
     },
     {
       "rank": 3,
-      "name": "네이버",
+      "name": "미래에셋증권",
       "market": "KOSPI",
-      "sector": "AI/소프트웨어",
-      "opinion": "주의",
-      "reason": "글로벌 시장 내 AI 자금난 및 연준의 금리 인상 우려가 국내 성장주 전반의 밸류에이션에 부담으로 작용할 수 있습니다.",
+      "sector": "증권·성장주",
+      "opinion": "관심",
+      "reason": "미국 수익률 곡선 변화에 따른 시장 바닥 근접 분석과 코스피 저가 매수세 유입으로 증권 업종의 단기 트레이딩 기회가 모색되고 있습니다.",
       "check_points": [
-        "AI 관련 투자 심리 위축 여부",
-        "금리 인상 기조에 따른 성장주 수급 동향"
+        "국내증시 거래대금 및 반등 탄력성",
+        "글로벌 증시 주요 지지선 테스트 결과"
       ],
       "related_news_titles": [
-        "Dow Tumbles 1,587 Points; AI Funding Fears and Fed Hike Drive Sell-off",
-        "[위클리 재테크 레터] 금리 올린 연준에 AI 자금난까지…코스피 급락·서울 집값은 2주째 하락"
+        "하나증권: 미국 수익률 곡선 제로 접근, 시장 바닥 근접… 고베타·성장주 주목",
+        "[마감시황] 코스피, 저가 매수세 유입에 1.32% 반등… 코스닥은 3.71% 급등"
       ]
     },
     {
       "rank": 4,
-      "name": "KB금융",
+      "name": "네이버",
       "market": "KOSPI",
-      "sector": "은행",
-      "opinion": "중립",
-      "reason": "연준의 매파적 기조와 중앙은행들의 통화정책 결정 주간을 맞아 금리 및 유동성 변화에 따른 은행주의 주가 흐름을 살펴볼 필요가 있습니다.",
+      "sector": "기술주",
+      "opinion": "주의",
+      "reason": "금리 불확실성과 AI 관련 매도세가 집중되면서 리스크 관리가 필요한 구간이기 때문입니다.",
       "check_points": [
-        "미국 및 국내 금리 정책 방향성",
-        "금융주 전반의 배당 및 실적 방어력"
+        "금리 및 매크로 변수 변화",
+        "기술주 섹터의 가격 조정 진정 여부"
       ],
       "related_news_titles": [
-        "X posts: Fed hawkishness and upcoming central-bank decisions frame the week ahead",
-        "Is the S&P 500 Heading Into a Bear Market? Bank of America's 10-Point Checklist Weighs In"
+        "주간 시장 동향: 연준 금리 인상 및 AI 관련 매도세 집중"
       ]
     }
   ],
