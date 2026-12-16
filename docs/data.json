@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 00:57",
+  "generated_at": "2026-12-16 18:43",
   "analysis_date": "2026-12-16",
   "project_overview": {
     "project_name": "경제 뉴스 브리프",
@@ -13,96 +13,94 @@
     "final_deliverable": "Economic_News 홈페이지용 data.json"
   },
   "brief": {
-    "총평": "오늘 시장은 거시 변수와 금리, 정책 변화, 기업 모멘텀이 동시에 반영되는 흐름으로 보입니다.",
-    "국내거시경제": "국내 경기와 물가, 수출 흐름은 정책 기대와 함께 업종별 차별화를 만들 수 있습니다.",
-    "글로벌경제": "미국 금리와 글로벌 경기, 지정학 변수는 국내 증시의 방향성에 계속 영향을 줄 가능성이 큽니다.",
-    "증시금리": "금리와 환율 흐름은 성장주와 금융주, 수출주 밸류에이션에 직접적인 변수입니다.",
-    "부동산정책": "부동산과 정책 변화는 건설, 금융, 소비 관련 업종에 파급될 수 있어 점검이 필요합니다.",
-    "기업산업": "기업 실적과 산업 투자 뉴스는 개별 종목과 섹터별 모멘텀을 구분하는 기준이 됩니다.",
-    "오늘의투자시사점": "단기 뉴스 반응보다 금리·실적·정책과 연결되는 업종별 흐름을 우선적으로 점검하는 것이 좋겠습니다.",
-    "오늘의한줄": "오늘은 거시 변수와 업종 모멘텀을 함께 읽어야 하는 장입니다."
+    "총평": "국내 증시는 장중 변동성을 극복하고 반도체 중심의 매수세로 5000선을 회복했으나, 미국 증시는 연준 정책 우려와 AI 고점론으로 하락하며 야간 선물 시장에서 반등을 모색하고 있습니다.",
+    "국내거시경제": "장중 3%대 급락세를 딛고 반도체 대형주를 중심으로 매수세가 유입되어 코스피가 5039선을 회복하며 저가 방어력을 증명했습니다.",
+    "글로벌경제": "미국 증시는 연준의 금리 정책 불확실성과 AI 섹터 피크아웃 우려로 이틀 연속 하락하며 2026년 상승분을 반납했으나, 유가 급락 후 야간 선물은 저가 매수세로 반등을 시도 중입니다.",
+    "증시금리": "국내는 삼성전자와 SK하이닉스 반등으로 5000선을 재돌파했으나, 미국은 기술주 매물 출회 및 위험자산 회피 성향 강화로 변동성이 확대된 상태입니다.",
+    "부동산정책": "관련 뉴스가 없어 해당 사항 없음.",
+    "기업산업": "반도체 섹터의 강세가 지수를 방어한 반면, 단일 섹터 편중 리스크에 대한 우려로 증권가는 내년 포트폴리오 다변화와 타 업종 분산 투자를 제안하고 있습니다.",
+    "오늘의투자시사점": "국내 증시의 강한 하방 경직성과 반도체 매수세는 긍정적이오나, 미국 증시의 연준 정책 및 AI 고점 우려가 상존하므로 포트폴리오 다변화를 통한 리스크 관리가 필요합니다.",
+    "오늘의한줄": "반도체 반등으로 5000선을 지켜낸 코스피와 달리, 미국 증시는 연준 우려와 기술주 조정 속 변동성에 유의해야 합니다."
   },
   "top_news": [
     {
       "rank": 1,
-      "region": "해외",
-      "classification": "해외",
-      "source": "Google News Global",
-      "title": "US Treasury yields hold steady as investors await November PPI inflation data and Fed rate outlook | Hindustan Times - Hindustan Times",
-      "display_title": "US Treasury yields hold steady as investors await November PPI inflation data and Fed rate outlook | Hindustan Times - Hindustan Times",
-      "original_title": "US Treasury yields hold steady as investors await November PPI inflation data and Fed rate outlook | Hindustan Times - Hindustan Times",
+      "region": "국내",
+      "classification": "국내",
+      "source": "Google News Korea",
+      "title": "코스피, 장중 3% 급락 딛고 5,039선 회복…삼성전자·SK하이닉스 반등",
+      "display_title": "코스피, 장중 3% 급락 딛고 5,039선 회복…삼성전자·SK하이닉스 반등",
+      "original_title": "[증시 레이더] 코스피 장중 3% 급락 딛고 5,039 회복⋯삼성전자·SK하이닉스 반등 - 포커스온경제",
       "summary": [
-        "US Treasury yields hold steady as investors await November PPI inflation data and Fed rate outlook | Hindustan Times - H...",
-        "US Treasury yields hold steady as investors await November PPI inflation data and Fed rate outlook | Hindustan Times Hin...",
-        "증시·금리 관련 투자 판단에 참고할 만한 흐름입니다."
+        "장중 변동성 확대 속에서 코스피가 3% 하락폭을 딛고 반등에 성공했습니다.",
+        "지수는 5,039선을 회복하며 낙폭을 상당 부분 만회했습니다.",
+        "시가총액 상위 종목인 삼성전자와 SK하이닉스가 반등을 주도했습니다."
       ],
-      "summary_text": "US Treasury yields hold steady as investors await November PPI inflation data and Fed rate outlook | Hindustan Times - H... US Treasury yields hold steady as investors await November PPI inflation data and Fed rate outlook | Hindustan Times Hin... 증시·금리 관련 투자 판단에 참고할 만한 흐름입니다.",
-      "description": "US Treasury yields hold steady as investors await November PPI inflation data and Fed rate outlook | Hindustan Times Hindustan Times",
+      "summary_text": "장중 변동성 확대 속에서 코스피가 3% 하락폭을 딛고 반등에 성공했습니다. 지수는 5,039선을 회복하며 낙폭을 상당 부분 만회했습니다. 시가총액 상위 종목인 삼성전자와 SK하이닉스가 반등을 주도했습니다.",
+      "description": "코스피가 장중 3% 넘게 급락하는 충격을 딛고 저가 매수세가 유입되며 5,039선을 회복했습니다.",
       "category": "증시·금리",
-      "importance": 5,
-      "market_impact": "부정",
-      "related_sector": "AI/소프트웨어",
+      "importance": 9,
+      "market_impact": "긍정",
+      "related_sector": "반도체",
       "related_stocks": [
-        "네이버",
-        "카카오",
-        "삼성전자"
+        "삼성전자",
+        "SK하이닉스"
       ],
-      "investment_view": "주의",
-      "investment_reason": "금리와 유동성 변화는 시장 전반 밸류에이션과 자금 흐름에 직접 영향을 줄 수 있어 주목할 필요가 있습니다.",
-      "key_signal": "금리 방향성과 시장 유동성 흐름 확인",
+      "investment_view": "관심",
+      "investment_reason": "지수가 급락 후 빠르게 반등하는 저가 방어력을 보여주어 국내 증시의 체력을 확인할 수 있습니다.",
+      "key_signal": "반도체 대형주 중심의 외국인 수급 지속 여부 체크",
       "keywords": [
-        "hindustan",
-        "times",
-        "as",
-        "await"
+        "코스피",
+        "삼성전자",
+        "SK하이닉스",
+        "저가매수"
       ],
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZVVaVFFzR1Y2Tm5FdGJ6ekxBN2dRQWFCcFJqUm1nU3diSFQ3d3Z1ZjIwOGlycHh4elFlV1NRM19SMkM1eFVuS0NNNEVaM3lJOGxIVFpTdjFad0JYLUVSVVE1b1RqQXgzaDdxcktEM2JiT0FJQ0F5Qmp3YmRwV2lDdzF5RUNPcmR1ZV8tRzJSSW94UTJqdmxsUWtMbVpRR0RsUWhTeDJHNTN3d1VQRER4ek9Zb1ZTTmpxYVd0Z3N4TlpDU1BLNzNMWkxwSnZUMkx1TWdlYy1BWEZVSENtbEdQV1p2QjJ4SUc1T3hkNHpCUmdhaldNNGRtSE9wWmFjd9IBgwJBVV95cUxQQm1ud0hWcEdPUWRrOGc0QlFEeVlNNEtsQVUxWkFqR1V4SmhTazkzbGgzWV9NQUw2d3AtQlpsd3ZiMjdjcVJSZTZ0Z1FMNUY1d0RyR0Q3emo2dFpJdkZaVTRndmdoNFlNa2R4ZFhTZ3lpLVpPTEhBSEtPcnFoTVBqNE9TVHZHb1NnZ0Qzc2lITlppbU13dUx3RTFVMU1kZ1N0cElPT2V3eUhVNGhUMWctUTFzNGxyUmZkc0pjZTVWLUFPVFlFbzYtVExtTTFZSVRmQkNfRGlleGg3TUFsdXZtSzhNR09zbDVsWDlOdkhONWF5dU1Cal84U19Id2hOTjlmakxz?oc=5",
-      "published": "2026-12-15 21:13",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50eEVRRmdTY25Tb0NSUWZlSVQxSWdJVnloT0w1c2lhWDNoWTZPSW43Z1hKeGZyZEdMSUdUb0dkUnprMkRRdVlDWWJBNHJBQnh4M1haYUROd1VJQXBpNHFn?oc=5",
+      "published": "2026-12-16 15:54",
       "quality": {
-        "title_status": "원문표시",
-        "summary_status": "기본정리",
-        "analysis_status": "fallback"
+        "title_status": "원문한국어",
+        "summary_status": "AI요약",
+        "analysis_status": "ai"
       }
     },
     {
       "rank": 2,
-      "region": "해외",
-      "classification": "해외",
-      "source": "Google News Global",
-      "title": "Gold price today: How will Bullion end the year of 2026? Check experts views - The Economic Times",
-      "display_title": "Gold price today: How will Bullion end the year of 2026? Check experts views - The Economic Times",
-      "original_title": "Gold price today: How will Bullion end the year of 2026? Check experts views - The Economic Times",
+      "region": "국내",
+      "classification": "국내",
+      "source": "Google News Korea",
+      "title": "4800대에서 돌아선 코스피…반도체 매수세에 5000대 재돌파 마감",
+      "display_title": "4800대에서 돌아선 코스피…반도체 매수세에 5000대 재돌파 마감",
+      "original_title": "4800대에서 돌아선 코스피...반도체 매수에 5000대 회복 [마감시황] - 매일일보",
       "summary": [
-        "Gold price today: How will Bullion end the year of 2026?",
-        "Check experts views The Economic Times",
-        "증시·금리 관점에서 후속 흐름을 지켜볼 필요가 있습니다."
+        "코스피가 장중 4800선까지 급락했으나 반전의 계기를 마련했습니다.",
+        "반도체 관련 종목으로 강한 매수세가 몰리며 지수를 끌어올렸습니다.",
+        "종가 기준 5000선을 회복하며 성공적인 마감 시황을 기록했습니다."
       ],
-      "summary_text": "Gold price today: How will Bullion end the year of 2026? Check experts views The Economic Times 증시·금리 관점에서 후속 흐름을 지켜볼 필요가 있습니다.",
-      "description": "Gold price today: How will Bullion end the year of 2026? Check experts views The Economic Times",
+      "summary_text": "코스피가 장중 4800선까지 급락했으나 반전의 계기를 마련했습니다. 반도체 관련 종목으로 강한 매수세가 몰리며 지수를 끌어올렸습니다. 종가 기준 5000선을 회복하며 성공적인 마감 시황을 기록했습니다.",
+      "description": "장 초반 4800선까지 밀렸던 코스피가 반도체 업종에 대한 강한 저가 매수세 유입에 힘입어 5000선을 회복하며 마감했습니다.",
       "category": "증시·금리",
-      "importance": 5,
-      "market_impact": "중립",
-      "related_sector": "금융/증권",
+      "importance": 9,
+      "market_impact": "긍정",
+      "related_sector": "반도체",
       "related_stocks": [
-        "미래에셋증권",
-        "한국금융지주",
-        "NH투자증권"
+        "삼성전자",
+        "SK하이닉스"
       ],
-      "investment_view": "중립",
-      "investment_reason": "금리와 유동성 변화는 시장 전반 밸류에이션과 자금 흐름에 직접 영향을 줄 수 있어 주목할 필요가 있습니다.",
-      "key_signal": "금리 방향성과 시장 유동성 흐름 확인",
+      "investment_view": "관심",
+      "investment_reason": "대형 폭락장에서도 반도체 주도의 강한 회복력을 증명하여 추가 상승 기대를 높입니다.",
+      "key_signal": "5000선 안착 여부 및 반도체 섹터의 수급 집중도",
       "keywords": [
-        "2026",
-        "bullion",
-        "check",
-        "economic"
+        "코스피마감",
+        "반도체매수",
+        "5000선회복",
+        "증시반등"
       ],
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVjJWMTAyMTlaOENyaUtfRi10dnNJNTl0VGIwMjRCU3o3M0JrNjFXTVVUVmxqcUQ5NEtMSkV6RW10bmRRaXB5MmVLSDBydUF4X0htU0poX3JHc3JmTlVUbngxR042LU9uUGRlLTJadkpkXzlVdTF0ZGlCcS1rUm9WSFNsbzNCeDNxWTlfTTVRN21XNk5jV1RURXZrOW5hbW9FTkloU0haLVpnRHhXbmpEV1dlVnprZEhfWDZKeThyLVcycXVXd1pCamJha1VuUVlQa1ZWdDNpcHRYN3fSAeABQVVfeXFMUFF0V2tGd21kZVVLRU10cDk1RDllbTNfTmxOM0U3SVpwUmxfTXN1S1VrOVBaSUQ3Sk1kdmZ1MUZPZ1JNeDhJRFQ3a3JDLThlQXBxYlZsOXE4MVU4Q2ExTTJMX1dtNnhsVGlJdzdralZtM3g5UHFBYlpCQ0ItMUh1bm9kTndIRjJ5aml2LVZGei1CTE5RT1Z0bVEtY0JDd25GWkZUNzFvNE5hdDkwME5aQ0NfZGVHdWVFc2ZScVY1QmVMTHY5VEtsOWlONkdkLWxUQlRqSjlzNndTTnlHQXBqbVo?oc=5",
-      "published": "2026-12-15 23:20",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45S1hBNFlHNEZJMGxVRXhVZXpDYkVsZWowMEtMSmliV2dfWFlZdzV1SXRmZk1sRzBOYmQ4TTBQenFTeU8zd3hhNGFMLWYwT3o5X0dxLXJQT2t3aFA5QldEVk5IVTQ?oc=5",
+      "published": "2026-12-16 15:40",
       "quality": {
-        "title_status": "원문표시",
-        "summary_status": "기본정리",
-        "analysis_status": "fallback"
+        "title_status": "원문한국어",
+        "summary_status": "AI요약",
+        "analysis_status": "ai"
       }
     },
     {
@@ -110,40 +108,40 @@
       "region": "해외",
       "classification": "해외",
       "source": "Google News Global",
-      "title": "US Stock Market Today: S&P 500 Futures Rebound On Key Inflation Data Watch - Yahoo Finance",
-      "display_title": "US Stock Market Today: S&P 500 Futures Rebound On Key Inflation Data Watch - Yahoo Finance",
-      "original_title": "US Stock Market Today: S&P 500 Futures Rebound On Key Inflation Data Watch - Yahoo Finance",
+      "title": "미국 증시 하락 마감… 다우·나스닥, 2026년 상승분 반납",
+      "display_title": "미국 증시 하락 마감… 다우·나스닥, 2026년 상승분 반납",
+      "original_title": "US stocks close lower as Dow, Nasdaq erase 2026 gains - Anadolu Ajansı",
       "summary": [
-        "US Stock Market Today: S&P 500 Futures Rebound On Key Inflation Data Watch - Yahoo Finance",
-        "US Stock Market Today: S&P 500 Futures Rebound On Key Inflation Data Watch Yahoo Finance",
-        "증시·금리 관련 투자 판단에 참고할 만한 흐름입니다."
+        "뉴욕 증시가 연이은 하락세를 기록하며 주요 지수의 연간 수익률이 마이너스로 돌아섰습니다.",
+        "다우와 나스닥 모두 2026년 한 해 동안의 상승분을 완전히 까먹는 타격을 입었습니다.",
+        "투자 심리가 급격히 위축되며 위험자산 회피 성향이 강화되고 있습니다."
       ],
-      "summary_text": "US Stock Market Today: S&P 500 Futures Rebound On Key Inflation Data Watch - Yahoo Finance US Stock Market Today: S&P 500 Futures Rebound On Key Inflation Data Watch Yahoo Finance 증시·금리 관련 투자 판단에 참고할 만한 흐름입니다.",
-      "description": "US Stock Market Today: S&P 500 Futures Rebound On Key Inflation Data Watch Yahoo Finance",
+      "summary_text": "뉴욕 증시가 연이은 하락세를 기록하며 주요 지수의 연간 수익률이 마이너스로 돌아섰습니다. 다우와 나스닥 모두 2026년 한 해 동안의 상승분을 완전히 까먹는 타격을 입었습니다. 투자 심리가 급격히 위축되며 위험자산 회피 성향이 강화되고 있습니다.",
+      "description": "미국 증시가 하락 마감하면서 다우존스와 나스닥 지수가 2026년 동안 쌓아올린 상승분을 모두 반납하는 부진한 흐름을 기록했습니다.",
       "category": "증시·금리",
-      "importance": 5,
+      "importance": 8,
       "market_impact": "부정",
-      "related_sector": "금융/증권",
+      "related_sector": "글로벌증시",
       "related_stocks": [
-        "미래에셋증권",
-        "한국금융지주",
-        "NH투자증권"
+        "네이버",
+        "카카오",
+        "삼성전자"
       ],
       "investment_view": "주의",
-      "investment_reason": "금리와 유동성 변화는 시장 전반 밸류에이션과 자금 흐름에 직접 영향을 줄 수 있어 주목할 필요가 있습니다.",
-      "key_signal": "금리 방향성과 시장 유동성 흐름 확인",
+      "investment_reason": "뉴욕 증시의 연간 상승분 반납은 국내 증시의 투자 심리와 외국인 자금 이탈 압력에 부정적입니다.",
+      "key_signal": "미국 증시의 기술적 지지선 방어 여부",
       "keywords": [
-        "500",
-        "data",
-        "finance",
-        "futures"
+        "뉴욕증시",
+        "다우나스닥",
+        "상승분반납",
+        "증시하락"
       ],
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa1RvdHJlREE1Y1docHQ2SEJyMzJDVjJfLTZpSjEzdG9PQ2hJdHQxaFNSdUhlLW1lSF9ZSkg5WktkWVUtRF9RT2xJN2VENThPYnNPRzRoTDJ1UEdiREExRXhyUGRnck9KT3lFYkNEQ05wX3A4S01Ga0JpZEZoamgtUUFMUzNDT2RsajU2SzNCVHp6UQ?oc=5",
-      "published": "2026-12-15 22:08",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNkxtalF4MDNXS1U3OWdzT3ZJNUQzTmE2XzVvbnBrRV8tbGJxc05abHdwRFg4d2pneFFNNWZqQkNHRnU4OEZ5NU9BYVNCRkRXSEl6c2FscjJjdl9fRFVKUC1TQXRURGFrbTFIQ2Z1OHpYOFpoRWNiTlo0bFYtTThObE5kTnJyeDRGdGlBamY0X3ozUG8?oc=5",
+      "published": "2026-12-16 12:31",
       "quality": {
-        "title_status": "원문표시",
-        "summary_status": "기본정리",
-        "analysis_status": "fallback"
+        "title_status": "번역완료",
+        "summary_status": "AI요약",
+        "analysis_status": "ai"
       }
     },
     {
@@ -151,122 +149,119 @@
       "region": "해외",
       "classification": "해외",
       "source": "Google News Global",
-      "title": "Market Movers blog: Nasdaq and S&P 500 tick up on tech rebound - Investment Week",
-      "display_title": "Market Movers blog: Nasdaq and S&P 500 tick up on tech rebound - Investment Week",
-      "original_title": "Market Movers blog: Nasdaq and S&P 500 tick up on tech rebound - Investment Week",
+      "title": "연준 정책 우려 및 AI 고점 우려로 미국 증시 이틀 연속 하락",
+      "display_title": "연준 정책 우려 및 AI 고점 우려로 미국 증시 이틀 연속 하락",
+      "original_title": "US stocks drop for second day on Fed, AI concerns - The Edge Singapore",
       "summary": [
-        "Market Movers blog: Nasdaq and S&P 500 tick up on tech rebound - Investment Week",
-        "Market Movers blog: Nasdaq and S&P 500 tick up on tech rebound Investment Week",
-        "증시·금리 관련 투자 판단에 참고할 만한 흐름입니다."
+        "미국 증시가 연준의 금리 정책 불확실성과 AI 섹터 피크아웃 우려로 조정을 받았습니다.",
+        "그간 시장을 이끌어온 기술주를 중심으로 매물이 출회되며 이틀째 하락했습니다.",
+        "글로벌 증시 전반에 위험 관리 필요성이 커지고 있습니다."
       ],
-      "summary_text": "Market Movers blog: Nasdaq and S&P 500 tick up on tech rebound - Investment Week Market Movers blog: Nasdaq and S&P 500 tick up on tech rebound Investment Week 증시·금리 관련 투자 판단에 참고할 만한 흐름입니다.",
-      "description": "Market Movers blog: Nasdaq and S&P 500 tick up on tech rebound Investment Week",
+      "summary_text": "미국 증시가 연준의 금리 정책 불확실성과 AI 섹터 피크아웃 우려로 조정을 받았습니다. 그간 시장을 이끌어온 기술주를 중심으로 매물이 출회되며 이틀째 하락했습니다. 글로벌 증시 전반에 위험 관리 필요성이 커지고 있습니다.",
+      "description": "연방준비제도의 통화정책 경로에 대한 우려와 인공지능(AI) 관련 고평가 논란이 겹치면서 미국 증시가 이틀 연속 하락세를 이어갔습니다.",
       "category": "증시·금리",
-      "importance": 5,
-      "market_impact": "중립",
-      "related_sector": "금융/증권",
+      "importance": 8,
+      "market_impact": "부정",
+      "related_sector": "기술주·AI",
       "related_stocks": [
-        "미래에셋증권",
-        "한국금융지주",
-        "NH투자증권"
+        "네이버",
+        "카카오",
+        "삼성전자"
       ],
-      "investment_view": "중립",
-      "investment_reason": "금리와 유동성 변화는 시장 전반 밸류에이션과 자금 흐름에 직접 영향을 줄 수 있어 주목할 필요가 있습니다.",
-      "key_signal": "금리 방향성과 시장 유동성 흐름 확인",
+      "investment_view": "주의",
+      "investment_reason": "AI 및 기술주 중심의 조정은 국내 IT·반도체주에도 단기적인 심리적 부담으로 작용할 수 있습니다.",
+      "key_signal": "미국 빅테크 주가의 낙폭 진정 여부 및 AI 투자 심리 변화",
       "keywords": [
-        "500",
-        "blog",
-        "investment",
-        "market"
+        "미국증시",
+        "연준우려",
+        "AI고점",
+        "기술주조정"
       ],
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mZHNUUnlOeExDV2hSRjhxWEs0blpwaGhqUzIzQ054d1JaTnNIcGZWbkhtTDVwZFdwUXM5ekRkX2Z5UFJEWW5uMGtRSzVnd2NwZDFRUWZnYm9JWHFlTUptZzJGSHdKOS1oTEJxOUk0bFRWdw?oc=5",
-      "published": "2026-12-15 20:50",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWlZvdGs0aDRRVVBONXFCN2R6ZW1UaW9KOTFNZEp3cmZXenBEWHhKNlNWNVJpeDJGelU5dFpHVE9VWDJCOVhadUVoVlV2eWZSdFdZeWhTa1RSUnVyQzh2eHZlekh3T3h4TFVPVlJTTkc0dVJ6R3JRcEo1VXMyOEU3SUY4Y2Y2c0RKR1VnaW1pdm84NVk?oc=5",
+      "published": "2026-12-16 08:21",
       "quality": {
-        "title_status": "원문표시",
-        "summary_status": "기본정리",
-        "analysis_status": "fallback"
+        "title_status": "번역완료",
+        "summary_status": "AI요약",
+        "analysis_status": "ai"
       }
     },
     {
       "rank": 5,
-      "region": "국내",
-      "classification": "국내",
-      "source": "Google News Korea",
-      "title": "[데일리 경제 분석] (12월 15일) 물가는 오래 버티고 자금은 새 길을 찾는다, 금리·연금·주택·수출이 교차한 시장 - 미디어피아",
-      "display_title": "[데일리 경제 분석] (12월 15일) 물가는 오래 버티고 자금은 새 길을 찾는다, 금리·연금·주택·수출이 교차한 시장 - 미디어피아",
-      "original_title": "[데일리 경제 분석] (12월 15일) 물가는 오래 버티고 자금은 새 길을 찾는다, 금리·연금·주택·수출이 교차한 시장 - 미디어피아",
+      "region": "해외",
+      "classification": "해외",
+      "source": "Google News Global",
+      "title": "유가 급락에 따른 급락 이후, 다우·S&P500·나스닥 선물 야간 거래 반등",
+      "display_title": "유가 급락에 따른 급락 이후, 다우·S&P500·나스닥 선물 야간 거래 반등",
+      "original_title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus - Yahoo Finance",
       "summary": [
-        "[데일리 경제 분석] (12월 15일) 물가는 오래 버티고 자금은 새 길을 찾는다, 금리·연금·주택·수출이 교차한 시장 - 미디어피아",
-        "[데일리 경제 분석] (12월 15일) 물가는 오래 버티고 자금은 새 길을 찾는다, 금리·연금·주택·수출이 교차한 시장 미디어피아",
-        "국내 거시경제 관련 투자 판단에 참고할 만한 흐름입니다."
+        "최근 유가 급락으로 인해 뉴욕 증시가 큰 폭의 하락 압력을 받았습니다.",
+        "이후 저가 매수세가 유입되며 다우, S&P 500, 나스닥 선물은 반등을 시도하고 있습니다.",
+        "주요 빅테크 및 반도체 관련 ETF와 종목들이 시장의 중심에서 주목받고 있습니다."
       ],
-      "summary_text": "[데일리 경제 분석] (12월 15일) 물가는 오래 버티고 자금은 새 길을 찾는다, 금리·연금·주택·수출이 교차한 시장 - 미디어피아 [데일리 경제 분석] (12월 15일) 물가는 오래 버티고 자금은 새 길을 찾는다, 금리·연금·주택·수출이 교차한 시장 미디어피아 국내 거시경제 관련 투자 판단에 참고할 만한 흐름입니다.",
-      "description": "[데일리 경제 분석] (12월 15일) 물가는 오래 버티고 자금은 새 길을 찾는다, 금리·연금·주택·수출이 교차한 시장 미디어피아",
-      "category": "국내 거시경제",
-      "importance": 5,
-      "market_impact": "중립",
-      "related_sector": "부동산/건설",
+      "summary_text": "최근 유가 급락으로 인해 뉴욕 증시가 큰 폭의 하락 압력을 받았습니다. 이후 저가 매수세가 유입되며 다우, S&P 500, 나스닥 선물은 반등을 시도하고 있습니다. 주요 빅테크 및 반도체 관련 ETF와 종목들이 시장의 중심에서 주목받고 있습니다.",
+      "description": "국제유가 급락 여파로 큰 폭의 하락세를 보였던 뉴욕 증시의 주요 지수 선물들이 야간 거래에서 반등세를 나타내고 있습니다.",
+      "category": "증시·금리",
+      "importance": 7,
+      "market_impact": "긍정",
+      "related_sector": "증시선물",
       "related_stocks": [
-        "현대건설",
-        "GS건설",
-        "대우건설"
+        "NVIDIA"
       ],
-      "investment_view": "중립",
-      "investment_reason": "국내 경기와 물가, 수출 흐름은 실적 민감 업종과 정책 방향에 연결되므로 투자 판단의 기초 자료가 됩니다.",
-      "key_signal": "국내 경기지표와 정책 대응 속도 점검",
+      "investment_view": "관심",
+      "investment_reason": "글로벌 증시 변동성 확대 국면에서 선물 지수의 반등 여부가 국내 증시 투자 심리에 직접적인 영향을 미칩니다.",
+      "key_signal": "야간 선물 시장의 반등세가 정규장까지 이어지는지 확인",
       "keywords": [
-        "12월",
-        "15일",
-        "경제",
-        "교차한"
+        "뉴욕증시",
+        "지수선물",
+        "유가급락",
+        "저가매수"
       ],
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51dGFOblZYa0k4QlZ6WkFQTXFNLUhlZTVDSlQxT2MwUFNhTVBjOXFDc2R3cVhJd2Z4NE0wREdLeWNVTXVqSllrQ1NWQzB3REpkVklIdGctOEJQUWZwVzdYMmJkUjAtRktpRllZRE5B?oc=5",
-      "published": "2026-12-15 22:05",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcWR0TDZCSGQ2RmtKTDRwRTZWZk4yY2hPZkUwWFIwWktZQWgxb0k5ZzAtSFdsUUJiWVpDV1MwZE9mNlZpSHl6bUlTdnd4VlpnUjZMV0xlT2x2aFMzMm1aTXBlbmtXR19EcXhzT1h1RWQ4RUxhZURWQzZWVnE0MVdiMkExeloweVlsenBNNVJGV19LbUE?oc=5",
+      "published": "2026-12-16 13:50",
       "quality": {
-        "title_status": "원문한국어",
-        "summary_status": "기본정리",
-        "analysis_status": "fallback"
+        "title_status": "번역완료",
+        "summary_status": "AI요약",
+        "analysis_status": "ai"
       }
     },
     {
       "rank": 6,
-      "region": "국내",
-      "classification": "국내",
-      "source": "Google News Korea",
-      "title": "'5천피' 간신히 지켜냈는데…개미들 술렁이게 한 보고서 [분석+] - 한국경제",
-      "display_title": "'5천피' 간신히 지켜냈는데…개미들 술렁이게 한 보고서 [분석+] - 한국경제",
-      "original_title": "'5천피' 간신히 지켜냈는데…개미들 술렁이게 한 보고서 [분석+] - 한국경제",
+      "region": "해외",
+      "classification": "해외",
+      "source": "Google News Global",
+      "title": "“반도체에만 의존할 수 있을까?”… 증권사들이 제안하는 내년 투자 포트폴리오는?",
+      "display_title": "“반도체에만 의존할 수 있을까?”… 증권사들이 제안하는 내년 투자 포트폴리오는?",
+      "original_title": "“Can We Keep Betting on Semiconductors Alone?” What Investment Portfolio Are Brokerages Recommending for Next Year? - 매일경제",
       "summary": [
-        "'5천피' 간신히 지켜냈는데…개미들 술렁이게 한 보고서 [분석+] - 한국경제",
-        "'5천피' 간신히 지켜냈는데…개미들 술렁이게 한 보고서 [분석+] 한국경제",
-        "증시·금리 관련 투자 판단에 참고할 만한 흐름입니다."
+        "반도체 단일 섹터 편중에 따른 리스크를 우려하는 목소리가 커지고 있습니다.",
+        "증권가에서는 내년 포트폴리오 다변화를 위한 새로운 대안을 모색하고 있습니다.",
+        "성장성과 실적이 뒷받침되는 타 업종으로의 분산 투자가 강조되고 있습니다."
       ],
-      "summary_text": "'5천피' 간신히 지켜냈는데…개미들 술렁이게 한 보고서 [분석+] - 한국경제 '5천피' 간신히 지켜냈는데…개미들 술렁이게 한 보고서 [분석+] 한국경제 증시·금리 관련 투자 판단에 참고할 만한 흐름입니다.",
-      "description": "'5천피' 간신히 지켜냈는데…개미들 술렁이게 한 보고서 [분석+] 한국경제",
-      "category": "증시·금리",
-      "importance": 5,
+      "summary_text": "반도체 단일 섹터 편중에 따른 리스크를 우려하는 목소리가 커지고 있습니다. 증권가에서는 내년 포트폴리오 다변화를 위한 새로운 대안을 모색하고 있습니다. 성장성과 실적이 뒷받침되는 타 업종으로의 분산 투자가 강조되고 있습니다.",
+      "description": "반도체 편중 투자에 대한 우려가 커지는 가운데, 국내외 증권사들이 내년 주식 시장을 대비해 추천하는 다각화된 포트폴리오 전략을 조명했습니다.",
+      "category": "기업·산업",
+      "importance": 7,
       "market_impact": "중립",
-      "related_sector": "금융/증권",
+      "related_sector": "금융투자",
       "related_stocks": [
-        "미래에셋증권",
-        "한국금융지주",
-        "NH투자증권"
+        "삼성전자",
+        "SK하이닉스"
       ],
       "investment_view": "중립",
-      "investment_reason": "금리와 유동성 변화는 시장 전반 밸류에이션과 자금 흐름에 직접 영향을 줄 수 있어 주목할 필요가 있습니다.",
-      "key_signal": "금리 방향성과 시장 유동성 흐름 확인",
+      "investment_reason": "반도체 외 주도주 발굴의 필요성을 인식하고 포트폴리오 재편 전략을 세울 시점입니다.",
+      "key_signal": "증권사 리포트 내 신규 유망 섹터 및 업종별 비중 변화",
       "keywords": [
-        "5천피",
-        "간신히",
-        "개미들",
-        "보고서"
+        "포트폴리오",
+        "증권사전망",
+        "반도체의존",
+        "투자전략"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Jd2NxcjFJc244dWNfYmZnQXhWbVpWUjM5aGxiaEJkTkMySlhTWVVJbFZjU1RMaHNiV3I2eVJKZGotSmtRMDNUN3RuWEdEVnJXeFI2UnVUNndDdw?oc=5",
-      "published": "2026-12-15 20:00",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRMVlGVGZIYmx1TEZrc0dzLWdXY2FaYU1STVBMZG9QR3pFWWt1VXF4RFE2MFkyYzc5QV8yVnNweFdiMGNGOVk4ekVaQ2o0TFU?oc=5",
+      "published": "2026-12-16 13:32",
       "quality": {
-        "title_status": "원문한국어",
-        "summary_status": "기본정리",
-        "analysis_status": "fallback"
+        "title_status": "번역완료",
+        "summary_status": "AI요약",
+        "analysis_status": "ai"
       }
     }
   ],
@@ -275,61 +270,64 @@
       "rank": 1,
       "name": "삼성전자",
       "market": "KOSPI",
-      "sector": "AI/소프트웨어",
-      "opinion": "주의",
-      "reason": "미국 PPI 인플레이션 지표 대기 및 연준 금리 전망에 따른 미 국채 금리 움직임이 증시 전반의 밸류에이션에 영향을 미칠 수 있습니다.",
+      "sector": "반도체",
+      "opinion": "관심",
+      "reason": "장중 급락에도 불구하고 저가 매수세가 유입되며 5,000선을 회복하는 등 강한 방어력을 보여주어 주목할 필요가 있습니다.",
       "check_points": [
-        "미국 11월 PPI 결과 발표",
-        "금리 변동성에 따른 대형 기술주 수급 변화"
+        "외국인 및 기관의 순매수세 지속 여부",
+        "글로벌 기술주 조정에 따른 영향 분산 여부"
       ],
       "related_news_titles": [
-        "US Treasury yields hold steady as investors await November PPI inflation data and Fed rate outlook | Hindustan Times - Hindustan Times"
+        "코스피, 장중 3% 급락 딛고 5,039선 회복…삼성전자·SK하이닉스 반등",
+        "4800대에서 돌아선 코스피…반도체 매수세에 5000대 재돌파 마감"
       ]
     },
     {
       "rank": 2,
-      "name": "네이버",
+      "name": "SK하이닉스",
       "market": "KOSPI",
-      "sector": "AI/소프트웨어",
-      "opinion": "주의",
-      "reason": "글로벌 금리 및 물가 지표 경계감 속에서 기술주와 성장주 전반의 변동성 확대에 유의할 필요가 있습니다.",
+      "sector": "반도체",
+      "opinion": "관심",
+      "reason": "지수 변동성 확대 국면에서 반도체 주도의 강한 회복력을 증명하며 지수 반등을 견인했습니다.",
       "check_points": [
-        "금리 흐름에 따른 성장주 밸류에이션 부담",
-        "미국 증시 기술주 반등세 연동 여부"
+        "메모리 반도체 업황 및 AI 수요 모멘텀",
+        "야간 선물 및 글로벌 반도체 섹터 동향"
       ],
       "related_news_titles": [
-        "US Treasury yields hold steady as investors await November PPI inflation data and Fed rate outlook | Hindustan Times - Hindustan Times"
+        "코스피, 장중 3% 급락 딛고 5,039선 회복…삼성전자·SK하이닉스 반등",
+        "4800대에서 돌아선 코스피…반도체 매수세에 5000대 재돌파 마감"
       ]
     },
     {
       "rank": 3,
-      "name": "미래에셋증권",
+      "name": "네이버",
       "market": "KOSPI",
-      "sector": "금융/증권",
-      "opinion": "중립",
-      "reason": "미국 증시 선물 움직임과 인플레이션 데이터 발표에 따른 글로벌 증시 방향성이 국내 증권주 심리에 영향을 미칠 수 있습니다.",
+      "sector": "기술주·AI",
+      "opinion": "주의",
+      "reason": "미국 증시의 연준 정책 우려 및 AI 고점 우려에 따른 기술주 조정이 국내 IT 및 플랫폼 주가에 단기적인 심리적 부담으로 작용할 수 있습니다.",
       "check_points": [
-        "S&P 500 선물 및 뉴욕증시 동향",
-        "국내 증시 거래대금 및 유동성 흐름"
+        "나스닥 및 미국 기술주 흐름과의 동조화 현상",
+        "국내 성장주 수급 이탈 여부"
       ],
       "related_news_titles": [
-        "US Stock Market Today: S&P 500 Futures Rebound On Key Inflation Data Watch - Yahoo Finance",
-        "'5천피' 간신히 지켜냈는데…개미들 술렁이게 한 보고서 [분석+] - 한국경제"
+        "미국 증시 하락 마감… 다우·나스닥, 2026년 상승분 반납",
+        "연준 정책 우려 및 AI 고점 우려로 미국 증시 이틀 연속 하락"
       ]
     },
     {
       "rank": 4,
-      "name": "현대건설",
+      "name": "카카오",
       "market": "KOSPI",
-      "sector": "부동산/건설",
-      "opinion": "중립",
-      "reason": "국내 물가, 금리, 부동산 및 수출 지표가 교차하는 거시경제 환경 속에서 건설·부동산 관련 정책 및 실적 민감도를 점검할 필요가 있습니다.",
+      "sector": "기술주·AI",
+      "opinion": "주의",
+      "reason": "글로벌 증시의 변동성 확대와 AI 관련 자산 고점 부담이 국내 성장주 전반의 투자 심리를 위축시킬 수 있습니다.",
       "check_points": [
-        "국내 금리 및 유동성 환경 변화",
-        "부동산 시장 관련 정책 및 실적 가시성"
+        "외국인 자금 이탈 압력 심화 여부",
+        "금리 및 매크로 환경 변화에 따른 밸류에이션 부담"
       ],
       "related_news_titles": [
-        "[데일리 경제 분석] (12월 15일) 물가는 오래 버티고 자금은 새 길을 찾는다, 금리·연금·주택·수출이 교차한 시장 - 미디어피아"
+        "미국 증시 하락 마감… 다우·나스닥, 2026년 상승분 반납",
+        "연준 정책 우려 및 AI 고점 우려로 미국 증시 이틀 연속 하락"
       ]
     }
   ],
