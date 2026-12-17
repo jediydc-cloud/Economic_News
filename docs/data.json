@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16 18:43",
-  "analysis_date": "2026-12-16",
+  "generated_at": "2026-12-17 11:03",
+  "analysis_date": "2026-12-17",
   "project_overview": {
     "project_name": "경제 뉴스 브리프",
     "purpose": "국내외 경제·증시·금리·부동산·기업 뉴스를 자동 수집·분석하여 투자 판단에 참고할 수 있는 일일 브리프를 제공하는 시스템",
@@ -13,14 +13,14 @@
     "final_deliverable": "Economic_News 홈페이지용 data.json"
   },
   "brief": {
-    "총평": "국내 증시는 장중 변동성을 극복하고 반도체 중심의 매수세로 5000선을 회복했으나, 미국 증시는 연준 정책 우려와 AI 고점론으로 하락하며 야간 선물 시장에서 반등을 모색하고 있습니다.",
-    "국내거시경제": "장중 3%대 급락세를 딛고 반도체 대형주를 중심으로 매수세가 유입되어 코스피가 5039선을 회복하며 저가 방어력을 증명했습니다.",
-    "글로벌경제": "미국 증시는 연준의 금리 정책 불확실성과 AI 섹터 피크아웃 우려로 이틀 연속 하락하며 2026년 상승분을 반납했으나, 유가 급락 후 야간 선물은 저가 매수세로 반등을 시도 중입니다.",
-    "증시금리": "국내는 삼성전자와 SK하이닉스 반등으로 5000선을 재돌파했으나, 미국은 기술주 매물 출회 및 위험자산 회피 성향 강화로 변동성이 확대된 상태입니다.",
-    "부동산정책": "관련 뉴스가 없어 해당 사항 없음.",
-    "기업산업": "반도체 섹터의 강세가 지수를 방어한 반면, 단일 섹터 편중 리스크에 대한 우려로 증권가는 내년 포트폴리오 다변화와 타 업종 분산 투자를 제안하고 있습니다.",
-    "오늘의투자시사점": "국내 증시의 강한 하방 경직성과 반도체 매수세는 긍정적이오나, 미국 증시의 연준 정책 및 AI 고점 우려가 상존하므로 포트폴리오 다변화를 통한 리스크 관리가 필요합니다.",
-    "오늘의한줄": "반도체 반등으로 5000선을 지켜낸 코스피와 달리, 미국 증시는 연준 우려와 기술주 조정 속 변동성에 유의해야 합니다."
+    "총평": "현대차와 반도체 주도의 강세로 코스피가 역사적인 5,000선을 돌파했으나, 외국인 매도세가 지속되어 수급 괴리에 대한 유의가 필요합니다.",
+    "국내거시경제": "주력 산업의 실적 개선이 지수 상승을 뒷받침하며 코스피 5,000 시대를 열었습니다.",
+    "글로벌경제": "미국 증시는 AI 투자 심리 개선과 기술주 주도 상승으로 반등세를 기록했습니다.",
+    "증시금리": "글로벌 반도체 업황 회복 기대감과 기술주 강세가 국내 증시에도 우호적인 환경을 조성하고 있습니다.",
+    "부동산정책": "관련 뉴스 없음",
+    "기업산업": "마이크론이 애플과의 계약 호재와 실적 기대감으로 급등하며 국내 반도체 섹터에 긍정적 파급효과가 기대됩니다.",
+    "오늘의투자시사점": "코스피 5000선 안착 속에서도 외국인 수급 동향을 주시하며, 미 반도체주 강세와 연동된 국내 IT 및 반도체 밸류체인 중심의 전략적 접근이 필요합니다.",
+    "오늘의한줄": "코스피 5,000 시대 진입과 미 반도체주 강세 속, 수급 괴리에 유의한 실적 중심의 대응이 필요합니다."
   },
   "top_news": [
     {
@@ -28,35 +28,36 @@
       "region": "국내",
       "classification": "국내",
       "source": "Google News Korea",
-      "title": "코스피, 장중 3% 급락 딛고 5,039선 회복…삼성전자·SK하이닉스 반등",
-      "display_title": "코스피, 장중 3% 급락 딛고 5,039선 회복…삼성전자·SK하이닉스 반등",
-      "original_title": "[증시 레이더] 코스피 장중 3% 급락 딛고 5,039 회복⋯삼성전자·SK하이닉스 반등 - 포커스온경제",
+      "title": "현대차와 반도체가 이끈 코스피 5,000 시대 진입",
+      "display_title": "현대차와 반도체가 이끈 코스피 5,000 시대 진입",
+      "original_title": "[2026 증시 실록] 1월호 국내편 | 현대차가 달리고 반도체가 넘었다…코스피 첫 5,000 - https://www.theconnectmoney.com/",
       "summary": [
-        "장중 변동성 확대 속에서 코스피가 3% 하락폭을 딛고 반등에 성공했습니다.",
-        "지수는 5,039선을 회복하며 낙폭을 상당 부분 만회했습니다.",
-        "시가총액 상위 종목인 삼성전자와 SK하이닉스가 반등을 주도했습니다."
+        "현대차와 반도체 주도의 강세로 코스피가 5,000선을 처음으로 넘어섰습니다.",
+        "국내 주력 산업의 실적 개선이 지수 상승을 강력하게 뒷받침했습니다.",
+        "국내 증시의 역사적인 고점 경신에 따른 투자 전략 재점검이 필요합니다."
       ],
-      "summary_text": "장중 변동성 확대 속에서 코스피가 3% 하락폭을 딛고 반등에 성공했습니다. 지수는 5,039선을 회복하며 낙폭을 상당 부분 만회했습니다. 시가총액 상위 종목인 삼성전자와 SK하이닉스가 반등을 주도했습니다.",
-      "description": "코스피가 장중 3% 넘게 급락하는 충격을 딛고 저가 매수세가 유입되며 5,039선을 회복했습니다.",
+      "summary_text": "현대차와 반도체 주도의 강세로 코스피가 5,000선을 처음으로 넘어섰습니다. 국내 주력 산업의 실적 개선이 지수 상승을 강력하게 뒷받침했습니다. 국내 증시의 역사적인 고점 경신에 따른 투자 전략 재점검이 필요합니다.",
+      "description": "현대차의 선전과 반도체 산업의 성장에 힘입어 코스피가 사상 처음으로 5,000선을 돌파했습니다.",
       "category": "증시·금리",
-      "importance": 9,
+      "importance": 10,
       "market_impact": "긍정",
-      "related_sector": "반도체",
+      "related_sector": "종합증시",
       "related_stocks": [
+        "현대차",
         "삼성전자",
         "SK하이닉스"
       ],
       "investment_view": "관심",
-      "investment_reason": "지수가 급락 후 빠르게 반등하는 저가 방어력을 보여주어 국내 증시의 체력을 확인할 수 있습니다.",
-      "key_signal": "반도체 대형주 중심의 외국인 수급 지속 여부 체크",
+      "investment_reason": "국내 증시의 구조적 레벨업 국면에서 주도주 중심의 대응이 필수적입니다.",
+      "key_signal": "코스피 5,000선 안착 여부와 주도주의 수급 동향을 체크해야 합니다.",
       "keywords": [
-        "코스피",
-        "삼성전자",
-        "SK하이닉스",
-        "저가매수"
+        "코스피5000",
+        "현대차",
+        "반도체",
+        "국내증시"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50eEVRRmdTY25Tb0NSUWZlSVQxSWdJVnloT0w1c2lhWDNoWTZPSW43Z1hKeGZyZEdMSUdUb0dkUnprMkRRdVlDWWJBNHJBQnh4M1haYUROd1VJQXBpNHFn?oc=5",
-      "published": "2026-12-16 15:54",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TMV93Rk81TnZ1VTZQYjhrOTJZb1g0Ym54Y2gwWDgwNTdHMEdSOUtSTmpvd3lseV9GSTVOdnpVSk9tNzdMaUNKbkN1UVIyN01MOWFWazQyR3R1bkxGT0dtWQ?oc=5",
+      "published": "2026-12-17 08:36",
       "quality": {
         "title_status": "원문한국어",
         "summary_status": "AI요약",
@@ -65,40 +66,41 @@
     },
     {
       "rank": 2,
-      "region": "국내",
-      "classification": "국내",
-      "source": "Google News Korea",
-      "title": "4800대에서 돌아선 코스피…반도체 매수세에 5000대 재돌파 마감",
-      "display_title": "4800대에서 돌아선 코스피…반도체 매수세에 5000대 재돌파 마감",
-      "original_title": "4800대에서 돌아선 코스피...반도체 매수에 5000대 회복 [마감시황] - 매일일보",
+      "region": "해외",
+      "classification": "해외",
+      "source": "Google News Global",
+      "title": "마이크론, 애플과의 계약 및 실적 발표 앞두고 주가 7.9% 급등",
+      "display_title": "마이크론, 애플과의 계약 및 실적 발표 앞두고 주가 7.9% 급등",
+      "original_title": "Micron (NASDAQ: MU) stock surges 7.9% after Apple deal ahead of Q1 earnings - Beinsure",
       "summary": [
-        "코스피가 장중 4800선까지 급락했으나 반전의 계기를 마련했습니다.",
-        "반도체 관련 종목으로 강한 매수세가 몰리며 지수를 끌어올렸습니다.",
-        "종가 기준 5000선을 회복하며 성공적인 마감 시황을 기록했습니다."
+        "마이크론이 애플과의 계약 체결 호재로 주가가 크게 올랐습니다.",
+        "다가오는 1분기 실적 발표에 대한 기대감도 매수세를 견인했습니다.",
+        "국내 반도체 대형주들의 투자 심리에도 긍정적인 파급효과가 기대됩니다."
       ],
-      "summary_text": "코스피가 장중 4800선까지 급락했으나 반전의 계기를 마련했습니다. 반도체 관련 종목으로 강한 매수세가 몰리며 지수를 끌어올렸습니다. 종가 기준 5000선을 회복하며 성공적인 마감 시황을 기록했습니다.",
-      "description": "장 초반 4800선까지 밀렸던 코스피가 반도체 업종에 대한 강한 저가 매수세 유입에 힘입어 5000선을 회복하며 마감했습니다.",
-      "category": "증시·금리",
+      "summary_text": "마이크론이 애플과의 계약 체결 호재로 주가가 크게 올랐습니다. 다가오는 1분기 실적 발표에 대한 기대감도 매수세를 견인했습니다. 국내 반도체 대형주들의 투자 심리에도 긍정적인 파급효과가 기대됩니다.",
+      "description": "마이크론이 애플과의 공급 계약 소식과 1분기 실적 발표를 앞두고 주가가 7.9% 급등했습니다.",
+      "category": "기업·산업",
       "importance": 9,
       "market_impact": "긍정",
       "related_sector": "반도체",
       "related_stocks": [
-        "삼성전자",
+        "마이크론",
+        "애플",
         "SK하이닉스"
       ],
       "investment_view": "관심",
-      "investment_reason": "대형 폭락장에서도 반도체 주도의 강한 회복력을 증명하여 추가 상승 기대를 높입니다.",
-      "key_signal": "5000선 안착 여부 및 반도체 섹터의 수급 집중도",
+      "investment_reason": "글로벌 메모리 반도체 기업의 주가 급등은 국내 반도체 밸류체인에 호재이기 때문입니다.",
+      "key_signal": "마이크론의 실적 가이던스와 반도체 업황 개선 시그널을 확인해야 합니다.",
       "keywords": [
-        "코스피마감",
-        "반도체매수",
-        "5000선회복",
-        "증시반등"
+        "마이크론",
+        "애플",
+        "반도체주",
+        "실적발표"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45S1hBNFlHNEZJMGxVRXhVZXpDYkVsZWowMEtMSmliV2dfWFlZdzV1SXRmZk1sRzBOYmQ4TTBQenFTeU8zd3hhNGFMLWYwT3o5X0dxLXJQT2t3aFA5QldEVk5IVTQ?oc=5",
-      "published": "2026-12-16 15:40",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jMU1vdUZJYWZxVE5GbzZoOThoYjVuWjk5QWlEUDZJYnVhVGNNbHoxOE9fZjJabDhqOXBXbU5ReHdvUE4yTUdkU0Jtcm5KWE9ZZnJBNElFazlaN0FaLTF1N3JkaXRqS1RGaFJxSnB5X1NfMUNZQmREbUtRSGlTVjQ?oc=5",
+      "published": "2026-12-17 09:23",
       "quality": {
-        "title_status": "원문한국어",
+        "title_status": "번역완료",
         "summary_status": "AI요약",
         "analysis_status": "ai"
       }
@@ -108,36 +110,35 @@
       "region": "해외",
       "classification": "해외",
       "source": "Google News Global",
-      "title": "미국 증시 하락 마감… 다우·나스닥, 2026년 상승분 반납",
-      "display_title": "미국 증시 하락 마감… 다우·나스닥, 2026년 상승분 반납",
-      "original_title": "US stocks close lower as Dow, Nasdaq erase 2026 gains - Anadolu Ajansı",
+      "title": "미국 증시, 기술주 주도로 상승세 기록",
+      "display_title": "미국 증시, 기술주 주도로 상승세 기록",
+      "original_title": "US stocks rally, powered by tech shares - Reuters",
       "summary": [
-        "뉴욕 증시가 연이은 하락세를 기록하며 주요 지수의 연간 수익률이 마이너스로 돌아섰습니다.",
-        "다우와 나스닥 모두 2026년 한 해 동안의 상승분을 완전히 까먹는 타격을 입었습니다.",
-        "투자 심리가 급격히 위축되며 위험자산 회피 성향이 강화되고 있습니다."
+        "미국 증시가 기술주 주도로 일제히 상승했습니다.",
+        "투자 심리가 개선되면서 주요 지수가 반등했습니다.",
+        "국내 기술주와 반도체 섹터에도 긍정적인 영향을 미칠 전망입니다."
       ],
-      "summary_text": "뉴욕 증시가 연이은 하락세를 기록하며 주요 지수의 연간 수익률이 마이너스로 돌아섰습니다. 다우와 나스닥 모두 2026년 한 해 동안의 상승분을 완전히 까먹는 타격을 입었습니다. 투자 심리가 급격히 위축되며 위험자산 회피 성향이 강화되고 있습니다.",
-      "description": "미국 증시가 하락 마감하면서 다우존스와 나스닥 지수가 2026년 동안 쌓아올린 상승분을 모두 반납하는 부진한 흐름을 기록했습니다.",
+      "summary_text": "미국 증시가 기술주 주도로 일제히 상승했습니다. 투자 심리가 개선되면서 주요 지수가 반등했습니다. 국내 기술주와 반도체 섹터에도 긍정적인 영향을 미칠 전망입니다.",
+      "description": "미국 증시가 기술주들의 강세에 힘입어 반등하며 상승세를 기록했습니다.",
       "category": "증시·금리",
       "importance": 8,
-      "market_impact": "부정",
-      "related_sector": "글로벌증시",
+      "market_impact": "긍정",
+      "related_sector": "IT·기술",
       "related_stocks": [
-        "네이버",
-        "카카오",
-        "삼성전자"
+        "애플",
+        "마이크로소프트"
       ],
-      "investment_view": "주의",
-      "investment_reason": "뉴욕 증시의 연간 상승분 반납은 국내 증시의 투자 심리와 외국인 자금 이탈 압력에 부정적입니다.",
-      "key_signal": "미국 증시의 기술적 지지선 방어 여부",
+      "investment_view": "관심",
+      "investment_reason": "글로벌 기술주 반등은 국내 증시의 투자 심리 개선으로 직결되기 때문입니다.",
+      "key_signal": "미국 기술주 상승세가 국내 증시로 이어지는지 확인해야 합니다.",
       "keywords": [
-        "뉴욕증시",
-        "다우나스닥",
-        "상승분반납",
-        "증시하락"
+        "미국증시",
+        "기술주",
+        "상승세",
+        "증시반등"
       ],
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNkxtalF4MDNXS1U3OWdzT3ZJNUQzTmE2XzVvbnBrRV8tbGJxc05abHdwRFg4d2pneFFNNWZqQkNHRnU4OEZ5NU9BYVNCRkRXSEl6c2FscjJjdl9fRFVKUC1TQXRURGFrbTFIQ2Z1OHpYOFpoRWNiTlo0bFYtTThObE5kTnJyeDRGdGlBamY0X3ozUG8?oc=5",
-      "published": "2026-12-16 12:31",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
+      "published": "2026-12-17 09:14",
       "quality": {
         "title_status": "번역완료",
         "summary_status": "AI요약",
@@ -149,36 +150,35 @@
       "region": "해외",
       "classification": "해외",
       "source": "Google News Global",
-      "title": "연준 정책 우려 및 AI 고점 우려로 미국 증시 이틀 연속 하락",
-      "display_title": "연준 정책 우려 및 AI 고점 우려로 미국 증시 이틀 연속 하락",
-      "original_title": "US stocks drop for second day on Fed, AI concerns - The Edge Singapore",
+      "title": "AI 투자 심리 개선으로 글로벌 증시 큰 폭 상승 마감",
+      "display_title": "AI 투자 심리 개선으로 글로벌 증시 큰 폭 상승 마감",
+      "original_title": "Stocks Finish Sharply Higher as AI Sentiment Improves - Barchart.com",
       "summary": [
-        "미국 증시가 연준의 금리 정책 불확실성과 AI 섹터 피크아웃 우려로 조정을 받았습니다.",
-        "그간 시장을 이끌어온 기술주를 중심으로 매물이 출회되며 이틀째 하락했습니다.",
-        "글로벌 증시 전반에 위험 관리 필요성이 커지고 있습니다."
+        "AI 테마에 대한 시장의 낙관론이 다시 확산되었습니다.",
+        "기술주를 중심으로 글로벌 증시가 일제히 강세를 보였습니다.",
+        "AI 관련 밸류체인 전반에 대한 긍정적 모멘텀이 강화되고 있습니다."
       ],
-      "summary_text": "미국 증시가 연준의 금리 정책 불확실성과 AI 섹터 피크아웃 우려로 조정을 받았습니다. 그간 시장을 이끌어온 기술주를 중심으로 매물이 출회되며 이틀째 하락했습니다. 글로벌 증시 전반에 위험 관리 필요성이 커지고 있습니다.",
-      "description": "연방준비제도의 통화정책 경로에 대한 우려와 인공지능(AI) 관련 고평가 논란이 겹치면서 미국 증시가 이틀 연속 하락세를 이어갔습니다.",
-      "category": "증시·금리",
+      "summary_text": "AI 테마에 대한 시장의 낙관론이 다시 확산되었습니다. 기술주를 중심으로 글로벌 증시가 일제히 강세를 보였습니다. AI 관련 밸류체인 전반에 대한 긍정적 모멘텀이 강화되고 있습니다.",
+      "description": "인공지능(AI) 관련 투자 심리가 살아나면서 글로벌 증시가 큰 폭의 상승세로 마감했습니다.",
+      "category": "기업·산업",
       "importance": 8,
-      "market_impact": "부정",
-      "related_sector": "기술주·AI",
+      "market_impact": "긍정",
+      "related_sector": "AI·소프트웨어",
       "related_stocks": [
-        "네이버",
-        "카카오",
-        "삼성전자"
+        "엔비디아",
+        "마이크로소프트"
       ],
-      "investment_view": "주의",
-      "investment_reason": "AI 및 기술주 중심의 조정은 국내 IT·반도체주에도 단기적인 심리적 부담으로 작용할 수 있습니다.",
-      "key_signal": "미국 빅테크 주가의 낙폭 진정 여부 및 AI 투자 심리 변화",
+      "investment_view": "관심",
+      "investment_reason": "AI 섹터의 투자 심리 회복은 관련 부품 및 장비주의 주가 상승 동력이 됩니다.",
+      "key_signal": "AI 관련 기업들의 투자 집행 및 실적 가시성 지표를 확인해야 합니다.",
       "keywords": [
-        "미국증시",
-        "연준우려",
-        "AI고점",
-        "기술주조정"
+        "AI투자",
+        "인공지능",
+        "기술주",
+        "글로벌증시"
       ],
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWlZvdGs0aDRRVVBONXFCN2R6ZW1UaW9KOTFNZEp3cmZXenBEWHhKNlNWNVJpeDJGelU5dFpHVE9VWDJCOVhadUVoVlV2eWZSdFdZeWhTa1RSUnVyQzh2eHZlekh3T3h4TFVPVlJTTkc0dVJ6R3JRcEo1VXMyOEU3SUY4Y2Y2c0RKR1VnaW1pdm84NVk?oc=5",
-      "published": "2026-12-16 08:21",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVVRETHJzUTRKZTFCMnB6NEFzZFViZk1fQzZ5SFRRaUlnSy02WF8yTGR6dkVuUzRvaHcxaFpub0FkdkFKSWVUOUlTT3ZZckx1REpmTTZwdnJJWHlza3ZUTDZsRVRxM0E0OWM3Uk5WeDlZQnprVWdtME5mV2xZaE5fR3BITEVvVkVNQk9VLUtoNkhBajFUQU1MZENfUjEtdw?oc=5",
+      "published": "2026-12-17 06:36",
       "quality": {
         "title_status": "번역완료",
         "summary_status": "AI요약",
@@ -190,34 +190,36 @@
       "region": "해외",
       "classification": "해외",
       "source": "Google News Global",
-      "title": "유가 급락에 따른 급락 이후, 다우·S&P500·나스닥 선물 야간 거래 반등",
-      "display_title": "유가 급락에 따른 급락 이후, 다우·S&P500·나스닥 선물 야간 거래 반등",
-      "original_title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus - Yahoo Finance",
+      "title": "반도체 수출 기대와 AI 투자 확대에 미 증시 반등",
+      "display_title": "반도체 수출 기대와 AI 투자 확대에 미 증시 반등",
+      "original_title": "US stocks rebound as chip export hopes and AI investment lift tech shares - Chosunbiz",
       "summary": [
-        "최근 유가 급락으로 인해 뉴욕 증시가 큰 폭의 하락 압력을 받았습니다.",
-        "이후 저가 매수세가 유입되며 다우, S&P 500, 나스닥 선물은 반등을 시도하고 있습니다.",
-        "주요 빅테크 및 반도체 관련 ETF와 종목들이 시장의 중심에서 주목받고 있습니다."
+        "반도체 수출에 대한 긍정적 전망이 확산되었습니다.",
+        "AI 인프라 투자 확대로 기술주가 강한 반등세를 보였습니다.",
+        "글로벌 반도체 업황 회복 기대감이 더욱 공고해지고 있습니다."
       ],
-      "summary_text": "최근 유가 급락으로 인해 뉴욕 증시가 큰 폭의 하락 압력을 받았습니다. 이후 저가 매수세가 유입되며 다우, S&P 500, 나스닥 선물은 반등을 시도하고 있습니다. 주요 빅테크 및 반도체 관련 ETF와 종목들이 시장의 중심에서 주목받고 있습니다.",
-      "description": "국제유가 급락 여파로 큰 폭의 하락세를 보였던 뉴욕 증시의 주요 지수 선물들이 야간 거래에서 반등세를 나타내고 있습니다.",
+      "summary_text": "반도체 수출에 대한 긍정적 전망이 확산되었습니다. AI 인프라 투자 확대로 기술주가 강한 반등세를 보였습니다. 글로벌 반도체 업황 회복 기대감이 더욱 공고해지고 있습니다.",
+      "description": "반도체 수출 회복 기대감과 지속적인 AI 투자가 미국 증시의 기술주 반등을 이끌었습니다.",
       "category": "증시·금리",
-      "importance": 7,
+      "importance": 8,
       "market_impact": "긍정",
-      "related_sector": "증시선물",
+      "related_sector": "반도체",
       "related_stocks": [
-        "NVIDIA"
+        "삼성전자",
+        "SK하이닉스",
+        "엔비디아"
       ],
       "investment_view": "관심",
-      "investment_reason": "글로벌 증시 변동성 확대 국면에서 선물 지수의 반등 여부가 국내 증시 투자 심리에 직접적인 영향을 미칩니다.",
-      "key_signal": "야간 선물 시장의 반등세가 정규장까지 이어지는지 확인",
+      "investment_reason": "반도체 수출 호조는 국내 경제 및 관련 기업 실적에 직결되는 핵심 변수입니다.",
+      "key_signal": "반도체 수출 데이터 및 글로벌 IT 수요 회복 속도를 점검해야 합니다.",
       "keywords": [
-        "뉴욕증시",
-        "지수선물",
-        "유가급락",
-        "저가매수"
+        "반도체수출",
+        "AI투자",
+        "미증시반등",
+        "기술주"
       ],
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcWR0TDZCSGQ2RmtKTDRwRTZWZk4yY2hPZkUwWFIwWktZQWgxb0k5ZzAtSFdsUUJiWVpDV1MwZE9mNlZpSHl6bUlTdnd4VlpnUjZMV0xlT2x2aFMzMm1aTXBlbmtXR19EcXhzT1h1RWQ4RUxhZURWQzZWVnE0MVdiMkExeloweVlsenBNNVJGV19LbUE?oc=5",
-      "published": "2026-12-16 13:50",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQW5BVmoxcFhDTDRKRkt3eU1EV2RJNTBYbXo0c3prU0ZJV2JLUTNhZlcyaXlhdGlRcjVMNFNRVngtbWp1TVYyX1dNbjROazF4S0JocWVxYXhST2JwY1pMNmFFeFdMekF3NEFVSm5TNVF0TWNpV2J1YTUyaVNoUmkwTXZpeUJIRWZy0gGcAUFVX3lxTE92djFRaDgxSFBRQ2dvdHZnZGc4NG5EN05PSUExVmhzTTBXdEd1ZDdIVWhJWVVzdnhLbGZqUzJDckRhakp2NlFwbVF6RFBaaVVIUUNrODVXU3hobWlHWThDblFRWGE3MUVWSHVlY2NHWlZ0S0tQanFBcHN1SkhvZkFKRDdLc2xlMmNIOENVTGdqMVB3ZnRaczctVEhDVQ?oc=5",
+      "published": "2026-12-17 06:33",
       "quality": {
         "title_status": "번역완료",
         "summary_status": "AI요약",
@@ -226,40 +228,40 @@
     },
     {
       "rank": 6,
-      "region": "해외",
-      "classification": "해외",
-      "source": "Google News Global",
-      "title": "“반도체에만 의존할 수 있을까?”… 증권사들이 제안하는 내년 투자 포트폴리오는?",
-      "display_title": "“반도체에만 의존할 수 있을까?”… 증권사들이 제안하는 내년 투자 포트폴리오는?",
-      "original_title": "“Can We Keep Betting on Semiconductors Alone?” What Investment Portfolio Are Brokerages Recommending for Next Year? - 매일경제",
+      "region": "국내",
+      "classification": "국내",
+      "source": "Google News Korea",
+      "title": "코스피 5000선 회복에도 외국인 매도 지속… 미 반도체주 주목",
+      "display_title": "코스피 5000선 회복에도 외국인 매도 지속… 미 반도체주 주목",
+      "original_title": "[오늘 증시 전망] 코스피 5,000선 회복에도 외국인 매도 지속…미국 반도체주 반등 주목 - 업코리아",
       "summary": [
-        "반도체 단일 섹터 편중에 따른 리스크를 우려하는 목소리가 커지고 있습니다.",
-        "증권가에서는 내년 포트폴리오 다변화를 위한 새로운 대안을 모색하고 있습니다.",
-        "성장성과 실적이 뒷받침되는 타 업종으로의 분산 투자가 강조되고 있습니다."
+        "코스피 5000선 안착에도 외국인 투자자들의 매도세가 지속되고 있습니다.",
+        "반면 미국 반도체주의 강한 반등이 국내 시장에 미칠 영향에 관심이 쏠립니다.",
+        "지수 상승과 수급 주체 간의 괴리에 유의한 투자 전략이 필요합니다."
       ],
-      "summary_text": "반도체 단일 섹터 편중에 따른 리스크를 우려하는 목소리가 커지고 있습니다. 증권가에서는 내년 포트폴리오 다변화를 위한 새로운 대안을 모색하고 있습니다. 성장성과 실적이 뒷받침되는 타 업종으로의 분산 투자가 강조되고 있습니다.",
-      "description": "반도체 편중 투자에 대한 우려가 커지는 가운데, 국내외 증권사들이 내년 주식 시장을 대비해 추천하는 다각화된 포트폴리오 전략을 조명했습니다.",
-      "category": "기업·산업",
-      "importance": 7,
+      "summary_text": "코스피 5000선 안착에도 외국인 투자자들의 매도세가 지속되고 있습니다. 반면 미국 반도체주의 강한 반등이 국내 시장에 미칠 영향에 관심이 쏠립니다. 지수 상승과 수급 주체 간의 괴리에 유의한 투자 전략이 필요합니다.",
+      "description": "코스피가 5,000선을 회복했음에도 외국인 순매도가 이어지는 가운데, 미국 반도체주의 반등세가 주목받고 있습니다.",
+      "category": "증시·금리",
+      "importance": 8,
       "market_impact": "중립",
-      "related_sector": "금융투자",
+      "related_sector": "증시·수급",
       "related_stocks": [
         "삼성전자",
         "SK하이닉스"
       ],
-      "investment_view": "중립",
-      "investment_reason": "반도체 외 주도주 발굴의 필요성을 인식하고 포트폴리오 재편 전략을 세울 시점입니다.",
-      "key_signal": "증권사 리포트 내 신규 유망 섹터 및 업종별 비중 변화",
+      "investment_view": "주의",
+      "investment_reason": "외국인 매도세가 지속될 경우 지수 상단이 제한될 수 있어 수급 분석이 중요합니다.",
+      "key_signal": "외국인 수급의 순매수 전환 여부와 미국 반도체주 주가 흐름을 체크해야 합니다.",
       "keywords": [
-        "포트폴리오",
-        "증권사전망",
-        "반도체의존",
-        "투자전략"
+        "코스피",
+        "외국인매도",
+        "미국반도체주",
+        "증시전망"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRMVlGVGZIYmx1TEZrc0dzLWdXY2FaYU1STVBMZG9QR3pFWWt1VXF4RFE2MFkyYzc5QV8yVnNweFdiMGNGOVk4ekVaQ2o0TFU?oc=5",
-      "published": "2026-12-16 13:32",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XMERsUVpvMHlMNXFBLXlDN0pQMWhuek14T3QyMHM5WnJTRkRMM2RCeDdLMDI4Y3U4VVFZOTdzUlJqNzlNV0NQNXdOT1ljY2pUcEhINmRzcUpJM2hTaU9WWEU0TEN2MlNCak9SNHVB?oc=5",
+      "published": "2026-12-17 10:47",
       "quality": {
-        "title_status": "번역완료",
+        "title_status": "원문한국어",
         "summary_status": "AI요약",
         "analysis_status": "ai"
       }
@@ -272,14 +274,14 @@
       "market": "KOSPI",
       "sector": "반도체",
       "opinion": "관심",
-      "reason": "장중 급락에도 불구하고 저가 매수세가 유입되며 5,000선을 회복하는 등 강한 방어력을 보여주어 주목할 필요가 있습니다.",
+      "reason": "코스피 상승세와 반도체 수출 기대감 속에서 시장 주도주로서의 역할이 기대됨.",
       "check_points": [
-        "외국인 및 기관의 순매수세 지속 여부",
-        "글로벌 기술주 조정에 따른 영향 분산 여부"
+        "외국인 수급 동향 지속 여부",
+        "반도체 수출 지표 개선세"
       ],
       "related_news_titles": [
-        "코스피, 장중 3% 급락 딛고 5,039선 회복…삼성전자·SK하이닉스 반등",
-        "4800대에서 돌아선 코스피…반도체 매수세에 5000대 재돌파 마감"
+        "현대차와 반도체가 이끈 코스피 5,000 시대 진입",
+        "반도체 수출 기대와 AI 투자 확대에 미 증시 반등"
       ]
     },
     {
@@ -288,46 +290,44 @@
       "market": "KOSPI",
       "sector": "반도체",
       "opinion": "관심",
-      "reason": "지수 변동성 확대 국면에서 반도체 주도의 강한 회복력을 증명하며 지수 반등을 견인했습니다.",
+      "reason": "마이크론 주가 급등 및 글로벌 AI 투자 심리 개선에 따른 수혜가 예상됨.",
       "check_points": [
-        "메모리 반도체 업황 및 AI 수요 모멘텀",
-        "야간 선물 및 글로벌 반도체 섹터 동향"
+        "글로벌 메모리 반도체 주가 흐름",
+        "AI 관련 밸류체인 실적 가시화"
       ],
       "related_news_titles": [
-        "코스피, 장중 3% 급락 딛고 5,039선 회복…삼성전자·SK하이닉스 반등",
-        "4800대에서 돌아선 코스피…반도체 매수세에 5000대 재돌파 마감"
+        "마이크론, 애플과의 계약 및 실적 발표 앞두고 주가 7.9% 급등",
+        "반도체 수출 기대와 AI 투자 확대에 미 증시 반등"
       ]
     },
     {
       "rank": 3,
-      "name": "네이버",
+      "name": "현대차",
       "market": "KOSPI",
-      "sector": "기술주·AI",
-      "opinion": "주의",
-      "reason": "미국 증시의 연준 정책 우려 및 AI 고점 우려에 따른 기술주 조정이 국내 IT 및 플랫폼 주가에 단기적인 심리적 부담으로 작용할 수 있습니다.",
+      "sector": "자동차",
+      "opinion": "관심",
+      "reason": "국내 증시의 구조적 레벨업 국면에서 지수를 이끄는 주요 주도주로 부각됨.",
       "check_points": [
-        "나스닥 및 미국 기술주 흐름과의 동조화 현상",
-        "국내 성장주 수급 이탈 여부"
+        "국내 증시 전반의 거래대금 및 수급",
+        "대형주 중심의 상승 탄력 유지 여부"
       ],
       "related_news_titles": [
-        "미국 증시 하락 마감… 다우·나스닥, 2026년 상승분 반납",
-        "연준 정책 우려 및 AI 고점 우려로 미국 증시 이틀 연속 하락"
+        "현대차와 반도체가 이끈 코스피 5,000 시대 진입"
       ]
     },
     {
       "rank": 4,
-      "name": "카카오",
+      "name": "삼성전자",
       "market": "KOSPI",
-      "sector": "기술주·AI",
+      "sector": "증시·수급",
       "opinion": "주의",
-      "reason": "글로벌 증시의 변동성 확대와 AI 관련 자산 고점 부담이 국내 성장주 전반의 투자 심리를 위축시킬 수 있습니다.",
+      "reason": "코스피 상승세에도 불구하고 외국인 매도세가 지속되고 있어 단기 변동성에 대비할 필요가 있음.",
       "check_points": [
-        "외국인 자금 이탈 압력 심화 여부",
-        "금리 및 매크로 환경 변화에 따른 밸류에이션 부담"
+        "외국인 순매도 전환 시점",
+        "미국 반도체 관련주의 변동성"
       ],
       "related_news_titles": [
-        "미국 증시 하락 마감… 다우·나스닥, 2026년 상승분 반납",
-        "연준 정책 우려 및 AI 고점 우려로 미국 증시 이틀 연속 하락"
+        "코스피 5000선 회복에도 외국인 매도 지속… 미 반도체주 주목"
       ]
     }
   ],
