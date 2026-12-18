@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17 11:03",
-  "analysis_date": "2026-12-17",
+  "generated_at": "2026-12-18 10:13",
+  "analysis_date": "2026-12-18",
   "project_overview": {
     "project_name": "경제 뉴스 브리프",
     "purpose": "국내외 경제·증시·금리·부동산·기업 뉴스를 자동 수집·분석하여 투자 판단에 참고할 수 있는 일일 브리프를 제공하는 시스템",
@@ -13,94 +13,93 @@
     "final_deliverable": "Economic_News 홈페이지용 data.json"
   },
   "brief": {
-    "총평": "현대차와 반도체 주도의 강세로 코스피가 역사적인 5,000선을 돌파했으나, 외국인 매도세가 지속되어 수급 괴리에 대한 유의가 필요합니다.",
-    "국내거시경제": "주력 산업의 실적 개선이 지수 상승을 뒷받침하며 코스피 5,000 시대를 열었습니다.",
-    "글로벌경제": "미국 증시는 AI 투자 심리 개선과 기술주 주도 상승으로 반등세를 기록했습니다.",
-    "증시금리": "글로벌 반도체 업황 회복 기대감과 기술주 강세가 국내 증시에도 우호적인 환경을 조성하고 있습니다.",
+    "총평": "지정학적 리스크와 빅 로테이션 우려에도 불구하고, 반도체 대장주의 호조와 미국 증시의 기술주 랠리에 힘입어 국내 증시는 강세를 유지하며 5,000선 안착에 성공했습니다.",
+    "국내거시경제": "호르무즈 해협 유조선 피격 여파로 국제 유가 상승 및 지정학적 불안 요인이 상존하고 있으나, 탄탄한 경제 펀더멘털과 위험 자산 선호 심리가 이를 상쇄하고 있습니다.",
+    "글로벌경제": "ECB 금리 인상에 따른 유로화 상승과 블록버스터급 미국 고용 지표 발표로 투자 심리가 개선되었으며, AI 관련주의 랠리와 미 증시의 폭발적인 시총 증가로 상승세가 이어졌습니다. 다만, 일부 자금은 AI 노출도가 낮은 전통 시장으로 이동하는 변동성도 관측됩니다.",
+    "증시금리": "현대차 등 대형 자동차주의 질주와 반도체 섹터의 강력한 매수세 유입에 힘입어 코스피가 역사상 처음으로 5,000선을 돌파하며 5,153.66으로 마감했습니다. 미국 나스닥과 S&P500 역시 기술주 중심의 급등세를 보였습니다.",
     "부동산정책": "관련 뉴스 없음",
-    "기업산업": "마이크론이 애플과의 계약 호재와 실적 기대감으로 급등하며 국내 반도체 섹터에 긍정적 파급효과가 기대됩니다.",
-    "오늘의투자시사점": "코스피 5000선 안착 속에서도 외국인 수급 동향을 주시하며, 미 반도체주 강세와 연동된 국내 IT 및 반도체 밸류체인 중심의 전략적 접근이 필요합니다.",
-    "오늘의한줄": "코스피 5,000 시대 진입과 미 반도체주 강세 속, 수급 괴리에 유의한 실적 중심의 대응이 필요합니다."
+    "기업산업": "엔비디아의 시가총액이 고점 대비 절반 수준으로 감소하는 등 AI 섹터 내 종목별 '빅 로테이션'과 변동성이 확대되고 있으나, 국내 반도체 대장주와 자동차주는 견조한 실적과 주가 흐름을 보이고 있습니다.",
+    "오늘의투자시사점": "글로벌 시장의 AI 섹터 변동성과 지정학적 유가 리스크를 주시하되, 국내 증시를 견인하는 반도체 및 자동차 대장주의 추세적 상승 흐름에 주목할 필요가 있습니다.",
+    "오늘의한줄": "지정학적 불안과 섹터별 순환매 속에서도 반도체와 자동차주의 저력을 바탕으로 코스피 5,000 시대가 안착했습니다."
   },
   "top_news": [
     {
       "rank": 1,
-      "region": "국내",
-      "classification": "국내",
-      "source": "Google News Korea",
-      "title": "현대차와 반도체가 이끈 코스피 5,000 시대 진입",
-      "display_title": "현대차와 반도체가 이끈 코스피 5,000 시대 진입",
-      "original_title": "[2026 증시 실록] 1월호 국내편 | 현대차가 달리고 반도체가 넘었다…코스피 첫 5,000 - https://www.theconnectmoney.com/",
+      "region": "해외",
+      "classification": "해외",
+      "source": "Google News Global",
+      "title": "AI 관련주 랠리와 ECB 금리 인상 속 유로화 상승 속 나스닥 4% 급등",
+      "display_title": "AI 관련주 랠리와 ECB 금리 인상 속 유로화 상승 속 나스닥 4% 급등",
+      "original_title": "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike - Reuters",
       "summary": [
-        "현대차와 반도체 주도의 강세로 코스피가 5,000선을 처음으로 넘어섰습니다.",
-        "국내 주력 산업의 실적 개선이 지수 상승을 강력하게 뒷받침했습니다.",
-        "국내 증시의 역사적인 고점 경신에 따른 투자 전략 재점검이 필요합니다."
+        "유럽중앙은행(ECB)의 금리 인상 단행으로 유로화 가치가 상승함",
+        "AI 연관 핵심 종목들이 일제히 랠리를 펼치며 시장을 주도함",
+        "나스닥 지수는 투자 심리 개선에 힘입어 4% 급등 마감함"
       ],
-      "summary_text": "현대차와 반도체 주도의 강세로 코스피가 5,000선을 처음으로 넘어섰습니다. 국내 주력 산업의 실적 개선이 지수 상승을 강력하게 뒷받침했습니다. 국내 증시의 역사적인 고점 경신에 따른 투자 전략 재점검이 필요합니다.",
-      "description": "현대차의 선전과 반도체 산업의 성장에 힘입어 코스피가 사상 처음으로 5,000선을 돌파했습니다.",
-      "category": "증시·금리",
-      "importance": 10,
+      "summary_text": "유럽중앙은행(ECB)의 금리 인상 단행으로 유로화 가치가 상승함 AI 연관 핵심 종목들이 일제히 랠리를 펼치며 시장을 주도함 나스닥 지수는 투자 심리 개선에 힘입어 4% 급등 마감함",
+      "description": "유럽중앙은행(ECB)의 금리 인상과 함께 유로화가 강세를 보였고, AI 연관 주식들의 강력한 랠리로 나스닥이 4% 상승했습니다.",
+      "category": "글로벌 경제",
+      "importance": 9,
       "market_impact": "긍정",
-      "related_sector": "종합증시",
+      "related_sector": "소프트웨어·AI",
       "related_stocks": [
-        "현대차",
-        "삼성전자",
-        "SK하이닉스"
+        "엔비디아",
+        "AMD"
       ],
       "investment_view": "관심",
-      "investment_reason": "국내 증시의 구조적 레벨업 국면에서 주도주 중심의 대응이 필수적입니다.",
-      "key_signal": "코스피 5,000선 안착 여부와 주도주의 수급 동향을 체크해야 합니다.",
+      "investment_reason": "글로벌 기술주와 AI 섹터의 강한 반등은 국내 관련주에도 긍정적인 투자 심리를 전파하기 때문입니다.",
+      "key_signal": "미국 기술주 중심의 상승세가 국내 증시로 이어지는지 여부를 확인해야 합니다.",
       "keywords": [
-        "코스피5000",
-        "현대차",
-        "반도체",
-        "국내증시"
+        "나스닥",
+        "AI",
+        "ECB",
+        "금리인상"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TMV93Rk81TnZ1VTZQYjhrOTJZb1g0Ym54Y2gwWDgwNTdHMEdSOUtSTmpvd3lseV9GSTVOdnpVSk9tNzdMaUNKbkN1UVIyN01MOWFWazQyR3R1bkxGT0dtWQ?oc=5",
-      "published": "2026-12-17 08:36",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5",
+      "published": "2026-12-18 07:29",
       "quality": {
-        "title_status": "원문한국어",
+        "title_status": "번역완료",
         "summary_status": "AI요약",
         "analysis_status": "ai"
       }
     },
     {
       "rank": 2,
-      "region": "해외",
-      "classification": "해외",
-      "source": "Google News Global",
-      "title": "마이크론, 애플과의 계약 및 실적 발표 앞두고 주가 7.9% 급등",
-      "display_title": "마이크론, 애플과의 계약 및 실적 발표 앞두고 주가 7.9% 급등",
-      "original_title": "Micron (NASDAQ: MU) stock surges 7.9% after Apple deal ahead of Q1 earnings - Beinsure",
+      "region": "국내",
+      "classification": "국내",
+      "source": "Google News Korea",
+      "title": "현대차의 질주와 반도체의 호조로 코스피 역사상 첫 5,000선 돌파",
+      "display_title": "현대차의 질주와 반도체의 호조로 코스피 역사상 첫 5,000선 돌파",
+      "original_title": "[2026 증시 실록] 1월호 국내편 | 현대차가 달리고 반도체가 넘었다…코스피 첫 5,000 - 네이버 프리미엄콘텐츠",
       "summary": [
-        "마이크론이 애플과의 계약 체결 호재로 주가가 크게 올랐습니다.",
-        "다가오는 1분기 실적 발표에 대한 기대감도 매수세를 견인했습니다.",
-        "국내 반도체 대형주들의 투자 심리에도 긍정적인 파급효과가 기대됩니다."
+        "현대차를 비롯한 대형 자동차주가 강한 상승 랠리를 펼침",
+        "반도체 대장주들의 실적 호조가 지수 상승을 강력하게 견인함",
+        "한국 증시 역사상 전인미답의 코스피 5,000 시대를 열어젖힘"
       ],
-      "summary_text": "마이크론이 애플과의 계약 체결 호재로 주가가 크게 올랐습니다. 다가오는 1분기 실적 발표에 대한 기대감도 매수세를 견인했습니다. 국내 반도체 대형주들의 투자 심리에도 긍정적인 파급효과가 기대됩니다.",
-      "description": "마이크론이 애플과의 공급 계약 소식과 1분기 실적 발표를 앞두고 주가가 7.9% 급등했습니다.",
-      "category": "기업·산업",
+      "summary_text": "현대차를 비롯한 대형 자동차주가 강한 상승 랠리를 펼침 반도체 대장주들의 실적 호조가 지수 상승을 강력하게 견인함 한국 증시 역사상 전인미답의 코스피 5,000 시대를 열어젖힘",
+      "description": "현대차의 강력한 주가 상승과 반도체 섹터의 호실적이 맞물려 코스피 지수가 역사상 처음으로 5,000선을 돌파했습니다.",
+      "category": "증시·금리",
       "importance": 9,
       "market_impact": "긍정",
-      "related_sector": "반도체",
+      "related_sector": "자동차·반도체",
       "related_stocks": [
-        "마이크론",
-        "애플",
+        "현대차",
+        "삼성전자",
         "SK하이닉스"
       ],
       "investment_view": "관심",
-      "investment_reason": "글로벌 메모리 반도체 기업의 주가 급등은 국내 반도체 밸류체인에 호재이기 때문입니다.",
-      "key_signal": "마이크론의 실적 가이던스와 반도체 업황 개선 시그널을 확인해야 합니다.",
+      "investment_reason": "국내 핵심 대기업들의 실적과 주가 상승이 대한민국 증시의 체질 개선을 증명하고 있습니다.",
+      "key_signal": "주요 주도주의 실적 모멘텀이 5,000선 안착을 지지하는지 점검해야 합니다.",
       "keywords": [
-        "마이크론",
-        "애플",
-        "반도체주",
-        "실적발표"
+        "코스피5000",
+        "현대차",
+        "반도체",
+        "국내증시"
       ],
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jMU1vdUZJYWZxVE5GbzZoOThoYjVuWjk5QWlEUDZJYnVhVGNNbHoxOE9fZjJabDhqOXBXbU5ReHdvUE4yTUdkU0Jtcm5KWE9ZZnJBNElFazlaN0FaLTF1N3JkaXRqS1RGaFJxSnB5X1NfMUNZQmREbUtRSGlTVjQ?oc=5",
-      "published": "2026-12-17 09:23",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeFpEeGhMUHZ1Qkc5dzNKQ1pTTDVFRmVaaUpEcXlzR1N5SG1LQnVrNUVReld0VTE1NE1iYS1QTjlsN3FIXzhtbF8wbTBITWx5b3cycTJ0TWVwaFBhZVZoc0E5eVhLRUdwWU9VM2ZnT2VBcVpJYy1QUHVWWlZSekdCWTdPd2NuRVQzb05xcUNfanl0QQ?oc=5",
+      "published": "2026-12-18 05:40",
       "quality": {
-        "title_status": "번역완료",
+        "title_status": "원문한국어",
         "summary_status": "AI요약",
         "analysis_status": "ai"
       }
@@ -110,35 +109,34 @@
       "region": "해외",
       "classification": "해외",
       "source": "Google News Global",
-      "title": "미국 증시, 기술주 주도로 상승세 기록",
-      "display_title": "미국 증시, 기술주 주도로 상승세 기록",
-      "original_title": "US stocks rally, powered by tech shares - Reuters",
+      "title": "AI 노출도 낮은 시장으로 자금 이동… 글로벌 주가 상승분 반납 및 엔비디아 시총 반토막",
+      "display_title": "AI 노출도 낮은 시장으로 자금 이동… 글로벌 주가 상승분 반납 및 엔비디아 시총 반토막",
+      "original_title": "Global Stocks Nearly Erase 2026 Gains: Nvidia Market Value Halved as Money Rotates to Markets With Lower AI Exposure - BigGo Finance",
       "summary": [
-        "미국 증시가 기술주 주도로 일제히 상승했습니다.",
-        "투자 심리가 개선되면서 주요 지수가 반등했습니다.",
-        "국내 기술주와 반도체 섹터에도 긍정적인 영향을 미칠 전망입니다."
+        "글로벌 투자 자금이 AI 집중 섹터에서 노출도가 낮은 전통 시장으로 이동함",
+        "이른바 '빅 로테이션'으로 인해 글로벌 증시는 2026년 상승분을 거의 반납함",
+        "엔비디아의 시가총액이 고점 대비 절반 수준으로 감소하는 등 변동성 확대"
       ],
-      "summary_text": "미국 증시가 기술주 주도로 일제히 상승했습니다. 투자 심리가 개선되면서 주요 지수가 반등했습니다. 국내 기술주와 반도체 섹터에도 긍정적인 영향을 미칠 전망입니다.",
-      "description": "미국 증시가 기술주들의 강세에 힘입어 반등하며 상승세를 기록했습니다.",
-      "category": "증시·금리",
-      "importance": 8,
-      "market_impact": "긍정",
-      "related_sector": "IT·기술",
+      "summary_text": "글로벌 투자 자금이 AI 집중 섹터에서 노출도가 낮은 전통 시장으로 이동함 이른바 '빅 로테이션'으로 인해 글로벌 증시는 2026년 상승분을 거의 반납함 엔비디아의 시가총액이 고점 대비 절반 수준으로 감소하는 등 변동성 확대",
+      "description": "투자 자금이 AI 노출도가 낮은 시장으로 이동하면서 글로벌 주식시장이 2026년 상승분을 거의 반납했고, 엔비디아의 시가총액은 반토막이 났습니다.",
+      "category": "글로벌 경제",
+      "importance": 9,
+      "market_impact": "부정",
+      "related_sector": "인공지능·반도체",
       "related_stocks": [
-        "애플",
-        "마이크로소프트"
+        "엔비디아"
       ],
-      "investment_view": "관심",
-      "investment_reason": "글로벌 기술주 반등은 국내 증시의 투자 심리 개선으로 직결되기 때문입니다.",
-      "key_signal": "미국 기술주 상승세가 국내 증시로 이어지는지 확인해야 합니다.",
+      "investment_view": "주의",
+      "investment_reason": "AI 주도주의 밸류에이션 부담과 자금 순환매(Sector Rotation)가 가속화되면서 포트폴리오 리스크 관리가 필요합니다.",
+      "key_signal": "AI 관련주에서 빠져나간 자금이 향하는 대체 섹터의 움직임을 파악해야 합니다.",
       "keywords": [
-        "미국증시",
-        "기술주",
-        "상승세",
-        "증시반등"
+        "엔비디아",
+        "로테이션",
+        "AI노출도",
+        "글로벌증시"
       ],
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
-      "published": "2026-12-17 09:14",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RVVNPNHg5UTBtS2F5b3FtN3lJWG5wcXU1cWh3MFBTWWdvdE0ybHlHNFdqMm1mcWdzak5tcVI0M0dvSDNuT2NKSzRCZjJLSWhzSlFCWFBGNWhVM3VfOUM0T1dXemI3RzVFd0lFUTJJZDVfWjZPdEE?oc=5",
+      "published": "2026-12-17 10:56",
       "quality": {
         "title_status": "번역완료",
         "summary_status": "AI요약",
@@ -147,40 +145,40 @@
     },
     {
       "rank": 4,
-      "region": "해외",
-      "classification": "해외",
-      "source": "Google News Global",
-      "title": "AI 투자 심리 개선으로 글로벌 증시 큰 폭 상승 마감",
-      "display_title": "AI 투자 심리 개선으로 글로벌 증시 큰 폭 상승 마감",
-      "original_title": "Stocks Finish Sharply Higher as AI Sentiment Improves - Barchart.com",
+      "region": "국내",
+      "classification": "국내",
+      "source": "Google News Korea",
+      "title": "호르무즈 유조선 피격 및 유가 상승 속, 반도체 랠리로 코스피 5,153선 마감",
+      "display_title": "호르무즈 유조선 피격 및 유가 상승 속, 반도체 랠리로 코스피 5,153선 마감",
+      "original_title": "경제 헤드라인(12/17): 호르무즈 유조선 기뢰·피격 보도로 유가가 올랐고, 코스피는 반도체 랠리로 2.26% 오른 5,153.66에 마감했습니다 - 네이버 프리미엄콘텐츠",
       "summary": [
-        "AI 테마에 대한 시장의 낙관론이 다시 확산되었습니다.",
-        "기술주를 중심으로 글로벌 증시가 일제히 강세를 보였습니다.",
-        "AI 관련 밸류체인 전반에 대한 긍정적 모멘텀이 강화되고 있습니다."
+        "호르무즈 유조선 기뢰 및 피격 보도로 국제 유가가 상승함",
+        "지정학적 불안에도 불구하고 반도체 중심의 매수세가 유입됨",
+        "코스피는 2.26% 오른 5,153.66으로 강세 마감 기록함"
       ],
-      "summary_text": "AI 테마에 대한 시장의 낙관론이 다시 확산되었습니다. 기술주를 중심으로 글로벌 증시가 일제히 강세를 보였습니다. AI 관련 밸류체인 전반에 대한 긍정적 모멘텀이 강화되고 있습니다.",
-      "description": "인공지능(AI) 관련 투자 심리가 살아나면서 글로벌 증시가 큰 폭의 상승세로 마감했습니다.",
-      "category": "기업·산업",
+      "summary_text": "호르무즈 유조선 기뢰 및 피격 보도로 국제 유가가 상승함 지정학적 불안에도 불구하고 반도체 중심의 매수세가 유입됨 코스피는 2.26% 오른 5,153.66으로 강세 마감 기록함",
+      "description": "호르무즈 해협의 지정학적 리스크로 유가가 상승했으나, 국내 증시는 반도체 랠리에 힘입어 2.26% 상승한 5,153.66에 마감했습니다.",
+      "category": "증시·금리",
       "importance": 8,
       "market_impact": "긍정",
-      "related_sector": "AI·소프트웨어",
+      "related_sector": "반도체",
       "related_stocks": [
-        "엔비디아",
-        "마이크로소프트"
+        "삼성전자",
+        "SK하이닉스"
       ],
       "investment_view": "관심",
-      "investment_reason": "AI 섹터의 투자 심리 회복은 관련 부품 및 장비주의 주가 상승 동력이 됩니다.",
-      "key_signal": "AI 관련 기업들의 투자 집행 및 실적 가시성 지표를 확인해야 합니다.",
+      "investment_reason": "지정학적 리스크와 유가 상승 압력에도 불구하고 국내 주력 산업인 반도체가 지수를 강하게 견인하고 있기 때문입니다.",
+      "key_signal": "중동 지역 지정학적 리스크에 따른 유가 변동성과 반도체 섹터의 수급 지속성을 확인해야 합니다.",
       "keywords": [
-        "AI투자",
-        "인공지능",
-        "기술주",
-        "글로벌증시"
+        "코스피",
+        "반도체",
+        "유가",
+        "호르무즈"
       ],
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVVRETHJzUTRKZTFCMnB6NEFzZFViZk1fQzZ5SFRRaUlnSy02WF8yTGR6dkVuUzRvaHcxaFpub0FkdkFKSWVUOUlTT3ZZckx1REpmTTZwdnJJWHlza3ZUTDZsRVRxM0E0OWM3Uk5WeDlZQnprVWdtME5mV2xZaE5fR3BITEVvVkVNQk9VLUtoNkhBajFUQU1MZENfUjEtdw?oc=5",
-      "published": "2026-12-17 06:36",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdlcxUkVxMUpsTjQ0c1FoSTE0TU9PSGNlYXR0WDNmR2ZJcDZySmg3VEpaNjNvS2haMk9vbjVPdHpTM2hENThnZEdmbDFJSlRWM1NDbzVzV1JHeDNSNmJVTTNHNUl5R1dsN2VoeVFhY09LZmhMNlZsN18zSlg4VFhoenlxd2FSbGczMC1MUi10bmtHUWpXNlRmbVBHZw?oc=5",
+      "published": "2026-12-18 09:59",
       "quality": {
-        "title_status": "번역완료",
+        "title_status": "원문한국어",
         "summary_status": "AI요약",
         "analysis_status": "ai"
       }
@@ -190,36 +188,36 @@
       "region": "해외",
       "classification": "해외",
       "source": "Google News Global",
-      "title": "반도체 수출 기대와 AI 투자 확대에 미 증시 반등",
-      "display_title": "반도체 수출 기대와 AI 투자 확대에 미 증시 반등",
-      "original_title": "US stocks rebound as chip export hopes and AI investment lift tech shares - Chosunbiz",
+      "title": "강력한 고용 지표 발표 이후 상승세를 이어가는 글로벌 증시 랠리",
+      "display_title": "강력한 고용 지표 발표 이후 상승세를 이어가는 글로벌 증시 랠리",
+      "original_title": "Stock Bull Run Powers Ahead After Blockbuster Jobs: Markets Wrap - NDTV Profit",
       "summary": [
-        "반도체 수출에 대한 긍정적 전망이 확산되었습니다.",
-        "AI 인프라 투자 확대로 기술주가 강한 반등세를 보였습니다.",
-        "글로벌 반도체 업황 회복 기대감이 더욱 공고해지고 있습니다."
+        "경제 침체 우려를 잠재우는 블록버스터급 고용 지표가 발표됨",
+        "탄탄한 경제 펀더멘털을 바탕으로 증시 강세장이 지속되고 있음",
+        "위험 자산 선호 심리가 확산되며 글로벌 시장 마감이 호조를 보임"
       ],
-      "summary_text": "반도체 수출에 대한 긍정적 전망이 확산되었습니다. AI 인프라 투자 확대로 기술주가 강한 반등세를 보였습니다. 글로벌 반도체 업황 회복 기대감이 더욱 공고해지고 있습니다.",
-      "description": "반도체 수출 회복 기대감과 지속적인 AI 투자가 미국 증시의 기술주 반등을 이끌었습니다.",
-      "category": "증시·금리",
+      "summary_text": "경제 침체 우려를 잠재우는 블록버스터급 고용 지표가 발표됨 탄탄한 경제 펀더멘털을 바탕으로 증시 강세장이 지속되고 있음 위험 자산 선호 심리가 확산되며 글로벌 시장 마감이 호조를 보임",
+      "description": "예상을 뛰어넘는 호실적의 고용 지표가 발표된 가운데, 글로벌 증시의 강세장(Bull Run) 질주가 계속되고 있습니다.",
+      "category": "글로벌 경제",
       "importance": 8,
       "market_impact": "긍정",
-      "related_sector": "반도체",
+      "related_sector": "거시경제",
       "related_stocks": [
-        "삼성전자",
-        "SK하이닉스",
-        "엔비디아"
+        "미래에셋증권",
+        "한국금융지주",
+        "NH투자증권"
       ],
       "investment_view": "관심",
-      "investment_reason": "반도체 수출 호조는 국내 경제 및 관련 기업 실적에 직결되는 핵심 변수입니다.",
-      "key_signal": "반도체 수출 데이터 및 글로벌 IT 수요 회복 속도를 점검해야 합니다.",
+      "investment_reason": "견조한 고용 지표는 경기 연착륙 기대를 높여 주식 시장의 상승 추세를 지지하는 핵심 동력입니다.",
+      "key_signal": "고용 지표 호조에 따른 미 연준의 통화정책 경로 변화 가능성을 모니터링해야 합니다.",
       "keywords": [
-        "반도체수출",
-        "AI투자",
-        "미증시반등",
-        "기술주"
+        "고용지표",
+        "강세장",
+        "글로벌증시",
+        "미국경제"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQW5BVmoxcFhDTDRKRkt3eU1EV2RJNTBYbXo0c3prU0ZJV2JLUTNhZlcyaXlhdGlRcjVMNFNRVngtbWp1TVYyX1dNbjROazF4S0JocWVxYXhST2JwY1pMNmFFeFdMekF3NEFVSm5TNVF0TWNpV2J1YTUyaVNoUmkwTXZpeUJIRWZy0gGcAUFVX3lxTE92djFRaDgxSFBRQ2dvdHZnZGc4NG5EN05PSUExVmhzTTBXdEd1ZDdIVWhJWVVzdnhLbGZqUzJDckRhakp2NlFwbVF6RFBaaVVIUUNrODVXU3hobWlHWThDblFRWGE3MUVWSHVlY2NHWlZ0S0tQanFBcHN1SkhvZkFKRDdLc2xlMmNIOENVTGdqMVB3ZnRaczctVEhDVQ?oc=5",
-      "published": "2026-12-17 06:33",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUUd1alN5Q3dTVFB3eC1WcjFRX290S1RWeDFXSGdBQ1N5OVVNOUlYeVZYM1VIanJWU1BoYndHS01nTVVsMzAwOWNHTFJtT1dPdmtqb3huTFdvYURSWV9LRi11TmI1cWZ5b1FTRnhUV0J0ZlAyMGt2VW5hNlpfdVJkMUNTaTVVS3VsUFRBMURfY9IBlwFBVV95cUxNQ3lQLUJRY1E3RkszUXZkRmpFRFRNNXlwa3JDQ2hnTG42TnpnNW9qczRsaDNKS3VTendxRmpwS3laMHlFQlVmUU51Z3FnaklVSFZkZi14Tk1RU2xLYlJpZ3pqTVNLZEJnVTNVZndJV0hrbW54WDlva1Fha3VZc2VBNFc4UTZhaTBZVjJQOEtKaml3QVFpdURZ?oc=5",
+      "published": "2026-12-18 06:58",
       "quality": {
         "title_status": "번역완료",
         "summary_status": "AI요약",
@@ -228,40 +226,41 @@
     },
     {
       "rank": 6,
-      "region": "국내",
-      "classification": "국내",
-      "source": "Google News Korea",
-      "title": "코스피 5000선 회복에도 외국인 매도 지속… 미 반도체주 주목",
-      "display_title": "코스피 5000선 회복에도 외국인 매도 지속… 미 반도체주 주목",
-      "original_title": "[오늘 증시 전망] 코스피 5,000선 회복에도 외국인 매도 지속…미국 반도체주 반등 주목 - 업코리아",
+      "region": "해외",
+      "classification": "해외",
+      "source": "Google News Global",
+      "title": "미국 증시 S&P500·나스닥 급등, 30분 만에 1조 6천억 달러 시총 증가",
+      "display_title": "미국 증시 S&P500·나스닥 급등, 30분 만에 1조 6천억 달러 시총 증가",
+      "original_title": "Stock Market Today: S&P 500, Nasdaq Surge as US Equities Add $1.6 Trillion in 30 Minutes - CryptoRank",
       "summary": [
-        "코스피 5000선 안착에도 외국인 투자자들의 매도세가 지속되고 있습니다.",
-        "반면 미국 반도체주의 강한 반등이 국내 시장에 미칠 영향에 관심이 쏠립니다.",
-        "지수 상승과 수급 주체 간의 괴리에 유의한 투자 전략이 필요합니다."
+        "미국 증시 개장 직후 강력한 매수세가 유입되며 지수가 급등함",
+        "단 30분 만에 미국 주식시장에서 1조 6천억 달러의 시총이 증가함",
+        "S&P 500과 나스닥이 기술주 중심의 폭발적인 상승을 주도함"
       ],
-      "summary_text": "코스피 5000선 안착에도 외국인 투자자들의 매도세가 지속되고 있습니다. 반면 미국 반도체주의 강한 반등이 국내 시장에 미칠 영향에 관심이 쏠립니다. 지수 상승과 수급 주체 간의 괴리에 유의한 투자 전략이 필요합니다.",
-      "description": "코스피가 5,000선을 회복했음에도 외국인 순매도가 이어지는 가운데, 미국 반도체주의 반등세가 주목받고 있습니다.",
-      "category": "증시·금리",
+      "summary_text": "미국 증시 개장 직후 강력한 매수세가 유입되며 지수가 급등함 단 30분 만에 미국 주식시장에서 1조 6천억 달러의 시총이 증가함 S&P 500과 나스닥이 기술주 중심의 폭발적인 상승을 주도함",
+      "description": "미국 증시에서 S&P 500과 나스닥이 가파른 급등세를 보이며 불과 30분 만에 전체 시가총액이 1조 6천억 달러 불어났습니다.",
+      "category": "글로벌 경제",
       "importance": 8,
-      "market_impact": "중립",
-      "related_sector": "증시·수급",
+      "market_impact": "긍정",
+      "related_sector": "기술주",
       "related_stocks": [
-        "삼성전자",
-        "SK하이닉스"
+        "미래에셋증권",
+        "한국금융지주",
+        "NH투자증권"
       ],
-      "investment_view": "주의",
-      "investment_reason": "외국인 매도세가 지속될 경우 지수 상단이 제한될 수 있어 수급 분석이 중요합니다.",
-      "key_signal": "외국인 수급의 순매수 전환 여부와 미국 반도체주 주가 흐름을 체크해야 합니다.",
+      "investment_view": "관심",
+      "investment_reason": "미국 주식시장의 폭발적인 단기 유동성 유입은 국내 증시의 투자 심리를 자극하는 주요 변수입니다.",
+      "key_signal": "단기 급등에 따른 차익실현 매물 출회 여부를 주목할 필요가 있습니다.",
       "keywords": [
-        "코스피",
-        "외국인매도",
-        "미국반도체주",
-        "증시전망"
+        "미국증시",
+        "S&P500",
+        "나스닥",
+        "시가총액"
       ],
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XMERsUVpvMHlMNXFBLXlDN0pQMWhuek14T3QyMHM5WnJTRkRMM2RCeDdLMDI4Y3U4VVFZOTdzUlJqNzlNV0NQNXdOT1ljY2pUcEhINmRzcUpJM2hTaU9WWEU0TEN2MlNCak9SNHVB?oc=5",
-      "published": "2026-12-17 10:47",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdlViRlZDTG9obDFVWFpHenA1cWVoT2Vjb211WGFjeXRhQ0ljTENPbE5FNzNnZXVUTS1fdlh0TlZCYy01UW1nMVZGd0p1Z0pEVl9UbHJwNWgxVGVuUzRHY2ROWHNJemQ0eEp3M3RwbHZqdlZON0taeGF1LWVSOFppdzFfN2ttQ3JxSl9JcEhLWUlGdjdNMm9sQ2lwOXE5Yk82dkFNdnZITG5JNTJKUHRGblpzOA?oc=5",
+      "published": "2026-12-18 05:55",
       "quality": {
-        "title_status": "원문한국어",
+        "title_status": "번역완료",
         "summary_status": "AI요약",
         "analysis_status": "ai"
       }
@@ -274,14 +273,14 @@
       "market": "KOSPI",
       "sector": "반도체",
       "opinion": "관심",
-      "reason": "코스피 상승세와 반도체 수출 기대감 속에서 시장 주도주로서의 역할이 기대됨.",
+      "reason": "현대차의 질주와 반도체 호조로 코스피가 사상 첫 5,000선을 돌파한 데 이어 지정학적 리스크 속에서도 반도체 주도가 지수를 강하게 견인하고 있기 때문입니다.",
       "check_points": [
-        "외국인 수급 동향 지속 여부",
-        "반도체 수출 지표 개선세"
+        "외국인 및 기관의 반도체 섹터 수급 동향",
+        "글로벌 반도체 업황 및 지수 연동성"
       ],
       "related_news_titles": [
-        "현대차와 반도체가 이끈 코스피 5,000 시대 진입",
-        "반도체 수출 기대와 AI 투자 확대에 미 증시 반등"
+        "현대차의 질주와 반도체의 호조로 코스피 역사상 첫 5,000선 돌파",
+        "호르무즈 유조선 피격 및 유가 상승 속, 반도체 랠리로 코스피 5,153선 마감"
       ]
     },
     {
@@ -290,14 +289,14 @@
       "market": "KOSPI",
       "sector": "반도체",
       "opinion": "관심",
-      "reason": "마이크론 주가 급등 및 글로벌 AI 투자 심리 개선에 따른 수혜가 예상됨.",
+      "reason": "국내 핵심 대기업들의 실적과 주가 상승이 증시 체질 개선을 증명하고 있으며, 반도체 랠리가 지속됨에 따라 수혜가 기대되기 때문입니다.",
       "check_points": [
-        "글로벌 메모리 반도체 주가 흐름",
-        "AI 관련 밸류체인 실적 가시화"
+        "메모리 반도체 가격 및 수요 회복 속도",
+        "코스피 5,000선 안착 여부"
       ],
       "related_news_titles": [
-        "마이크론, 애플과의 계약 및 실적 발표 앞두고 주가 7.9% 급등",
-        "반도체 수출 기대와 AI 투자 확대에 미 증시 반등"
+        "현대차의 질주와 반도체의 호조로 코스피 역사상 첫 5,000선 돌파",
+        "호르무즈 유조선 피격 및 유가 상승 속, 반도체 랠리로 코스피 5,153선 마감"
       ]
     },
     {
@@ -306,28 +305,29 @@
       "market": "KOSPI",
       "sector": "자동차",
       "opinion": "관심",
-      "reason": "국내 증시의 구조적 레벨업 국면에서 지수를 이끄는 주요 주도주로 부각됨.",
+      "reason": "현대차의 질주가 반도체 호조와 함께 코스피의 역사적인 5,000선 돌파를 이끌며 국내 주력 대형주의 저력을 보여주고 있기 때문입니다.",
       "check_points": [
-        "국내 증시 전반의 거래대금 및 수급",
-        "대형주 중심의 상승 탄력 유지 여부"
+        "완성차 수출 지표 및 글로벌 수요",
+        "대형주 중심의 수급 집중 현상"
       ],
       "related_news_titles": [
-        "현대차와 반도체가 이끈 코스피 5,000 시대 진입"
+        "현대차의 질주와 반도체의 호조로 코스피 역사상 첫 5,000선 돌파"
       ]
     },
     {
       "rank": 4,
-      "name": "삼성전자",
+      "name": "미래에셋증권",
       "market": "KOSPI",
-      "sector": "증시·수급",
-      "opinion": "주의",
-      "reason": "코스피 상승세에도 불구하고 외국인 매도세가 지속되고 있어 단기 변동성에 대비할 필요가 있음.",
+      "sector": "증권",
+      "opinion": "관심",
+      "reason": "강력한 고용 지표와 미국 증시의 폭발적인 랠리 및 유동성 유입이 국내 증시의 투자 심리를 자극하여 증권업계 전반에 긍정적인 영향을 미치기 때문입니다.",
       "check_points": [
-        "외국인 순매도 전환 시점",
-        "미국 반도체 관련주의 변동성"
+        "국내 증시 거래대금 및 투자자 예탁금 추이",
+        "글로벌 증시 랠리에 따른 해외주식 및 투자 수익 개선"
       ],
       "related_news_titles": [
-        "코스피 5000선 회복에도 외국인 매도 지속… 미 반도체주 주목"
+        "강력한 고용 지표 발표 이후 상승세를 이어가는 글로벌 증시 랠리",
+        "미국 증시 S&P500·나스닥 급등, 30분 만에 1조 6천억 달러 시총 증가"
       ]
     }
   ],
