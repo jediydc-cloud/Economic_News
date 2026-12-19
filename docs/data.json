@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18 10:13",
-  "analysis_date": "2026-12-18",
+  "generated_at": "2026-12-19 10:01",
+  "analysis_date": "2026-12-19",
   "project_overview": {
     "project_name": "경제 뉴스 브리프",
     "purpose": "국내외 경제·증시·금리·부동산·기업 뉴스를 자동 수집·분석하여 투자 판단에 참고할 수 있는 일일 브리프를 제공하는 시스템",
@@ -13,93 +13,93 @@
     "final_deliverable": "Economic_News 홈페이지용 data.json"
   },
   "brief": {
-    "총평": "지정학적 리스크와 빅 로테이션 우려에도 불구하고, 반도체 대장주의 호조와 미국 증시의 기술주 랠리에 힘입어 국내 증시는 강세를 유지하며 5,000선 안착에 성공했습니다.",
-    "국내거시경제": "호르무즈 해협 유조선 피격 여파로 국제 유가 상승 및 지정학적 불안 요인이 상존하고 있으나, 탄탄한 경제 펀더멘털과 위험 자산 선호 심리가 이를 상쇄하고 있습니다.",
-    "글로벌경제": "ECB 금리 인상에 따른 유로화 상승과 블록버스터급 미국 고용 지표 발표로 투자 심리가 개선되었으며, AI 관련주의 랠리와 미 증시의 폭발적인 시총 증가로 상승세가 이어졌습니다. 다만, 일부 자금은 AI 노출도가 낮은 전통 시장으로 이동하는 변동성도 관측됩니다.",
-    "증시금리": "현대차 등 대형 자동차주의 질주와 반도체 섹터의 강력한 매수세 유입에 힘입어 코스피가 역사상 처음으로 5,000선을 돌파하며 5,153.66으로 마감했습니다. 미국 나스닥과 S&P500 역시 기술주 중심의 급등세를 보였습니다.",
-    "부동산정책": "관련 뉴스 없음",
-    "기업산업": "엔비디아의 시가총액이 고점 대비 절반 수준으로 감소하는 등 AI 섹터 내 종목별 '빅 로테이션'과 변동성이 확대되고 있으나, 국내 반도체 대장주와 자동차주는 견조한 실적과 주가 흐름을 보이고 있습니다.",
-    "오늘의투자시사점": "글로벌 시장의 AI 섹터 변동성과 지정학적 유가 리스크를 주시하되, 국내 증시를 견인하는 반도체 및 자동차 대장주의 추세적 상승 흐름에 주목할 필요가 있습니다.",
-    "오늘의한줄": "지정학적 불안과 섹터별 순환매 속에서도 반도체와 자동차주의 저력을 바탕으로 코스피 5,000 시대가 안착했습니다."
+    "총평": "반도체 장기 호황 기대감이 국내 증시에 강력한 모멘텀을 제공하고 있으나, 연준의 매파적 발언과 금리 인상 우려 등 글로벌 거시경제 리스크가 상존하여 경계감이 필요한 국면입니다.",
+    "국내거시경제": "중국의 경제 정책과 산업 수요 변화가 글로벌 원자재 지형도를 재편하며 국내 관련 소재 및 제조업 섹터의 수급 변화에 영향을 미치고 있습니다.",
+    "글로벌경제": "포렉스닷컴이 2027년 전망에서 추가 금리 인상과 경기침체 우려를 제기했으며, 연준의 통화정책 기조 변화가 글로벌 증시의 주요 변동성 요인으로 지목되었습니다.",
+    "증시금리": "뉴욕 연은 총재가 증시 랠리 속 금리 인상 필요성을 시사했고, FOMC 회의와 엔비디아 공시를 앞두고 S&P500은 소폭 하락했으나 나스닥은 주간 5.5% 상승했습니다.",
+    "부동산정책": "해당 뉴스 없음",
+    "기업산업": "모간스탠리 보고서 공동저자가 한국 반도체 초호황기가 2028년까지 이어질 것으로 전망하며 AI 수요가 실적 개선을 견인할 것으로 분석했습니다.",
+    "오늘의투자시사점": "반도체 섹터의 구조적 호황 모멘텀을 주목하되, 미국 연준의 금리 정책 변화와 매파적 발언에 따른 글로벌 증시 변동성 확대에 유의해야 합니다.",
+    "오늘의한줄": "반도체 초호황 기대감과 연준의 금리 경계감이 팽팽히 맞서는 혼조세 구간입니다."
   },
   "top_news": [
     {
       "rank": 1,
-      "region": "해외",
-      "classification": "해외",
-      "source": "Google News Global",
-      "title": "AI 관련주 랠리와 ECB 금리 인상 속 유로화 상승 속 나스닥 4% 급등",
-      "display_title": "AI 관련주 랠리와 ECB 금리 인상 속 유로화 상승 속 나스닥 4% 급등",
-      "original_title": "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike - Reuters",
+      "region": "국내",
+      "classification": "국내",
+      "source": "Google News Korea",
+      "title": "[인터뷰] \"반도체 초호황 '28년까지\"…'韓르네상스' 모간스탠리 보고서 공동저자",
+      "display_title": "[인터뷰] \"반도체 초호황 '28년까지\"…'韓르네상스' 모간스탠리 보고서 공동저자",
+      "original_title": "[인터뷰] \"반도체 초호황 '28년까지\"…'韓르네상스' 모간스탠리 보고서 공동저자 - 연합뉴스",
       "summary": [
-        "유럽중앙은행(ECB)의 금리 인상 단행으로 유로화 가치가 상승함",
-        "AI 연관 핵심 종목들이 일제히 랠리를 펼치며 시장을 주도함",
-        "나스닥 지수는 투자 심리 개선에 힘입어 4% 급등 마감함"
+        "모간스탠리 보고서 공동저자가 한국 반도체 산업의 초호황기가 2028년까지 지속될 것으로 내다봤습니다.",
+        "메모리 반도체 사이클의 장기 호황 가능성이 국내 증시에 강력한 모멘텀을 제공하고 있습니다.",
+        "AI 수요 확산이 한국 반도체 기업들의 실적 개선을 이끄는 핵심 동력으로 꼽힙니다."
       ],
-      "summary_text": "유럽중앙은행(ECB)의 금리 인상 단행으로 유로화 가치가 상승함 AI 연관 핵심 종목들이 일제히 랠리를 펼치며 시장을 주도함 나스닥 지수는 투자 심리 개선에 힘입어 4% 급등 마감함",
-      "description": "유럽중앙은행(ECB)의 금리 인상과 함께 유로화가 강세를 보였고, AI 연관 주식들의 강력한 랠리로 나스닥이 4% 상승했습니다.",
-      "category": "글로벌 경제",
+      "summary_text": "모간스탠리 보고서 공동저자가 한국 반도체 산업의 초호황기가 2028년까지 지속될 것으로 내다봤습니다. 메모리 반도체 사이클의 장기 호황 가능성이 국내 증시에 강력한 모멘텀을 제공하고 있습니다. AI 수요 확산이 한국 반도체 기업들의 실적 개선을 이끄는 핵심 동력으로 꼽힙니다.",
+      "description": "모간스탠리의 '한국 르네상스' 보고서 공동저자가 인터뷰를 통해 반도체 초호황이 2028년까지 이어질 것이라고 전망했습니다.",
+      "category": "기업·산업",
       "importance": 9,
       "market_impact": "긍정",
-      "related_sector": "소프트웨어·AI",
+      "related_sector": "반도체",
       "related_stocks": [
-        "엔비디아",
-        "AMD"
+        "삼성전자",
+        "SK하이닉스"
       ],
       "investment_view": "관심",
-      "investment_reason": "글로벌 기술주와 AI 섹터의 강한 반등은 국내 관련주에도 긍정적인 투자 심리를 전파하기 때문입니다.",
-      "key_signal": "미국 기술주 중심의 상승세가 국내 증시로 이어지는지 여부를 확인해야 합니다.",
+      "investment_reason": "반도체 섹터의 장기 호황 전망은 국내 증시 전반의 상승 랠리를 견인하는 가장 중요한 투자 포인트입니다.",
+      "key_signal": "반도체 수출 지표와 주요 메모리 제조사의 실적 개선 속도를 계속 확인해야 합니다.",
       "keywords": [
-        "나스닥",
-        "AI",
-        "ECB",
-        "금리인상"
+        "반도체초호황",
+        "모간스탠리",
+        "삼성전자",
+        "SK하이닉스"
       ],
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5",
-      "published": "2026-12-18 07:29",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45TE1zSTRfUGpZTHktYjJEN2lxMTBzNWNod2dfWGdDR0FDTFhoemYwUTh2eHg1b3IxX1Ywb3FLWXJNMkt3SE04bm5xbW9XLUktR2JTNnh4M2x0dDZtQTNsa9IBYEFVX3lxTE45TE1zSTRfUGpZTHktYjJEN2lxMTBzNWNod2dfWGdDR0FDTFhoemYwUTh2eHg1b3IxX1Ywb3FLWXJNMkt3SE04bm5xbW9XLUktR2JTNnh4M2x0dDZtQTNsaw?oc=5",
+      "published": "2026-12-19 07:00",
       "quality": {
-        "title_status": "번역완료",
+        "title_status": "원문한국어",
         "summary_status": "AI요약",
         "analysis_status": "ai"
       }
     },
     {
       "rank": 2,
-      "region": "국내",
-      "classification": "국내",
-      "source": "Google News Korea",
-      "title": "현대차의 질주와 반도체의 호조로 코스피 역사상 첫 5,000선 돌파",
-      "display_title": "현대차의 질주와 반도체의 호조로 코스피 역사상 첫 5,000선 돌파",
-      "original_title": "[2026 증시 실록] 1월호 국내편 | 현대차가 달리고 반도체가 넘었다…코스피 첫 5,000 - 네이버 프리미엄콘텐츠",
+      "region": "해외",
+      "classification": "해외",
+      "source": "Google News Global",
+      "title": "2027년 지수 전망: 금리 인상, 경기침체 우려 및 연준의 세 번째 책무 포기",
+      "display_title": "2027년 지수 전망: 금리 인상, 경기침체 우려 및 연준의 세 번째 책무 포기",
+      "original_title": "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed’s Abandon of the Third Mandate - Forex.com",
       "summary": [
-        "현대차를 비롯한 대형 자동차주가 강한 상승 랠리를 펼침",
-        "반도체 대장주들의 실적 호조가 지수 상승을 강력하게 견인함",
-        "한국 증시 역사상 전인미답의 코스피 5,000 시대를 열어젖힘"
+        "포렉스닷컴이 2027년 글로벌 증시 및 거시경제 전망을 발표했습니다.",
+        "추가 금리 인상 가능성과 경기침체 우려가 시장의 주요 리스크로 지목되었습니다.",
+        "연준의 통화정책 기조 변화에 따라 증시 변동성이 확대될 것으로 예상됩니다."
       ],
-      "summary_text": "현대차를 비롯한 대형 자동차주가 강한 상승 랠리를 펼침 반도체 대장주들의 실적 호조가 지수 상승을 강력하게 견인함 한국 증시 역사상 전인미답의 코스피 5,000 시대를 열어젖힘",
-      "description": "현대차의 강력한 주가 상승과 반도체 섹터의 호실적이 맞물려 코스피 지수가 역사상 처음으로 5,000선을 돌파했습니다.",
+      "summary_text": "포렉스닷컴이 2027년 글로벌 증시 및 거시경제 전망을 발표했습니다. 추가 금리 인상 가능성과 경기침체 우려가 시장의 주요 리스크로 지목되었습니다. 연준의 통화정책 기조 변화에 따라 증시 변동성이 확대될 것으로 예상됩니다.",
+      "description": "포렉스닷컴이 2027년 글로벌 증시 전망을 통해 금리 인상 가능성과 경기침체 우려, 연준의 정책 기조 변화를 분석했습니다.",
       "category": "증시·금리",
-      "importance": 9,
-      "market_impact": "긍정",
-      "related_sector": "자동차·반도체",
+      "importance": 8,
+      "market_impact": "부정",
+      "related_sector": "금융·증권",
       "related_stocks": [
-        "현대차",
-        "삼성전자",
-        "SK하이닉스"
+        "미래에셋증권",
+        "한국금융지주",
+        "NH투자증권"
       ],
-      "investment_view": "관심",
-      "investment_reason": "국내 핵심 대기업들의 실적과 주가 상승이 대한민국 증시의 체질 개선을 증명하고 있습니다.",
-      "key_signal": "주요 주도주의 실적 모멘텀이 5,000선 안착을 지지하는지 점검해야 합니다.",
+      "investment_view": "주의",
+      "investment_reason": "향후 금리 인상과 경기침체 우려는 글로벌 증시 전반의 밸류에이션 조정을 유발할 수 있습니다.",
+      "key_signal": "연준의 정책 변화와 내년도 거시경제 지표 추이를 주의 깊게 모니터링해야 합니다.",
       "keywords": [
-        "코스피5000",
-        "현대차",
-        "반도체",
-        "국내증시"
+        "금리인상",
+        "경기침체",
+        "연준",
+        "증시전망"
       ],
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeFpEeGhMUHZ1Qkc5dzNKQ1pTTDVFRmVaaUpEcXlzR1N5SG1LQnVrNUVReld0VTE1NE1iYS1QTjlsN3FIXzhtbF8wbTBITWx5b3cycTJ0TWVwaFBhZVZoc0E5eVhLRUdwWU9VM2ZnT2VBcVpJYy1QUHVWWlZSekdCWTdPd2NuRVQzb05xcUNfanl0QQ?oc=5",
-      "published": "2026-12-18 05:40",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTGdsaEw0aVNnR2JvVGxLdXN2WHVfamtTWUMyZ2VveThONGU0T3lqM3JiR3N5TlBjdkRQT3lfR2p1cDZ0VEdHQjI2ejFrd1A5Q2hYSXlCUzU5ekdsbnBaX2pBaFRJSFhXVGZSckotNkhYVFBRM0ZFX2Y2WGxHYWVKZU8xOXppNzBVOUlPcl9ndjJYRlc0VDd3bUNLdVI4R0VxQnRPRHM2MkNEV3luQXRtRXB5OHBHOVRHdnlYRjV1aThPSGptT1ZwNmNsc05KNFhnWG1R?oc=5",
+      "published": "2026-12-19 08:03",
       "quality": {
-        "title_status": "원문한국어",
+        "title_status": "번역완료",
         "summary_status": "AI요약",
         "analysis_status": "ai"
       }
@@ -109,34 +109,36 @@
       "region": "해외",
       "classification": "해외",
       "source": "Google News Global",
-      "title": "AI 노출도 낮은 시장으로 자금 이동… 글로벌 주가 상승분 반납 및 엔비디아 시총 반토막",
-      "display_title": "AI 노출도 낮은 시장으로 자금 이동… 글로벌 주가 상승분 반납 및 엔비디아 시총 반토막",
-      "original_title": "Global Stocks Nearly Erase 2026 Gains: Nvidia Market Value Halved as Money Rotates to Markets With Lower AI Exposure - BigGo Finance",
+      "title": "뉴욕 연은 총재 윌리엄스 \"주가 랠리 속 금리 다소 높여야 할 수도\"",
+      "display_title": "뉴욕 연은 총재 윌리엄스 \"주가 랠리 속 금리 다소 높여야 할 수도\"",
+      "original_title": "NY Fed's Williams says rates need to go 'somewhat higher' as stocks extend rally - CEO Economy",
       "summary": [
-        "글로벌 투자 자금이 AI 집중 섹터에서 노출도가 낮은 전통 시장으로 이동함",
-        "이른바 '빅 로테이션'으로 인해 글로벌 증시는 2026년 상승분을 거의 반납함",
-        "엔비디아의 시가총액이 고점 대비 절반 수준으로 감소하는 등 변동성 확대"
+        "존 윌리엄스 뉴욕 연은 총재가 추가 금리 인상 필요성을 시사했습니다.",
+        "최근 증시 랠리가 자칫 인플레이션을 자극할 수 있다는 경계감이 작용한 것으로 보입니다.",
+        "통화당국 고위 인사의 매파적 발언은 시장의 금리 전망에 부담으로 작용할 수 있습니다."
       ],
-      "summary_text": "글로벌 투자 자금이 AI 집중 섹터에서 노출도가 낮은 전통 시장으로 이동함 이른바 '빅 로테이션'으로 인해 글로벌 증시는 2026년 상승분을 거의 반납함 엔비디아의 시가총액이 고점 대비 절반 수준으로 감소하는 등 변동성 확대",
-      "description": "투자 자금이 AI 노출도가 낮은 시장으로 이동하면서 글로벌 주식시장이 2026년 상승분을 거의 반납했고, 엔비디아의 시가총액은 반토막이 났습니다.",
-      "category": "글로벌 경제",
-      "importance": 9,
+      "summary_text": "존 윌리엄스 뉴욕 연은 총재가 추가 금리 인상 필요성을 시사했습니다. 최근 증시 랠리가 자칫 인플레이션을 자극할 수 있다는 경계감이 작용한 것으로 보입니다. 통화당국 고위 인사의 매파적 발언은 시장의 금리 전망에 부담으로 작용할 수 있습니다.",
+      "description": "존 윌리엄스 뉴욕 연은 총재가 주식시장 랠리가 이어지는 가운데 금리가 다소 더 높아져야 할 수 있다고 발언했습니다.",
+      "category": "증시·금리",
+      "importance": 8,
       "market_impact": "부정",
-      "related_sector": "인공지능·반도체",
+      "related_sector": "금리·통화",
       "related_stocks": [
-        "엔비디아"
+        "미래에셋증권",
+        "한국금융지주",
+        "NH투자증권"
       ],
       "investment_view": "주의",
-      "investment_reason": "AI 주도주의 밸류에이션 부담과 자금 순환매(Sector Rotation)가 가속화되면서 포트폴리오 리스크 관리가 필요합니다.",
-      "key_signal": "AI 관련주에서 빠져나간 자금이 향하는 대체 섹터의 움직임을 파악해야 합니다.",
+      "investment_reason": "연준 인사의 매파적 발언은 단기적으로 시장 금리 상승과 증시 조정을 유발할 수 있습니다.",
+      "key_signal": "연방준비제도 주요 인사들의 추가 발언과 물가 지표를 확인해야 합니다.",
       "keywords": [
-        "엔비디아",
-        "로테이션",
-        "AI노출도",
-        "글로벌증시"
+        "뉴욕연은",
+        "윌리엄스",
+        "금리인상",
+        "매파"
       ],
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RVVNPNHg5UTBtS2F5b3FtN3lJWG5wcXU1cWh3MFBTWWdvdE0ybHlHNFdqMm1mcWdzak5tcVI0M0dvSDNuT2NKSzRCZjJLSWhzSlFCWFBGNWhVM3VfOUM0T1dXemI3RzVFd0lFUTJJZDVfWjZPdEE?oc=5",
-      "published": "2026-12-17 10:56",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT3FjM05YdklhbFpXWVJHd3Y3TGhHMmVDMHN0Ul9lR1Jjb2gzMS01aS1xelBwcVgyemw1cUNEQTBwS2RZaF9YbFpMRzUzZEI5WFFZLS1ub3RSUnpZZkZJOGxqR3RsM1kwRF9qM2lFNEpIZUgzaHhreF9KNzhMMFkwT095TW80NmZ2UlV0SXVBdDU3SVN0YUxuY2Ftb3k2Tk92cUhz?oc=5",
+      "published": "2026-12-19 05:24",
       "quality": {
         "title_status": "번역완료",
         "summary_status": "AI요약",
@@ -145,40 +147,39 @@
     },
     {
       "rank": 4,
-      "region": "국내",
-      "classification": "국내",
-      "source": "Google News Korea",
-      "title": "호르무즈 유조선 피격 및 유가 상승 속, 반도체 랠리로 코스피 5,153선 마감",
-      "display_title": "호르무즈 유조선 피격 및 유가 상승 속, 반도체 랠리로 코스피 5,153선 마감",
-      "original_title": "경제 헤드라인(12/17): 호르무즈 유조선 기뢰·피격 보도로 유가가 올랐고, 코스피는 반도체 랠리로 2.26% 오른 5,153.66에 마감했습니다 - 네이버 프리미엄콘텐츠",
+      "region": "해외",
+      "classification": "해외",
+      "source": "Google News Global",
+      "title": "S&P500 전망: FOMC 금리 결정 및 엔비디아 공시 마감 앞두고 소폭 하락",
+      "display_title": "S&P500 전망: FOMC 금리 결정 및 엔비디아 공시 마감 앞두고 소폭 하락",
+      "original_title": "S&P500 Forecast: SPX slips ahead of the FOMC rate decision & Nvidia filing deadline - www.stonex.com",
       "summary": [
-        "호르무즈 유조선 기뢰 및 피격 보도로 국제 유가가 상승함",
-        "지정학적 불안에도 불구하고 반도체 중심의 매수세가 유입됨",
-        "코스피는 2.26% 오른 5,153.66으로 강세 마감 기록함"
+        "S&P500 지수는 FOMC 회의와 엔비디아 관련 공시를 앞두고 경계 매물이 나와 소폭 하락했습니다.",
+        "대형 이벤트들을 대기하며 시장 참여자들이 리스크 관리에 들어간 모습입니다.",
+        "이번 FOMC 결과와 빅테크 주가 흐름이 연말 증시 방향성을 결정할 전망입니다."
       ],
-      "summary_text": "호르무즈 유조선 기뢰 및 피격 보도로 국제 유가가 상승함 지정학적 불안에도 불구하고 반도체 중심의 매수세가 유입됨 코스피는 2.26% 오른 5,153.66으로 강세 마감 기록함",
-      "description": "호르무즈 해협의 지정학적 리스크로 유가가 상승했으나, 국내 증시는 반도체 랠리에 힘입어 2.26% 상승한 5,153.66에 마감했습니다.",
+      "summary_text": "S&P500 지수는 FOMC 회의와 엔비디아 관련 공시를 앞두고 경계 매물이 나와 소폭 하락했습니다. 대형 이벤트들을 대기하며 시장 참여자들이 리스크 관리에 들어간 모습입니다. 이번 FOMC 결과와 빅테크 주가 흐름이 연말 증시 방향성을 결정할 전망입니다.",
+      "description": "FOMC 금리 결정을 앞두고 엔비디아의 주요 공시 마감일이 다가오면서 S&P500 지수가 소폭 하락했습니다.",
       "category": "증시·금리",
       "importance": 8,
-      "market_impact": "긍정",
-      "related_sector": "반도체",
+      "market_impact": "중립",
+      "related_sector": "대형테크",
       "related_stocks": [
-        "삼성전자",
-        "SK하이닉스"
+        "엔비디아"
       ],
-      "investment_view": "관심",
-      "investment_reason": "지정학적 리스크와 유가 상승 압력에도 불구하고 국내 주력 산업인 반도체가 지수를 강하게 견인하고 있기 때문입니다.",
-      "key_signal": "중동 지역 지정학적 리스크에 따른 유가 변동성과 반도체 섹터의 수급 지속성을 확인해야 합니다.",
+      "investment_view": "중립",
+      "investment_reason": "FOMC와 빅테크 이벤트 직전에는 시장 관망세가 짙어지므로 무리한 베팅보다는 결과를 확인하는 것이 안전합니다.",
+      "key_signal": "FOMC 회의 결과 성명서와 연준 의장 발언을 집중 분석해야 합니다.",
       "keywords": [
-        "코스피",
-        "반도체",
-        "유가",
-        "호르무즈"
+        "S&P500",
+        "FOMC",
+        "엔비디아",
+        "금리결정"
       ],
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdlcxUkVxMUpsTjQ0c1FoSTE0TU9PSGNlYXR0WDNmR2ZJcDZySmg3VEpaNjNvS2haMk9vbjVPdHpTM2hENThnZEdmbDFJSlRWM1NDbzVzV1JHeDNSNmJVTTNHNUl5R1dsN2VoeVFhY09LZmhMNlZsN18zSlg4VFhoenlxd2FSbGczMC1MUi10bmtHUWpXNlRmbVBHZw?oc=5",
-      "published": "2026-12-18 09:59",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYWpQX01RQmxXN1FQRnh0aS1YdF9DdTUxTGNCbVRrc3N5TlR1bGhCWHEtcHdJLUFYUXRKVkJsOHF5RjVGNTlLNlhhZWZRcXBmNDgxOUZNa1pRc1QzOVMyV2xMeFlkdmpQczBpcDhCWnc1U0N2RGxfYnJNT1BaclNGd0wyQUdiUEY1c01rZDBHdVBEWkRIeGw3RW9mUkx0WHVjUEJzSUdUOEI5S2FjWjVwQ2VpMUlJWlBXcnpNLWNnM3I4bWkwZnU0U01YYzlKdmM?oc=5",
+      "published": "2026-12-19 03:13",
       "quality": {
-        "title_status": "원문한국어",
+        "title_status": "번역완료",
         "summary_status": "AI요약",
         "analysis_status": "ai"
       }
@@ -188,36 +189,36 @@
       "region": "해외",
       "classification": "해외",
       "source": "Google News Global",
-      "title": "강력한 고용 지표 발표 이후 상승세를 이어가는 글로벌 증시 랠리",
-      "display_title": "강력한 고용 지표 발표 이후 상승세를 이어가는 글로벌 증시 랠리",
-      "original_title": "Stock Bull Run Powers Ahead After Blockbuster Jobs: Markets Wrap - NDTV Profit",
+      "title": "마이크론 실적 부진에도 월스트리트 랠리 연장, 나스닥 주간 5.5% 상승",
+      "display_title": "마이크론 실적 부진에도 월스트리트 랠리 연장, 나스닥 주간 5.5% 상승",
+      "original_title": "Wall Street Rally Extends Despite Micron Slump; Nasdaq Gains 5.5% for Week - bloomingbit",
       "summary": [
-        "경제 침체 우려를 잠재우는 블록버스터급 고용 지표가 발표됨",
-        "탄탄한 경제 펀더멘털을 바탕으로 증시 강세장이 지속되고 있음",
-        "위험 자산 선호 심리가 확산되며 글로벌 시장 마감이 호조를 보임"
+        "마이크론의 실적 부진 및 우려에도 뉴욕증시는 전반적인 랠리를 지속했습니다.",
+        "기술주 중심의 나스닥 지수는 한 주간 5.5%의 강한 상승률을 기록했습니다.",
+        "개별 기업의 악재보다는 전체 시장의 유동성과 매수세가 지수를 떠받치고 있습니다."
       ],
-      "summary_text": "경제 침체 우려를 잠재우는 블록버스터급 고용 지표가 발표됨 탄탄한 경제 펀더멘털을 바탕으로 증시 강세장이 지속되고 있음 위험 자산 선호 심리가 확산되며 글로벌 시장 마감이 호조를 보임",
-      "description": "예상을 뛰어넘는 호실적의 고용 지표가 발표된 가운데, 글로벌 증시의 강세장(Bull Run) 질주가 계속되고 있습니다.",
-      "category": "글로벌 경제",
-      "importance": 8,
+      "summary_text": "마이크론의 실적 부진 및 우려에도 뉴욕증시는 전반적인 랠리를 지속했습니다. 기술주 중심의 나스닥 지수는 한 주간 5.5%의 강한 상승률을 기록했습니다. 개별 기업의 악재보다는 전체 시장의 유동성과 매수세가 지수를 떠받치고 있습니다.",
+      "description": "마이크론의 부진한 실적 발표에도 불구하고 뉴욕증시가 상승세를 이어가며 나스닥이 주간 기준 5.5% 올랐습니다.",
+      "category": "증시·금리",
+      "importance": 7,
       "market_impact": "긍정",
-      "related_sector": "거시경제",
+      "related_sector": "기술주",
       "related_stocks": [
-        "미래에셋증권",
-        "한국금융지주",
-        "NH투자증권"
+        "마이크론",
+        "애플",
+        "마이크로소프트"
       ],
       "investment_view": "관심",
-      "investment_reason": "견조한 고용 지표는 경기 연착륙 기대를 높여 주식 시장의 상승 추세를 지지하는 핵심 동력입니다.",
-      "key_signal": "고용 지표 호조에 따른 미 연준의 통화정책 경로 변화 가능성을 모니터링해야 합니다.",
+      "investment_reason": "개별 종목의 악재를 흡수하며 시장이 강세를 보인다는 점은 기술주 투자 심리가 여전히 견조함을 뜻합니다.",
+      "key_signal": "기술주 중심의 상승세가 지속될 수 있는지 수급 동향을 점검해야 합니다.",
       "keywords": [
-        "고용지표",
-        "강세장",
-        "글로벌증시",
-        "미국경제"
+        "나스닥",
+        "월스트리트",
+        "마이크론",
+        "주간랠리"
       ],
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUUd1alN5Q3dTVFB3eC1WcjFRX290S1RWeDFXSGdBQ1N5OVVNOUlYeVZYM1VIanJWU1BoYndHS01nTVVsMzAwOWNHTFJtT1dPdmtqb3huTFdvYURSWV9LRi11TmI1cWZ5b1FTRnhUV0J0ZlAyMGt2VW5hNlpfdVJkMUNTaTVVS3VsUFRBMURfY9IBlwFBVV95cUxNQ3lQLUJRY1E3RkszUXZkRmpFRFRNNXlwa3JDQ2hnTG42TnpnNW9qczRsaDNKS3VTendxRmpwS3laMHlFQlVmUU51Z3FnaklVSFZkZi14Tk1RU2xLYlJpZ3pqTVNLZEJnVTNVZndJV0hrbW54WDlva1Fha3VZc2VBNFc4UTZhaTBZVjJQOEtKaml3QVFpdURZ?oc=5",
-      "published": "2026-12-18 06:58",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4walZJb1MyTFVwaXVTN1lVOGJSRGpRdXV1YUF0UlJIc2s0NS1kS0JUS05zYWNqcjRCYlhfUWZ3Ymc3b2Jja3VRYzREQ2hxS1VZMWlSYg?oc=5",
+      "published": "2026-12-19 07:55",
       "quality": {
         "title_status": "번역완료",
         "summary_status": "AI요약",
@@ -226,41 +227,37 @@
     },
     {
       "rank": 6,
-      "region": "해외",
-      "classification": "해외",
-      "source": "Google News Global",
-      "title": "미국 증시 S&P500·나스닥 급등, 30분 만에 1조 6천억 달러 시총 증가",
-      "display_title": "미국 증시 S&P500·나스닥 급등, 30분 만에 1조 6천억 달러 시총 증가",
-      "original_title": "Stock Market Today: S&P 500, Nasdaq Surge as US Equities Add $1.6 Trillion in 30 Minutes - CryptoRank",
+      "region": "국내",
+      "classification": "국내",
+      "source": "Google News Korea",
+      "title": "중국이 다시 쓰는 글로벌 원자재 지형도",
+      "display_title": "중국이 다시 쓰는 글로벌 원자재 지형도",
+      "original_title": "중국이 다시 쓰는 글로벌 원자재 지형도 - 네이버페이 머니스토리",
       "summary": [
-        "미국 증시 개장 직후 강력한 매수세가 유입되며 지수가 급등함",
-        "단 30분 만에 미국 주식시장에서 1조 6천억 달러의 시총이 증가함",
-        "S&P 500과 나스닥이 기술주 중심의 폭발적인 상승을 주도함"
+        "중국의 경제 정책과 산업 수요 변화가 글로벌 원자재 시장 전반을 재편하고 있습니다.",
+        "원자재 주요 소비국인 중국의 행보는 관련 제조업 및 소재 산업에 직간접적 영향을 줍니다.",
+        "국내 관련 섹터 역시 중국 원자재 발 수급 변화에 촉각을곤두세우고 있습니다."
       ],
-      "summary_text": "미국 증시 개장 직후 강력한 매수세가 유입되며 지수가 급등함 단 30분 만에 미국 주식시장에서 1조 6천억 달러의 시총이 증가함 S&P 500과 나스닥이 기술주 중심의 폭발적인 상승을 주도함",
-      "description": "미국 증시에서 S&P 500과 나스닥이 가파른 급등세를 보이며 불과 30분 만에 전체 시가총액이 1조 6천억 달러 불어났습니다.",
-      "category": "글로벌 경제",
-      "importance": 8,
-      "market_impact": "긍정",
-      "related_sector": "기술주",
-      "related_stocks": [
-        "미래에셋증권",
-        "한국금융지주",
-        "NH투자증권"
-      ],
+      "summary_text": "중국의 경제 정책과 산업 수요 변화가 글로벌 원자재 시장 전반을 재편하고 있습니다. 원자재 주요 소비국인 중국의 행보는 관련 제조업 및 소재 산업에 직간접적 영향을 줍니다. 국내 관련 섹터 역시 중국 원자재 발 수급 변화에 촉각을곤두세우고 있습니다.",
+      "description": "중국의 정책 변화와 산업 구조조정이 글로벌 원자재 수급 및 가격 지형도에 미치는 영향 분석입니다.",
+      "category": "국내 거시경제",
+      "importance": 7,
+      "market_impact": "중립",
+      "related_sector": "원자재·소재",
+      "related_stocks": [],
       "investment_view": "관심",
-      "investment_reason": "미국 주식시장의 폭발적인 단기 유동성 유입은 국내 증시의 투자 심리를 자극하는 주요 변수입니다.",
-      "key_signal": "단기 급등에 따른 차익실현 매물 출회 여부를 주목할 필요가 있습니다.",
+      "investment_reason": "중국의 원자재 수급 정책 변화는 국내 철강, 화학, 배터리 소재 기업들의 원가 구조에 큰 영향을 미칩니다.",
+      "key_signal": "중국 내 원자재 가격 동향 및 관련 수출입 정책을 점검해야 합니다.",
       "keywords": [
-        "미국증시",
-        "S&P500",
-        "나스닥",
-        "시가총액"
+        "중국",
+        "원자재",
+        "글로벌지형도",
+        "소재산업"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdlViRlZDTG9obDFVWFpHenA1cWVoT2Vjb211WGFjeXRhQ0ljTENPbE5FNzNnZXVUTS1fdlh0TlZCYy01UW1nMVZGd0p1Z0pEVl9UbHJwNWgxVGVuUzRHY2ROWHNJemQ0eEp3M3RwbHZqdlZON0taeGF1LWVSOFppdzFfN2ttQ3JxSl9JcEhLWUlGdjdNMm9sQ2lwOXE5Yk82dkFNdnZITG5JNTJKUHRGblpzOA?oc=5",
-      "published": "2026-12-18 05:55",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oVDZ2ejJjWXJPWDdzeVNrU0I5VWx5d2FKV0lMcFUwTU5ENnVvNm1fUE9HSnh0SVlNMGZtT2ZCRlB0TzFjSU5ZX3FXX3V2TkdSaXc?oc=5",
+      "published": "2026-12-19 07:05",
       "quality": {
-        "title_status": "번역완료",
+        "title_status": "원문한국어",
         "summary_status": "AI요약",
         "analysis_status": "ai"
       }
@@ -273,14 +270,13 @@
       "market": "KOSPI",
       "sector": "반도체",
       "opinion": "관심",
-      "reason": "현대차의 질주와 반도체 호조로 코스피가 사상 첫 5,000선을 돌파한 데 이어 지정학적 리스크 속에서도 반도체 주도가 지수를 강하게 견인하고 있기 때문입니다.",
+      "reason": "모간스탠리 보고서에서 반도체 초호황기가 2028년까지 지속될 것으로 전망함에 따라, 국내 증시 전반의 상승 랠리를 견인할 핵심 종목으로 주목할 필요가 있습니다.",
       "check_points": [
-        "외국인 및 기관의 반도체 섹터 수급 동향",
-        "글로벌 반도체 업황 및 지수 연동성"
+        "반도체 섹터 장기 호황에 따른 외국인 수급 유입 여부",
+        "메모리 반도체 업황 개선 속도"
       ],
       "related_news_titles": [
-        "현대차의 질주와 반도체의 호조로 코스피 역사상 첫 5,000선 돌파",
-        "호르무즈 유조선 피격 및 유가 상승 속, 반도체 랠리로 코스피 5,153선 마감"
+        "[인터뷰] \"반도체 초호황 '28년까지\"…'韓르네상스' 모간스탠리 보고서 공동저자"
       ]
     },
     {
@@ -289,45 +285,45 @@
       "market": "KOSPI",
       "sector": "반도체",
       "opinion": "관심",
-      "reason": "국내 핵심 대기업들의 실적과 주가 상승이 증시 체질 개선을 증명하고 있으며, 반도체 랠리가 지속됨에 따라 수혜가 기대되기 때문입니다.",
+      "reason": "글로벌 투자은행의 반도체 섹터 장기 호황 전망과 맞물려 실적 개선 기대감이 유효하며, 마이크론의 실적 부진 우려를 딛고 기술주 투자 심리가 견조하게 유지되는 점이 긍정적입니다.",
       "check_points": [
-        "메모리 반도체 가격 및 수요 회복 속도",
-        "코스피 5,000선 안착 여부"
+        "HBM 등 고부가가치 제품 수요 지속성",
+        "글로벌 기술주 랠리 연동 흐름"
       ],
       "related_news_titles": [
-        "현대차의 질주와 반도체의 호조로 코스피 역사상 첫 5,000선 돌파",
-        "호르무즈 유조선 피격 및 유가 상승 속, 반도체 랠리로 코스피 5,153선 마감"
+        "[인터뷰] \"반도체 초호황 '28년까지\"…'韓르네상스' 모간스탠리 보고서 공동저자",
+        "마이크론 실적 부진에도 월스트리트 랠리 연장, 나스닥 주간 5.5% 상승"
       ]
     },
     {
       "rank": 3,
-      "name": "현대차",
+      "name": "미래에셋증권",
       "market": "KOSPI",
-      "sector": "자동차",
-      "opinion": "관심",
-      "reason": "현대차의 질주가 반도체 호조와 함께 코스피의 역사적인 5,000선 돌파를 이끌며 국내 주력 대형주의 저력을 보여주고 있기 때문입니다.",
+      "sector": "금융·증권",
+      "opinion": "주의",
+      "reason": "연준 인사의 매파적 발언과 향후 금리 인상 및 경기침체 우려가 제기되면서, 단기적으로 시장 변동성 확대와 증시 밸류에이션 조정 가능성에 대비할 시점입니다.",
       "check_points": [
-        "완성차 수출 지표 및 글로벌 수요",
-        "대형주 중심의 수급 집중 현상"
+        "미국 FOMC 금리 결정 및 연준 스탠스",
+        "국내 시장 거래대금 및 증권사 업황 영향"
       ],
       "related_news_titles": [
-        "현대차의 질주와 반도체의 호조로 코스피 역사상 첫 5,000선 돌파"
+        "2027년 지수 전망: 금리 인상, 경기침체 우려 및 연준의 세 번째 책무 포기",
+        "뉴욕 연은 총재 윌리엄스 \"주가 랠리 속 금리 다소 높여야 할 수도\""
       ]
     },
     {
       "rank": 4,
-      "name": "미래에셋증권",
+      "name": "LG화학",
       "market": "KOSPI",
-      "sector": "증권",
+      "sector": "화학·소재",
       "opinion": "관심",
-      "reason": "강력한 고용 지표와 미국 증시의 폭발적인 랠리 및 유동성 유입이 국내 증시의 투자 심리를 자극하여 증권업계 전반에 긍정적인 영향을 미치기 때문입니다.",
+      "reason": "중국의 글로벌 원자재 지형도 변화가 국내 화학 및 배터리 소재 기업들의 원가 구조와 공급망에 직접적인 영향을 미칠 수 있어 모니터링이 필요합니다.",
       "check_points": [
-        "국내 증시 거래대금 및 투자자 예탁금 추이",
-        "글로벌 증시 랠리에 따른 해외주식 및 투자 수익 개선"
+        "중국의 원자재 수급 정책 및 가격 변동 추이",
+        "소재 부문 원가 압박 완화 여부"
       ],
       "related_news_titles": [
-        "강력한 고용 지표 발표 이후 상승세를 이어가는 글로벌 증시 랠리",
-        "미국 증시 S&P500·나스닥 급등, 30분 만에 1조 6천억 달러 시총 증가"
+        "중국이 다시 쓰는 글로벌 원자재 지형도"
       ]
     }
   ],
