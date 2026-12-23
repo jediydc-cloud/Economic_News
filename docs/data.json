@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22 12:01",
-  "analysis_date": "2026-12-22",
+  "generated_at": "2026-12-23 10:57",
+  "analysis_date": "2026-12-23",
   "project_overview": {
     "project_name": "경제 뉴스 브리프",
     "purpose": "국내외 경제·증시·금리·부동산·기업 뉴스를 자동 수집·분석하여 투자 판단에 참고할 수 있는 일일 브리프를 제공하는 시스템",
@@ -13,175 +13,90 @@
     "final_deliverable": "Economic_News 홈페이지용 data.json"
   },
   "brief": {
-    "총평": "수출 호조에 힘입은 국내 증시는 5,290선 안착을 시도하는 가운데, 미 국채금리 상승 부담과 반도체 혼조세가 변수로 작용하고 있습니다. 반면 글로벌 시장은 AI 랠리에 힘입어 4거래일 연속 상승세를 기록하며 위험 자산 선호 심리가 강화되는 모습입니다.",
-    "국내거시경제": "탄탄한 수출 지표를 바탕으로 국내 증시가 5,290선을 기록하며 견조한 흐름을 보이고 있으나, 미국 10년물 국채 금리가 5.02%를 상회하는 등 고금리 압박은 지속되고 있습니다.",
-    "글로벌경제": "미국 증시는 AI 랠리 부활과 함께 S&P 500이 4거래일 연속 상승하며 10월 이후 최장기 상승 랠리를 기록하는 등 전반적인 투자 심리가 크게 개선되었습니다.",
-    "증시금리": "뉴욕 반도체주는 혼조세를 보였고, 금리 상승 부담으로 반도체 장비주가 3%대 하락했습니다. 국내 증시는 5,300선 안착 여부와 미국 하원의 칩법 표결 결과가 주요 분수령이 될 전망입니다.",
+    "총평": "미국 반도체 규제 우려와 원화 약세로 단기 변동성이 확대된 하루입니다. 환율과 외국인 수급에 유의한 보수적 대응이 필요합니다.",
+    "국내거시경제": "원달러 환율이 1340원대로 재진입하며 원화 약세가 심화되었습니다. 환율 상승과 수급 악화가 국내 증시의 단기 변동성을 키우고 있습니다.",
+    "글로벌경제": "호르무즈 해협의 지정학적 교착 상태 속에서 미국 국채 금리는 혼조세를 보이며 관망세가 이어지고 있습니다.",
+    "증시금리": "미국 반도체 수출 규제 우려로 S&P 500과 나스닥이 하락했습니다. PCE 물가 발표를 앞둔 경계감과 국내 외국인 이탈 우려가 겹쳐 주의가 요구됩니다.",
     "부동산정책": "관련 뉴스 없음",
-    "기업산업": "인피니언과 레소낙이 전기차 및 AI 전력 수요 대응을 위해 200mm SiC 에피 소재 다년 공급 계약을 체결하며 전력 반도체 공급망 안정화에 나섰습니다.",
-    "오늘의투자시사점": "미국 증시의 AI 랠리 확산은 긍정적이오나, 5%를 상회하는 미 국채 금리와 반도체 장비주의 조정은 기술주 중심의 변동성 확대 가능성을 시사하므로 5,300선 안착 과정을 차분히 관망할 필요가 있습니다.",
-    "오늘의한줄": "탄탄한 수출과 AI 랠리의 온기 속에서도 고금리 발(發) 반도체 장비주 변동성에 유의해야 하는 하루입니다."
+    "기업산업": "2026년 한국 반도체 산업은 강력한 수출 호조를 보이며 국가 전체 수출 1조 달러 돌파를 이끌었습니다.",
+    "오늘의투자시사점": "반도체 규제 리스크와 환율 상승에 따른 외국인 이탈 가능성에 대비하고, 2027년 전망에 발맞춰 펀더멘털과 주주환원 중심의 종목 선별이 중요합니다.",
+    "오늘의한줄": "반도체 규제 우려와 환율 상승이 겹친 단기 변동성 장세 속에서 보수적인 수급 점검이 필요합니다."
   },
   "top_news": [
     {
       "rank": 1,
-      "region": "국내",
-      "classification": "국내",
-      "source": "Google News Korea",
-      "title": "[오늘 증시 전망] 수출 호조로 5,290선… 뉴욕 반도체 혼조·하원 칩법 표결이 5,300 좌우",
-      "display_title": "[오늘 증시 전망] 수출 호조로 5,290선… 뉴욕 반도체 혼조·하원 칩법 표결이 5,300 좌우",
-      "original_title": "[오늘 증시 전망] 수출이 끌어올린 5,290선…뉴욕 반도체 엇갈림·하원 칩법 표결이 5,300 가른다 - 톱뉴스",
+      "region": "해외",
+      "classification": "해외",
+      "source": "Google News Global",
+      "title": "S&P 500과 나스닥, 반도체 수출 규제 우려로 하락... PCE 발표 앞두고 선물은 상승",
+      "display_title": "S&P 500과 나스닥, 반도체 수출 규제 우려로 하락... PCE 발표 앞두고 선물은 상승",
+      "original_title": "S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data — NVDA, SPCX, BAC, INFQ, COHR In Focus - Yahoo Finance",
       "summary": [
-        "탄탄한 수출 지표를 바탕으로 국내 증시가 5,290선을 기록함.",
-        "뉴욕 반도체주의 엇갈린 흐름과 미국 하원의 칩법 표결이 주요 변수로 작용함.",
-        "5,300선 안착 여부를 결정짓는 분수령이 될 것으로 보임."
+        "미국 반도체 수출 규제 강화 우려로 S&P 500과 나스닥 지수가 하락했습니다.",
+        "주요 기술주와 반도체 관련 종목들이 매도 압력을 받았습니다.",
+        "개인소비지출(PCE) 물가 지표 발표를 앞두고 시장 경계감이 유지되고 있습니다."
       ],
-      "summary_text": "탄탄한 수출 지표를 바탕으로 국내 증시가 5,290선을 기록함. 뉴욕 반도체주의 엇갈린 흐름과 미국 하원의 칩법 표결이 주요 변수로 작용함. 5,300선 안착 여부를 결정짓는 분수령이 될 것으로 보임.",
-      "description": "수출 호조에 힘입어 5,290선에 안착한 국내 증시는 뉴욕 반도체주의 혼조세와 미 하원 칩법 표결 결과에 따라 5,300선 돌파가 결정될 전망입니다.",
+      "summary_text": "미국 반도체 수출 규제 강화 우려로 S&P 500과 나스닥 지수가 하락했습니다. 주요 기술주와 반도체 관련 종목들이 매도 압력을 받았습니다. 개인소비지출(PCE) 물가 지표 발표를 앞두고 시장 경계감이 유지되고 있습니다.",
+      "description": "반도체 수출 제한 우려가 뉴욕 증시의 하락세를 이끈 가운데, 개인 소비 지출(PCE) 발표를 앞두고 지수 선어는 상승세를 보임.",
       "category": "증시·금리",
-      "importance": 9,
-      "market_impact": "중립",
-      "related_sector": "반도체",
+      "importance": 8,
+      "market_impact": "부정",
+      "related_sector": "반도체·기술주",
       "related_stocks": [
-        "삼성전자",
-        "SK하이닉스"
+        "엔비디아",
+        "BAC"
       ],
-      "investment_view": "관심",
-      "investment_reason": "반도체 섹터의 향방과 대외 정책 이벤트가 국내 지수에 직접적인 영향을 미칩니다.",
-      "key_signal": "미국 하원 칩법 표결 결과 및 국내 반도체 대형주 주가",
+      "investment_view": "주의",
+      "investment_reason": "미국의 반도체 수출 규제 리스크가 글로벌 기술주 전반의 투자 심리를 위축시키고 있습니다.",
+      "key_signal": "미국 PCE 물가 지표 발표 결과와 반도체 섹터 주가 변동성",
       "keywords": [
-        "증시전망",
-        "수출",
         "반도체",
-        "칩법",
-        "삼성전자"
+        "수출규제",
+        "나스닥",
+        "PCE"
       ],
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UWTl6RGFPeTJkck93eC15MDRTWndvVTZzSXIzQS15ZUJtQ2dpcENfa1REU2Y3eHpUUW4tdDBwZi12QVlVd2xYMUhpeENjenBFOVVJMTVoZTFSN2EybDZTWENhQnQwa2NBakZES1Nzcw?oc=5",
-      "published": "2026-12-22 07:01",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdnBpS1pCNF9zcnQ5aU1GeHlrdTNOZlg3M2RXLTZDcEFSdmRpQkdDaGxJVWFCLVhmU1A4VXVUSmFyaWhtdU1lT00yTWNqajRlWHlmbmczcXQwV28zZVFlWWY1TWZqT3kxNEtMY3BNRTVoQ0lqT1pnV0dlTERncG9wVDhFVjhobXFlVWtoZVpvM24?oc=5",
+      "published": "2026-12-23 09:30",
       "quality": {
-        "title_status": "원문한국어",
+        "title_status": "번역완료",
         "summary_status": "AI요약",
         "analysis_status": "ai"
       }
     },
     {
       "rank": 2,
-      "region": "해외",
-      "classification": "해외",
-      "source": "Google News Global",
-      "title": "S&P 500, AI 랠리 부활 속 4거래일 연속 상승… 엔비디아·아마존 등 주목",
-      "display_title": "S&P 500, AI 랠리 부활 속 4거래일 연속 상승… 엔비디아·아마존 등 주목",
-      "original_title": "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally — NVDA, ANT, DKNG, AMZN, UBER In Focus - TradingView",
-      "summary": [
-        "미국 증시에서 AI 랠리가 다시 불붙으며 S&P 500이 4거래일 연속 상승함.",
-        "엔비디아, 아마존, 우버 등 대형 기술주들이 상승을 주도함.",
-        "연말 크리스마스 주간을 앞두고 위험 자산 선호 심리가 강화되는 모습임."
-      ],
-      "summary_text": "미국 증시에서 AI 랠리가 다시 불붙으며 S&P 500이 4거래일 연속 상승함. 엔비디아, 아마존, 우버 등 대형 기술주들이 상승을 주도함. 연말 크리스마스 주간을 앞두고 위험 자산 선호 심리가 강화되는 모습임.",
-      "description": "AI 관련주들의 반등세에 힘입어 S&P 500 지수가 4거래일 연속 상승세를 기록했습니다.",
-      "category": "증시·금리",
-      "importance": 8,
-      "market_impact": "긍정",
-      "related_sector": "기술주·AI",
-      "related_stocks": [
-        "엔비디아",
-        "아마존.com"
-      ],
-      "investment_view": "관심",
-      "investment_reason": "글로벌 증시의 AI 섹터 투자 심리 회복이 국내 기술주에도 긍정적 영향을 미칩니다.",
-      "key_signal": "미국 대형 기술주 중심의 상승세 지속 여부 확인",
-      "keywords": [
-        "S&P500",
-        "AI랠리",
-        "엔비디아",
-        "미국증시",
-        "기술주"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQOVhTZTgwS1BYbUNHWElrRzhLd1ZqTEtpTDFyYzBhSEQ0THFIZG9sSkpmRlhqRVZnenZTWHlGTm5UUXY2NEFmcHhPN2RxUkREZE1MN2FBeXF5NnZJc3c3U2hRY0hWaXpvSTNSbDAyR2gwMVF0b0FzcU1OVnFIVXhPS3BVc0duSTE1VVVsVkZqZGV3WVY3ZW8zdGw4RkdrTFYyeXlfNjhOUFVYcW5uZHdRbTlYc3V3TFdhUUczNHpKQy1kNDE1UVgwQk11ZmdGZFA3YXg3TmRHNUh0MlZQU19hZXFFTlJWYTVXU1lLZg?oc=5",
-      "published": "2026-12-22 09:17",
-      "quality": {
-        "title_status": "번역완료",
-        "summary_status": "AI요약",
-        "analysis_status": "ai"
-      }
-    },
-    {
-      "rank": 3,
-      "region": "해외",
-      "classification": "해외",
-      "source": "Google News Global",
-      "title": "뉴욕증시, S&P 500 6.6% 급등하며 4일 연속 상승세 기록",
-      "display_title": "뉴욕증시, S&P 500 6.6% 급등하며 4일 연속 상승세 기록",
-      "original_title": "New York Stocks Rise Four Days Straight as S&P 500 Surges 6.6% - 조선일보",
-      "summary": [
-        "뉴욕증시가 4거래일 연속 상승 가도를 달림.",
-        "S&P 500이 6.6% 급등하며 투자 심리가 급격히 개선됨.",
-        "글로벌 증시 전반의 상승 랠리를 이끄는 핵심 동력으로 작용 중임."
-      ],
-      "summary_text": "뉴욕증시가 4거래일 연속 상승 가도를 달림. S&P 500이 6.6% 급등하며 투자 심리가 급격히 개선됨. 글로벌 증시 전반의 상승 랠리를 이끄는 핵심 동력으로 작용 중임.",
-      "description": "뉴욕증시가 S&P 500의 6.6% 급등과 함께 4거래일 연속 상승하며 강한 회복세를 보였습니다.",
-      "category": "증시·금리",
-      "importance": 8,
-      "market_impact": "긍정",
-      "related_sector": "증시",
-      "related_stocks": [
-        "네이버",
-        "카카오",
-        "삼성전자"
-      ],
-      "investment_view": "관심",
-      "investment_reason": "미국 증시의 강력한 상승 랠리는 국내 증시의 투자 심리에도 긍정적인 파급효과를 줍니다.",
-      "key_signal": "글로벌 위험 자산 선호 지속 여부",
-      "keywords": [
-        "뉴욕증시",
-        "S&P500",
-        "상승세",
-        "글로벌증시",
-        "투자심리"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWlBmSmRMVG1qdDlGOWYxTklxSDNPVDN3UXFjX1JXZVF5UUJSaGt1NzU4YkQyZlh0b1Nxb3plcjlnUXZVMU14dEZTY1JUZjlvVVNUUzM5TGxGQTFXV2Nrd19kYzBaeW11elpoRkxZSXNkNWw0alMyenRTNXY4VDRlUlVIRkJCbEtJNWllMnR3?oc=5",
-      "published": "2026-12-22 07:41",
-      "quality": {
-        "title_status": "번역완료",
-        "summary_status": "AI요약",
-        "analysis_status": "ai"
-      }
-    },
-    {
-      "rank": 4,
       "region": "국내",
       "classification": "국내",
       "source": "Google News Korea",
-      "title": "모닝 숫자: 미 10년물 금리 5.02% 상회… 반도체 장비주는 3%대 하락",
-      "display_title": "모닝 숫자: 미 10년물 금리 5.02% 상회… 반도체 장비주는 3%대 하락",
-      "original_title": "모닝 숫자 12월 22일, 미 10년물 5.02% 넘은 밤 반도체 장비주는 3%대 밀렸습니다 - 네이버 프리미엄콘텐츠",
+      "title": "원달러 환율 1340원대 재진입… 美 반도체주 급락에 외국인 이탈 경계",
+      "display_title": "원달러 환율 1340원대 재진입… 美 반도체주 급락에 외국인 이탈 경계",
+      "original_title": "환율, 1340원대 재진입…美 반도체주 급락에 외국인 이탈 경계 - 아주경제",
       "summary": [
-        "미국 10년물 국채 금리가 5.02%를 상회하며 고금리 압박이 지속됨.",
-        "금리 상승 부담으로 인해 뉴욕 반도체 장비주들이 3%대 조정을 받음.",
-        "금리 변동성에 민감한 기술주 중심의 차익실현 매물이 출회됨."
+        "원달러 환율이 1340원대로 다시 진입하며 원화 약세가 심화되었습니다.",
+        "미국 반도체주 급락의 여파로 국내 증시에서도 외국인 투자자 이탈이 우려됩니다.",
+        "환율 상승과 수급 악화가 국내 증시의 단기 변동성을 키우고 있습니다."
       ],
-      "summary_text": "미국 10년물 국채 금리가 5.02%를 상회하며 고금리 압박이 지속됨. 금리 상승 부담으로 인해 뉴욕 반도체 장비주들이 3%대 조정을 받음. 금리 변동성에 민감한 기술주 중심의 차익실현 매물이 출회됨.",
-      "description": "미국 10년물 국채 금리가 5.02%를 넘어선 여파로 뉴욕 시장에서 반도체 장비주들이 3%대 하락세를 보였습니다.",
+      "summary_text": "원달러 환율이 1340원대로 다시 진입하며 원화 약세가 심화되었습니다. 미국 반도체주 급락의 여파로 국내 증시에서도 외국인 투자자 이탈이 우려됩니다. 환율 상승과 수급 악화가 국내 증시의 단기 변동성을 키우고 있습니다.",
+      "description": "미국 반도체주 급락과 위험선호 심리 위축으로 원달러 환율이 1340원대에 재진입하며 외국인 자금 이탈 우려가 커짐.",
       "category": "증시·금리",
       "importance": 8,
       "market_impact": "부정",
-      "related_sector": "반도체장비",
+      "related_sector": "환율·외환",
       "related_stocks": [
         "삼성전자",
         "SK하이닉스"
       ],
       "investment_view": "주의",
-      "investment_reason": "국채 금리 급등은 고밸류에이션 기술주와 반도체 장비 업종에 단기적인 하방 압력으로 작용합니다.",
-      "key_signal": "미국 10년물 국채 금리 추가 상승 여부",
+      "investment_reason": "환율 상승과 외국인 순매도 전환은 대형 수출주와 지수 전반에 하방 압력으로 작용합니다.",
+      "key_signal": "원달러 환율의 1350원 돌파 여부 및 외국인 수급 동향",
       "keywords": [
-        "국채금리",
-        "10년물",
-        "반도체장비주",
-        "금리상승",
-        "기술주"
+        "환율",
+        "1340원대",
+        "외국인이탈",
+        "반도체주"
       ],
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdjZqd095Y01RVVM2RTh0LTJqREpfUUk0TmVGWXZXcDVlUmhZNWlSaVRwX0plSXp5a2RuaXlnOWdxOGwwT1RMQXBHVzVUdGQtdk9HMkZnbnpieU5ZeFpEdnpCem5CWkNqZVl1WnRKVzB1M0daNzMzU0w2LUlTNllDalBUeHFyY3M?oc=5",
-      "published": "2026-12-22 06:27",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCc1dEZXAyVTlwbWk1LW9VQlo3SHl4RC1jMm1oV0ZkdjVEdkRnck5VaGJ6amZxY1drSDZyNHpEejBzVUpRdWJ4VlRvZGFtdDZEN3J0cHZ3UEFjUQ?oc=5",
+      "published": "2026-12-23 09:34",
       "quality": {
         "title_status": "원문한국어",
         "summary_status": "AI요약",
@@ -189,43 +104,121 @@
       }
     },
     {
-      "rank": 5,
+      "rank": 3,
+      "region": "국내",
+      "classification": "국내",
+      "source": "Google News Korea",
+      "title": "[2026 산업계 10대 뉴스] 반도체가 쓴 새 역사… 수출 1조 달러 달성",
+      "display_title": "[2026 산업계 10대 뉴스] 반도체가 쓴 새 역사… 수출 1조 달러 달성",
+      "original_title": "[2026 산업계 10대 뉴스-上] 반도체가 쓴 새 역사…수출 1조달러 - KB Think",
+      "summary": [
+        "2026년 한국 산업계는 반도체의 강력한 수출 호조를 기록했습니다.",
+        "국가 전체 수출이 1조 달러를 돌파하며 새로운 역사를 썼습니다.",
+        "반도체 산업이 한국 경제의 든든한 버팀목임을 다시 한번 입증했습니다."
+      ],
+      "summary_text": "2026년 한국 산업계는 반도체의 강력한 수출 호조를 기록했습니다. 국가 전체 수출이 1조 달러를 돌파하며 새로운 역사를 썼습니다. 반도체 산업이 한국 경제의 든든한 버팀목임을 다시 한번 입증했습니다.",
+      "description": "2026년 국내 산업계 최고 뉴스로 반도체 산업의 활약에 힘입은 국가 수출 1조 달러 달성 기록이 선정됨.",
+      "category": "기업·산업",
+      "importance": 8,
+      "market_impact": "긍정",
+      "related_sector": "반도체·수출",
+      "related_stocks": [
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "investment_view": "관심",
+      "investment_reason": "반도체 수출 호조는 관련 대형주는 물론 국내 소부장(소재·부품·장비) 기업들의 실적 개선 모멘텀을 지지합니다.",
+      "key_signal": "국내 반도체 수출 월별 증가율 및 실적 개선세",
+      "keywords": [
+        "반도체",
+        "수출1조달러",
+        "산업계뉴스",
+        "한국경제"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9raXZqcE54WGNmaW16WHM4d0NUdnBsVXFOYmt0ekVxZ1pZa044T0dHTmNoRm1MbVJpZGJYUFNyOXd1SHBHWjFZRmJfam5peXZsbC12MVY2M0Z5Rmw0VFpGM2FyUzU2WHVoWUxkQjNOWnBCdw?oc=5",
+      "published": "2026-12-23 07:07",
+      "quality": {
+        "title_status": "원문한국어",
+        "summary_status": "AI요약",
+        "analysis_status": "ai"
+      }
+    },
+    {
+      "rank": 4,
       "region": "해외",
       "classification": "해외",
       "source": "Google News Global",
-      "title": "미국 증시 또다시 상승… 10월 이후 월스트리트 최장기 상승 랠리 기록",
-      "display_title": "미국 증시 또다시 상승… 10월 이후 월스트리트 최장기 상승 랠리 기록",
-      "original_title": "U.S. stocks roll to another gain and Wall Street’s longest winning streak since October - BNN Bloomberg",
+      "title": "반도체 수출 제한 여파로 미국 증시 하락",
+      "display_title": "반도체 수출 제한 여파로 미국 증시 하락",
+      "original_title": "US stocks fall as chip export restrictions weigh on markets - Chosunbiz",
       "summary": [
-        "미국 증시가 꾸준한 상승 흐름을 이어가며 연일 신고점 행진을 벌임.",
-        "10월 이후 가장 긴 기간 동안 연속 상승하는 기록을 달성함.",
-        "시장의 조정 우려를 딛고 탄탄한 매수세가 유입되고 있음."
+        "반도체 수출 제한 조치가 뉴욕 증시 하락의 주요 원인으로 작용했습니다.",
+        "기술주 중심의 투자 심리가 냉각되며 지수 하락을 부추겼습니다.",
+        "규제 관련 불확실성이 당분간 시장의 상단을 제한할 것으로 보입니다."
       ],
-      "summary_text": "미국 증시가 꾸준한 상승 흐름을 이어가며 연일 신고점 행진을 벌임. 10월 이후 가장 긴 기간 동안 연속 상승하는 기록을 달성함. 시장의 조정 우려를 딛고 탄탄한 매수세가 유입되고 있음.",
-      "description": "미국 증시가 지속적인 상승세를 보이며 10월 이후 월스트리트 최장기 연속 상승 기록을 경신했습니다.",
+      "summary_text": "반도체 수출 제한 조치가 뉴욕 증시 하락의 주요 원인으로 작용했습니다. 기술주 중심의 투자 심리가 냉각되며 지수 하락을 부추겼습니다. 규제 관련 불확실성이 당분간 시장의 상단을 제한할 것으로 보입니다.",
+      "description": "반도체 품목에 대한 수출 제한 조치가 부각되면서 투자 심리가 악화되고 미국 증시가 하락 마감함.",
       "category": "증시·금리",
-      "importance": 8,
-      "market_impact": "긍정",
-      "related_sector": "증시",
+      "importance": 7,
+      "market_impact": "부정",
+      "related_sector": "반도체",
       "related_stocks": [
-        "네이버",
-        "카카오",
-        "삼성전자"
+        "엔비디아"
       ],
-      "investment_view": "관심",
-      "investment_reason": "글로벌 증시의 장기 랠리는 국내 주식 시장에도 긍정적인 투자 심리를 제공합니다.",
-      "key_signal": "증시 랠리 지속성에 따른 과열 지표 점검",
+      "investment_view": "주의",
+      "investment_reason": "미국의 대중국 및 반도체 관련 수출 규제는 국내 반도체 수출 기업에도 직접적인 악영향을 줍니다.",
+      "key_signal": "미국 정부의 추가 반도체 수출 통제 발표 여부",
       "keywords": [
+        "반도체",
+        "수출제한",
         "미국증시",
-        "월스트리트",
-        "상승랠리",
-        "증시신기록",
-        "투자심리"
+        "기술주"
       ],
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObmlUTmI2V1l4QVRtOEpJUk56SXo2Zll0bFZ2VUVxaWRTN2xEeS1zZG1nOXNuRHVRcDdyNXp6VHpwaVVlNzlTelFvRGoxajhLRjFiM1VKSU00TVRDTndwV2JGUmNZamRCMi1YczdrOGF5N29CVkZlZjNkQ1d4YWVoLTFQVjYyNGwyT3hIMHdGTDlQTWhJN21aUldQcnFQWmNLb3BJeGVUM3NNTWszVnJVWDFydTF3d1lkYnJnb1c3ZnZjdTBoMTN0Y2JxS04?oc=5",
-      "published": "2026-12-22 06:24",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbXdHTGVoUzNyWnN1SDZ0YUJTM3EyekpEaWk3al9qWjRaV3lHSVQ0cExiWGZXZ2haT2h5Z0R1UTVwd2FlY21ZWnM3a2JHdmlnRTQwY3VYTDJxamE5cnlNN0RlUEpWNS03SVI4VkgtZnlhRDA5cFpWbWd5ZFRaQ1lQc3FsZ1Vmakcy0gGcAUFVX3lxTE9WeXN5cVV5TVlRYkczaHo4elJoRlJkOUxaMDg4ZWhyUVB4cS1oaXh2UHU4d2hNSC1jblpXSUFhQWdRbHJVSlUwT00welM0ampfTFBnUUV3SUJtQlotZDJLRnV5YkJZYTFMVFZ0bm5vVG1ESlRJODFFSmE0RzJ4c2JsNE9sMlI3TlkwZHJfS1FkbFN6TEw3WjRZTTVPLQ?oc=5",
+      "published": "2026-12-23 07:22",
       "quality": {
         "title_status": "번역완료",
+        "summary_status": "AI요약",
+        "analysis_status": "ai"
+      }
+    },
+    {
+      "rank": 5,
+      "region": "국내",
+      "classification": "국내",
+      "source": "Google News Korea",
+      "title": "[2027 증시 전망] ‘1만피’ 기대 사라진 자리… '금리·외국인·주주환원'이 핵심 체크 포인트",
+      "display_title": "[2027 증시 전망] ‘1만피’ 기대 사라진 자리… '금리·외국인·주주환원'이 핵심 체크 포인트",
+      "original_title": "[2027 증시 전망] ‘1만피’ 사라진 자리…'금리·외국인·주주환원' 체크 포인트 - 파이낸셜포스트",
+      "summary": [
+        "2027년 증시 전망에서 현실적인 요인인 금리, 외국인, 주주환원이 강조되고 있습니다.",
+        "무조건적인 지수 상승 기대보다는 펀더멘털 중심의 접근이 요구됩니다.",
+        "기업들의 주주환원 정책 강화 여부가 투자 성과의 갈림길이 될 것입니다."
+      ],
+      "summary_text": "2027년 증시 전망에서 현실적인 요인인 금리, 외국인, 주주환원이 강조되고 있습니다. 무조건적인 지수 상승 기대보다는 펀더멘털 중심의 접근이 요구됩니다. 기업들의 주주환원 정책 강화 여부가 투자 성과의 갈림길이 될 것입니다.",
+      "description": "과도한 기대감이 조정받은 2027년 증시 전망에서 금리, 외국인 수급, 주주환원 정책이 핵심 변수로 지목됨.",
+      "category": "증시·금리",
+      "importance": 7,
+      "market_impact": "중립",
+      "related_sector": "증시전략",
+      "related_stocks": [
+        "미래에셋증권",
+        "한국금융지주",
+        "NH투자증권"
+      ],
+      "investment_view": "관심",
+      "investment_reason": "내년도 증시 트렌드와 주도주 선점을 위해 금리와 주주환원 우수 기업을 미리 파악해야 합니다.",
+      "key_signal": "주요 기업들의 주주환원 정책 발표 및 금리 인하 속도",
+      "keywords": [
+        "증시전망",
+        "금리",
+        "외국인",
+        "주주환원"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tLWlmS0dTNmlFRzZXU2dYS0U0eTd5REN1NlZOekczUFpONXhLbFZQZ090RXQtcFFSeFN2eV9kVjlBeTRlN1RBOFdHTGFLZHJwNlJhaDM0enRHWGtBM0tlWUI0U0ZfUWxmQVRNbnRiVUF3RjVK?oc=5",
+      "published": "2026-12-23 08:30",
+      "quality": {
+        "title_status": "원문한국어",
         "summary_status": "AI요약",
         "analysis_status": "ai"
       }
@@ -235,37 +228,36 @@
       "region": "해외",
       "classification": "해외",
       "source": "Google News Global",
-      "title": "인피니언, EV 및 AI 전력 수요 대응 위해 레소낙과 200mm SiC 에피 소재 다년 공급 계약 체결",
-      "display_title": "인피니언, EV 및 AI 전력 수요 대응 위해 레소낙과 200mm SiC 에피 소재 다년 공급 계약 체결",
-      "original_title": "Infineon Signs Multi-Year Supply Agreement with Resonac for 200mm SiC Epi Materials, Addressing EV and AI Power Demand - BigGo Finance",
+      "title": "호르무즈 해협 교착 속 미국 국채 금리 혼조세",
+      "display_title": "호르무즈 해협 교착 속 미국 국채 금리 혼조세",
+      "original_title": "US bond market today: 30-year, 10-year, 2-year US Treasury yield note muted as Strait of Hormuz deadlock p - The Economic Times",
       "summary": [
-        "인피니언과 레소낙이 200mm SiC 에피 소재 공급을 위한 다년 계약을 체결함.",
-        "전기차 및 AI 데이터센터의 급증하는 전력 반도체 수요에 선제적으로 대응하기 위한 조치임.",
-        "전력 반도체 및 소재 관련 공급망 안정화와 관련 기업들의 실적 성장에 긍정적임."
+        "호르무즈 해협을 둘러싼 지정학적 교착 상태가 지속되고 있습니다.",
+        "미국 국채 시장의 장단기 금리는 뚜렷한 방향성 없이 보합세를 보였습니다.",
+        "글로벌 에너지 공급망 불안이 채권 시장의 관망세를 유도하고 있습니다."
       ],
-      "summary_text": "인피니언과 레소낙이 200mm SiC 에피 소재 공급을 위한 다년 계약을 체결함. 전기차 및 AI 데이터센터의 급증하는 전력 반도체 수요에 선제적으로 대응하기 위한 조치임. 전력 반도체 및 소재 관련 공급망 안정화와 관련 기업들의 실적 성장에 긍정적임.",
-      "description": "인피니언이 전기차(EV)와 인공지능(AI) 전력 수요에 대응하기 위해 레소낙과 200mm SiC 에피 소재 공급 계약을 체결했습니다.",
-      "category": "기업·산업",
-      "importance": 7,
-      "market_impact": "긍정",
-      "related_sector": "전력반도체·소재",
+      "summary_text": "호르무즈 해협을 둘러싼 지정학적 교착 상태가 지속되고 있습니다. 미국 국채 시장의 장단기 금리는 뚜렷한 방향성 없이 보합세를 보였습니다. 글로벌 에너지 공급망 불안이 채권 시장의 관망세를 유도하고 있습니다.",
+      "description": "호르무즈 해협의 지정학적 리스크가 지속되는 가운데, 미국 30년·10년·2년 국채 금리는 보합세를 기록함.",
+      "category": "글로벌 경제",
+      "importance": 6,
+      "market_impact": "중립",
+      "related_sector": "채권·금리",
       "related_stocks": [
         "네이버",
         "카카오",
         "삼성전자"
       ],
-      "investment_view": "관심",
-      "investment_reason": "AI와 EV 확산에 따른 필수 소재 수급 안정을 파악할 수 있는 중요 계약입니다.",
-      "key_signal": "전력 반도체 및 SiC 소재 관련 공급망 트렌드 점검",
+      "investment_view": "중립",
+      "investment_reason": "지정학적 리스크에 따른 채권 금리의 반응을 주시해야 하는 국면입니다.",
+      "key_signal": "호르무즈 해협 관련 지정학적 뉴스 및 국채 금리 움직임",
       "keywords": [
-        "인피니언",
-        "레소낙",
-        "SiC",
-        "전력반도체",
-        "AI"
+        "미국국채",
+        "금리",
+        "호르무즈해협",
+        "지정학적리스크"
       ],
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LdGNoLTA3MEVPeFRxSFotRnlNNDBCYVdXSmFrSzIwVlNMMzNfTXZXSlJfNWc4VDNHazlIclV1Y2hnR0lHODZNaUpvRUJfS1pEanR4bmRrakFQREc2RWhGMEI2UHowUXZEMk1RS3hEZHFvRWtuekE?oc=5",
-      "published": "2026-12-22 09:25",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNQmtDQ0RPSWpIdzdhTk81cFlHWmV6cnFQS1loYndUM0NxaGFZeEdVOGptMVdIMGVZVmNPREtWeGttSlVPUmVpX3laOXRuV1BTMjh0elM1RjA1RV9UZFV0N3RuNkRuRDRXNWZhWm0tRGlxX3k2T0NKbUE2V3YxR3c2NmtGWEN1ajFDc0c2R25NZGplRTh4VUhxYU91NHhSSHdEanFsQkhCSk1jSVktTzYyN0dTZnNfeE1uTjFhRnZxc1VoODRYV043Y3loTFFXNjA4ZUYxUGQ2VEpWbDBuX3VOWU83NVdYdlpPdVV1YUN2N3A3UDNfb3NveDJ5UldPZF93NlV6ME4tZ1liX0xpTE85VEhUNzdJNFpYSUg40gGgAkFVX3lxTFBNYTZoM1h4WXJ6bi1yd09JVXJtSTIxbmJCR0JKYTc5N09FeVhraVpuR3pBeHRRcUE3dWEwR2NZMVZicG9kUEYwYU9JSklUU3lneTFLWnZWX3lITDhfc25wRFZ5YnhQbHRUS3VmMmsyM2ZQLWs4TG5uX3pJZG5hX0h0TTViMUdreXdPbFQwc2hvMGtLdGpfV3A5QlFKelU4WlFQcGU2U0w2dnVGUDIxdm5NaHB5aTZoMmk3WFJDUXgxM2p1eWtfQ2tyeV9iZFBJc1hsb2dxNGpOUS02eGd4M0NEdnBsUG9DQ1hXdXo2SmM0ek1QU1FhSHZidjIyU3FkdVE4VXVoVXl1YzR3RDRwSHNaQTd1QUpGVXczek56NmhNTA?oc=5",
+      "published": "2026-12-23 08:12",
       "quality": {
         "title_status": "번역완료",
         "summary_status": "AI요약",
@@ -278,15 +270,17 @@
       "rank": 1,
       "name": "삼성전자",
       "market": "KOSPI",
-      "sector": "반도체",
-      "opinion": "관심",
-      "reason": "수출 호조와 뉴욕 반도체 섹터의 혼조세 속에서 미 하원 칩법 표결 등 대외 정책 이벤트가 국내 지수와 반도체 대형주 방향성을 좌우할 것으로 예상됩니다.",
+      "sector": "반도체·수출",
+      "opinion": "주의",
+      "reason": "원달러 환율이 1340원대로 재진입하고 미국의 반도체 수출 규제 우려가 겹치면서 외국인 이탈 및 대형 수출주의 단기 하방 압력이 우려됩니다.",
       "check_points": [
-        "미국 하원 칩법 표결 결과",
-        "외국인 및 기관 수급 동향"
+        "원달러 환율 추이 및 외국인 수급 동향",
+        "미국의 대중국 반도체 규제 관련 추가 뉴스"
       ],
       "related_news_titles": [
-        "[오늘 증시 전망] 수출 호조로 5,290선… 뉴욕 반도체 혼조·하원 칩법 표결이 5,300 좌우"
+        "S&P 500과 나스닥, 반도체 수출 규제 우려로 하락... PCE 발표 앞두고 선물은 상승",
+        "원달러 환율 1340원대 재진입… 美 반도체주 급락에 외국인 이탈 경계",
+        "[2026 산업계 10대 뉴스] 반도체가 쓴 새 역사… 수출 1조 달러 달성"
       ]
     },
     {
@@ -295,44 +289,45 @@
       "market": "KOSPI",
       "sector": "반도체",
       "opinion": "주의",
-      "reason": "미국 10년물 국채 금리가 5.02%를 상회하면서 고밸류에이션 기술주 및 반도체 관련 장비·소부장 업종에 단기적인 하방 압력으로 작용할 수 있습니다.",
+      "reason": "글로벌 기술주 전반의 투자 심리가 위축된 가운데, 반도체 수출 규제 리스크가 국내 메모리 반도체 대표 기업들의 주가 변동성을 키우고 있습니다.",
       "check_points": [
-        "미국 10년물 국채 금리 추이",
-        "반도체 장비 및 소재 섹터 주가 변동성"
+        "미국 증시 반도체 섹터 주가 흐름",
+        "수출 실적 모멘텀과 규제 리스크의 영향력 비교"
       ],
       "related_news_titles": [
-        "모닝 숫자: 미 10년물 금리 5.02% 상회… 반도체 장비주는 3%대 하락"
+        "S&P 500과 나스닥, 반도체 수출 규제 우려로 하락... PCE 발표 앞두고 선물은 상승",
+        "원달러 환율 1340원대 재진입… 美 반도체주 급락에 외국인 이탈 경계",
+        "[2026 산업계 10대 뉴스] 반도체가 쓴 새 역사… 수출 1조 달러 달성"
       ]
     },
     {
       "rank": 3,
-      "name": "네이버",
+      "name": "미래에셋증권",
       "market": "KOSPI",
-      "sector": "서비스·IT",
+      "sector": "증권",
       "opinion": "관심",
-      "reason": "미국 S&P 500의 4거래일 연속 상승 및 AI 랠리 부활 등 글로벌 증시의 강한 상승세가 국내 성장주 및 대형 IT 섹터의 투자 심리 개선에 우호적인 영향을 줄 수 있습니다.",
+      "reason": "내년도 증시 전망에서 금리와 주주환원 정책이 핵심 체크 포인트로 꼽힌 만큼, 증권주의 업황 변화와 주주환원 확대 가능성을 미리 점검할 필요가 있습니다.",
       "check_points": [
-        "글로벌 AI 관련주 주가 흐름",
-        "국내 성장주 투자 심리 회복 여부"
+        "주주환원 정책 강화 여부",
+        "국내 증시 거래대금 및 금리 환경 변화"
       ],
       "related_news_titles": [
-        "S&P 500, AI 랠리 부활 속 4거래일 연속 상승… 엔비디아·아마존 등 주목",
-        "미국 증시 또다시 상승… 10월 이후 월스트리트 최장기 상승 랠리 기록"
+        "[2027 증시 전망] ‘1만피’ 기대 사라진 자리… '금리·외국인·주주환원'이 핵심 체크 포인트"
       ]
     },
     {
       "rank": 4,
-      "name": "카카오",
+      "name": "네이버",
       "market": "KOSPI",
-      "sector": "서비스·IT",
-      "opinion": "관심",
-      "reason": "뉴욕증시의 견조한 상승 랠리와 월스트리트 최장기 상승 기록 등이 국내 증시 전반의 파급효과로 이어져 플랫폼 및 성장주에 대한 관심 환기를 기대할 수 있습니다.",
+      "sector": "기술주·플랫폼",
+      "opinion": "중립",
+      "reason": "호르무즈 해협 교착 등 지정학적 리스크와 미국 국채 금리 혼조세 속에서 국내 성장주 및 플랫폼 기업들의 밸류에이션 영향을 관망할 시점입니다.",
       "check_points": [
-        "국내 증시 거래대금 및 투자 심리",
-        "글로벌 증시 랠리 지속 여부"
+        "미국 국채 금리 방향성",
+        "지정학적 리스크에 따른 글로벌 증시 반응"
       ],
       "related_news_titles": [
-        "뉴욕증시, S&P 500 6.6% 급등하며 4일 연속 상승세 기록"
+        "호르무즈 해협 교착 속 미국 국채 금리 혼조세"
       ]
     }
   ],
