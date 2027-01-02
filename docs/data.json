@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01 11:27",
-  "analysis_date": "2027-01-01",
+  "generated_at": "2027-01-02 11:25",
+  "analysis_date": "2027-01-02",
   "project_overview": {
     "project_name": "경제 뉴스 브리프",
     "purpose": "국내외 경제·증시·금리·부동산·기업 뉴스를 자동 수집·분석하여 투자 판단에 참고할 수 있는 일일 브리프를 제공하는 시스템",
@@ -13,93 +13,50 @@
     "final_deliverable": "Economic_News 홈페이지용 data.json"
   },
   "brief": {
-    "총평": "2027년 증시는 AI와 반도체 실적에 기대를 걸고 있으나, 2026년 말 이어진 금리 상승과 유가 급등, 기술주 조정의 여진이 남아있어 선별적이고 신중한 접근이 요구됩니다.",
-    "국내거시경제": "2027년 원/달러 환율이 1300원대를 기록하며 안정될 것으로 전망되어, 이는 외국인 투자자의 국내 증시 유입에 우호적인 환경을 조성할 것으로 보입니다.",
-    "글로벌경제": "2026년 마지막 거래일 미 증시는 기술주 하락과 유가 급등으로 4일 연속 하락 마감하며 연초 투자 심리에 부담을 남겼습니다.",
-    "증시금리": "NH투자증권이 2027년 코스피 목표치로 9200선을 제시하며 밸류에이션 재평가를 기대하는 한편, 연준의 금리 정책과 국채 금리 움직임은 여전히 주요 변동성 요인입니다.",
-    "부동산정책": "관련 뉴스 없음",
-    "기업산업": "반도체 업황의 실적 개선세가 지속되는 가운데 AI, 바이오, 2차전지 등 주도주 변화에 따른 업종별 차별화 전략이 필요합니다.",
-    "오늘의투자시사점": "미 증시의 연말 약세와 매크로 불확실성이 상존하므로, 환율 안정화에 따른 외국인 수급 변화를 주시하며 실적 기반의 우량주 위주로 포트폴리오를 재편해야 합니다.",
-    "오늘의한줄": "새해 증시는 코스피 9200선 도전에 대한 기대와 함께 연말 기술주 조정 및 금리 변동성에 대비한 실적 중심의 선별적 접근이 필요합니다."
+    "총평": "새해 첫 주는 CES, 삼성전자 실적 발표 등 대형 이벤트와 미국 고용 지표 발표를 앞두고 있으며, 글로벌 금리 우려와 업종별 차별화 장세가 공존하는 국면입니다.",
+    "국내거시경제": "한국 수출이 1조 달러 신기록을 달성하며 펀더멘털을 증명했으나, 반도체 중심 구조를 넘어선 신산업 육성이 과제로 대두되고 있습니다.",
+    "글로벌경제": "글로벌 증시가 연말 부진한 마감세를 보인 가운데, 미국 국채금리의 5% 부근 유지와 연준 통화정책이 위험 요인으로 작용하고 있습니다.",
+    "증시금리": "새해 첫 주 코스피는 CES, 삼성전자 4분기 실적, 미국 고용 지표 등의 시험대를 통과할 예정이며, 금리 환경 변화에 따른 변동성 확대에 주의가 필요합니다.",
+    "부동산정책": "해당 뉴스 브리프에 직접 언급된 부동산 및 정책 관련 구체적인 내용은 없습니다.",
+    "기업산업": "AI 및 첨단 기술 투자는 긍정적 흐름을 이어가는 반면, 철강과 기계 등 전통 제조업은 수요 부진을 겪으며 업종별 차별화가 심화되고 있습니다.",
+    "오늘의투자시사점": "AI 등 성장 동력을 갖춘 핵심 산업과 실적 기대주에 집중하고, 전통 제조업 및 고금리 리스크에 노출된 섹터는 선별적인 접근이 요구됩니다.",
+    "오늘의한줄": "새해 첫 주 대형 이벤트와 실적 발표를 앞두고 AI와 전통 산업 간의 업종별 차별화 전략이 중요합니다."
   },
   "top_news": [
     {
       "rank": 1,
-      "region": "해외",
-      "classification": "해외",
-      "source": "Google News Global",
-      "title": "2027년 증시 전망: AI, 기업 실적, 인플레이션 그리고 연준에 달렸다",
-      "display_title": "2027년 증시 전망: AI, 기업 실적, 인플레이션 그리고 연준에 달렸다",
-      "original_title": "2027 Stock Market Outlook: It Rests Largely On AI, Earnings, Inflation — And Of Course, The Fed - Investor's Business Daily",
-      "summary": [
-        "2027년 글로벌 증시는 AI와 기업 실적이 주요 동력이 될 전망입니다.",
-        "인플레이션 추이와 연준의 금리 정책이 시장 변동성을 좌우할 것입니다.",
-        "매크로 불확실성 속에서 실적 기반의 선별적 투자 접근이 요구됩니다."
-      ],
-      "summary_text": "2027년 글로벌 증시는 AI와 기업 실적이 주요 동력이 될 전망입니다. 인플레이션 추이와 연준의 금리 정책이 시장 변동성을 좌우할 것입니다. 매크로 불확실성 속에서 실적 기반의 선별적 투자 접근이 요구됩니다.",
-      "description": "인베스터스 비즈니스 다일리가 2027년 주식 시장의 향방을 결정할 핵심 변수로 인공지능(AI), 기업 실적, 인플레이션 및 연방준비제도(Fed)의 통화정책을 꼽았습니다.",
-      "category": "증시·금리",
-      "importance": 9,
-      "market_impact": "중립",
-      "related_sector": "증권·IT",
-      "related_stocks": [
-        "네이버",
-        "카카오",
-        "삼성전자"
-      ],
-      "investment_view": "관심",
-      "investment_reason": "글로벌 증시의 연간 방향성을 가늠할 핵심 거시 변수들을 점검할 수 있기 때문입니다.",
-      "key_signal": "연준의 금리 경로와 주요 빅테크 기업의 AI 관련 실적 발표를 주시해야 합니다.",
-      "keywords": [
-        "2027년전망",
-        "연준",
-        "인플레이션",
-        "AI",
-        "기업실적"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVpuOGR6V3BsUmlOOUFVaVpjMGFtd0V6aE1lbVFRN213WVBRUFpjUDYzdUkyeDMzcEFmczdqLUE5QU1VUnVlZDZKeHF6MGM4R05DVEhwZnk2aGZpck9BNzltZzJXcWYxcGF4SlU2NWF1Nkg5NWE0X3ZnTVlEX0lSNWZEMXBPUTVGcWQySll0Sk45UzRVVjB5clJ0bw?oc=5",
-      "published": "2027-01-01 06:22",
-      "quality": {
-        "title_status": "번역완료",
-        "summary_status": "AI요약",
-        "analysis_status": "ai"
-      }
-    },
-    {
-      "rank": 2,
       "region": "국내",
       "classification": "국내",
       "source": "Google News Korea",
-      "title": "[새해 증시 대전망①] 코스피, 다시 9000피 갈까… NH證 목표치 9200 제시",
-      "display_title": "[새해 증시 대전망①] 코스피, 다시 9000피 갈까… NH證 목표치 9200 제시",
-      "original_title": "[새해 증시 대전망①] 코스피, 다시 9000피 갈까…NH證 목표치 9200 - 뉴시안",
+      "title": "새해 첫 주 코스피, 장비 허가·CES·삼성 4분기 실적·미국 고용 등 4대 시험대 통과 주목",
+      "display_title": "새해 첫 주 코스피, 장비 허가·CES·삼성 4분기 실적·미국 고용 등 4대 시험대 통과 주목",
+      "original_title": "[다음 주 증시 전망] '수출 1조 달러' 신기록 확인…새해 첫 주 코스피, 장비 허가·CES·삼성 4Q·美 고용 4개 시험대 - 톱뉴스",
       "summary": [
-        "NH투자증권이 2027년 코스피 목표치로 9200선을 제시하며 강세장을 전망했습니다.",
-        "기업 실적 호조와 정책적 모멘텀이 지수 상승을 뒷받침할 것으로 예상됩니다.",
-        "국내 증시의 밸류에이션 재평가 기대감이 유효한 시점입니다."
+        "한국 수출이 1조 달러 신기록을 달성하며 펀더멘털을 증명했습니다.",
+        "새해 첫 주는 CES, 삼성전자 실적 발표 등 대형 이벤트가 집중되어 있습니다.",
+        "미국 고용 지표와 국내 정책 변수들이 증시 방향성을 결정할 것입니다."
       ],
-      "summary_text": "NH투자증권이 2027년 코스피 목표치로 9200선을 제시하며 강세장을 전망했습니다. 기업 실적 호조와 정책적 모멘텀이 지수 상승을 뒷받침할 것으로 예상됩니다. 국내 증시의 밸류에이션 재평가 기대감이 유효한 시점입니다.",
-      "description": "뉴시안은 NH투자증권이 2027년 새해 코스피 전망치 상단으로 9200선을 제시하며 지수의 추가 상승 여력에 대한 기대감을 내비쳤다고 보도했습니다.",
+      "summary_text": "한국 수출이 1조 달러 신기록을 달성하며 펀더멘털을 증명했습니다. 새해 첫 주는 CES, 삼성전자 실적 발표 등 대형 이벤트가 집중되어 있습니다. 미국 고용 지표와 국내 정책 변수들이 증시 방향성을 결정할 것입니다.",
+      "description": "수출 1조 달러 신기록을 확인한 가운데, 새해 첫 주 코스피는 대형 이벤트와 경제 지표 발표를 앞두고 있습니다.",
       "category": "증시·금리",
       "importance": 9,
       "market_impact": "긍정",
-      "related_sector": "증권·대형주",
+      "related_sector": "종합",
       "related_stocks": [
         "삼성전자",
-        "현대차"
+        "SK하이닉스"
       ],
       "investment_view": "관심",
-      "investment_reason": "증권사의 낙관적 전망은 투자 심리에 긍정적 영향을 미치며 대형주 중심의 수급을 견인할 수 있습니다.",
-      "key_signal": "외국인 및 기관의 수급 유입 강도와 코스피 지지선 테스트를 확인해야 합니다.",
+      "investment_reason": "새해 증시 방향성을 가를 주요 이벤트가 집중되어 있어 철저한 모니터링이 필요합니다.",
+      "key_signal": "CES 개막 및 주요 기업 실적 가이던스",
       "keywords": [
-        "코스피전망",
-        "NH투자증권",
-        "목표주가",
-        "증시대전망",
-        "대형주"
+        "코스피",
+        "CES",
+        "삼성전자",
+        "미국고용"
       ],
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jaXJvbm82QVV6NEVablZzNmc4Z3l5c1AwSmExOFBFOVNyaGpkNDNzTk1zam1JTmY2SjlMdHNoNnVuQlZiQ0RYb3NtS1ZocHVRR1FjX1JCWmpnY01ZYVVScm1fRUZIUkxmamJOZA?oc=5",
-      "published": "2027-01-01 06:45",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRTmxiN0N0aTJoUTJuU1JfNVRXelhzQ0xyRU0tSktwd0xrb0dZbWwxNFVsWHRhVXVOSFFTeVdud1BPbEUtenZ4d3ZWTzZ3SjVkNnpwMjhHM2NoZUNQMDFGTkdHLWlWRVFFbjBuTmY1TQ?oc=5",
+      "published": "2027-01-02 08:58",
       "quality": {
         "title_status": "원문한국어",
         "summary_status": "AI요약",
@@ -107,43 +64,82 @@
       }
     },
     {
-      "rank": 3,
+      "rank": 2,
       "region": "해외",
       "classification": "해외",
       "source": "Google News Global",
-      "title": "격동의 2026년 마감: 시장 하락, 유가 급등, 국채 금리 상승",
-      "display_title": "격동의 2026년 마감: 시장 하락, 유가 급등, 국채 금리 상승",
-      "original_title": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026 - Boston Herald",
+      "title": "AI·연준 정책·5% 국채금리, 나스닥과 다우 선물 위협하는 3대 리스크",
+      "display_title": "AI·연준 정책·5% 국채금리, 나스닥과 다우 선물 위협하는 3대 리스크",
+      "original_title": "AI, Fed And 5% Treasury Yield: Three Risks Putting Nasdaq, Dow Futures On Edge Ahead Of Wednesday’s Rate Decision - Stocktwits",
       "summary": [
-        "2026년 금융시장은 인플레이션과 금리 불안으로 격동적인 한 해를 보냈습니다.",
-        "마지막 거래일에도 자산시장 전반에 걸쳐 국채 금리 상승과 위험자산 회피가 나타났습니다.",
-        "채권 금리 움직임이 주식 시장 밸류에이션에 지속적인 영향을 미칠 것입니다."
+        "미국 국채금리가 5% 부근에서 움직이며 증시에 부담을 주고 있습니다.",
+        "연준의 통화정책 결정과 AI 관련 밸류에이션 우려가 상존합니다.",
+        "성장주 중심의 변동성이 확대될 수 있어 주의가 요구됩니다."
       ],
-      "summary_text": "2026년 금융시장은 인플레이션과 금리 불안으로 격동적인 한 해를 보냈습니다. 마지막 거래일에도 자산시장 전반에 걸쳐 국채 금리 상승과 위험자산 회피가 나타났습니다. 채권 금리 움직임이 주식 시장 밸류에이션에 지속적인 영향을 미칠 것입니다.",
-      "description": "보스턴 헤럴드는 다사다난했던 2026년의 마지막 날 증시 하락, 원유 가격 폭등, 미 국채 금리 상승세가 동시에 나타났다고 보도했습니다.",
+      "summary_text": "미국 국채금리가 5% 부근에서 움직이며 증시에 부담을 주고 있습니다. 연준의 통화정책 결정과 AI 관련 밸류에이션 우려가 상존합니다. 성장주 중심의 변동성이 확대될 수 있어 주의가 요구됩니다.",
+      "description": "금리 결정과 국채금리 상승, AI 산업의 불확실성이 미국 선물 시장에 부담으로 작용하고 있습니다.",
       "category": "증시·금리",
       "importance": 8,
       "market_impact": "부정",
-      "related_sector": "채권·금융",
+      "related_sector": "미국 증시",
       "related_stocks": [
-        "SK이노베이션",
-        "S-Oil",
-        "한국전력"
+        "네이버",
+        "카카오",
+        "삼성전자"
       ],
       "investment_view": "주의",
-      "investment_reason": "국채 금리 상승은 주식 시장의 할인율을 높여 밸류에이션 부담을 가중시키기 때문입니다.",
-      "key_signal": "미 국채 10년물 금리의 변동 폭과 안전자산 선호 심리를 체크해야 합니다.",
+      "investment_reason": "고금리 환경과 기술주 리스크가 맞물려 증시 하방 압력을 높이고 있습니다.",
+      "key_signal": "미국 국채 10년물 금리 추이",
       "keywords": [
+        "연준",
         "국채금리",
-        "유가상승",
-        "금융시장결산",
-        "변동성",
-        "금리인상"
+        "AI",
+        "나스닥"
       ],
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tNEVmV1JjODZ3cHh6VUVXUlB4dWJUN2RBZGFPSzhvYVdsV2d1QTV6RklrcEVOUEVGcmxTdGJuRXJTUkttSHBvX0FuSi0zUDYwVEJTVHBMM1hxaWl0V1AxeEFOTi1OdVo5VDJmLVczbXpKVkt0RG55ZkRmV2tuQQ?oc=5",
-      "published": "2027-01-01 08:29",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdXU4d05DbW0takxQVlBJNkVjRHRHYk04MlNRUnBNbm1CVnRVZlFNU2lLb0NFblp5SUFSbzhIT3FXOHJOQTNUVGhnbnc3MHhPUkgwQ3g3aTBnYm9wcjF4VU9pbkhlamxBQlRCdWxqR2MyOXNmdGNVTjJhT0VwY1FRUlRJZ3M3Tl9ZZzloOVpKMWJBT2piWHc5MHF4eWRxUDFVdzZvN25hWnRyeFFJdE9EdFBkd3dfWEtlZmZSSmRYMVczQUcwdWVHamVRMklONExKOTU2V0hwVkVnYzFhdlpsVDJXck1CYUxkQWVXcmhhTzEyTG13eGpRbjhKdw?oc=5",
+      "published": "2027-01-02 01:46",
       "quality": {
         "title_status": "번역완료",
+        "summary_status": "AI요약",
+        "analysis_status": "ai"
+      }
+    },
+    {
+      "rank": 3,
+      "region": "국내",
+      "classification": "국내",
+      "source": "Google News Korea",
+      "title": "2027년 증시 성패는 금리와 AI 투자 성과가 가른다",
+      "display_title": "2027년 증시 성패는 금리와 AI 투자 성과가 가른다",
+      "original_title": "2027년 증시, 금리와 AI 투자 성과가 가른다 - 재경일보",
+      "summary": [
+        "2027년 증시는 금리 인하 속도와 AI 기술의 수익화 여부가 핵심 변수입니다.",
+        "AI 분야에서 실질적인 성과를 내는 기업과 그렇지 못한 기업의 차별화가 심화될 것입니다.",
+        "금리 환경 변화에 따른 섹터별 순환매 대응이 중요합니다."
+      ],
+      "summary_text": "2027년 증시는 금리 인하 속도와 AI 기술의 수익화 여부가 핵심 변수입니다. AI 분야에서 실질적인 성과를 내는 기업과 그렇지 못한 기업의 차별화가 심화될 것입니다. 금리 환경 변화에 따른 섹터별 순환매 대응이 중요합니다.",
+      "description": "올해 증시의 향방을 결정할 핵심 변수로 금리 경로와 인공지능(AI) 투자 실적이 꼽힙니다.",
+      "category": "증시·금리",
+      "importance": 8,
+      "market_impact": "중립",
+      "related_sector": "IT·기술",
+      "related_stocks": [
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "investment_view": "관심",
+      "investment_reason": "시장 주도주인 AI와 금리 민감주의 트렌드를 정확히 파악해야 승률을 높일 수 있습니다.",
+      "key_signal": "주요 빅테크 기업의 AI 투자 효율성 지표",
+      "keywords": [
+        "2027년증시",
+        "금리",
+        "AI투자",
+        "실적차별화"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PXy1CVW9QdXpXTE1fVWV1NFUzMnU0MXVQcHVlWHQwU0NQQXAxQXV4Ulc0U3ZHMDNRVFRKR2Fwb1dxU01lVmRRMElVMA?oc=5",
+      "published": "2027-01-02 06:07",
+      "quality": {
+        "title_status": "원문한국어",
         "summary_status": "AI요약",
         "analysis_status": "ai"
       }
@@ -153,36 +149,35 @@
       "region": "국내",
       "classification": "국내",
       "source": "Google News Korea",
-      "title": "[2027 증시 전망] 반도체 독주 이어질까… 새해 눈여겨볼 유망 업종은",
-      "display_title": "[2027 증시 전망] 반도체 독주 이어질까… 새해 눈여겨볼 유망 업종은",
-      "original_title": "[2027 증시 전망] 반도체 독주 이어질까…새해 눈여겨볼 유망 업종은 - 굿모닝경제",
+      "title": "AI 투자는 '맑음', 기계·철강은 '흐림'… 업종별 희비 엇갈려",
+      "display_title": "AI 투자는 '맑음', 기계·철강은 '흐림'… 업종별 희비 엇갈려",
+      "original_title": "AI 투자에 반도체 ‘맑음’, 기계·철강 등은 ‘흐림’ - 산업일보",
       "summary": [
-        "2027년 국내 증시에서도 반도체 업황의 실적 개선세가 핵심 화두입니다.",
-        "반도체 외에도 인공지능(AI), 바이오, 2차전지 등 주도주 변화에 관심이 쏠립니다.",
-        "새해 포트폴리오 구성을 위한 업종별 차별화 전략이 필요합니다."
+        "AI 및 첨단 기술 관련 산업은 호조를 이어가고 있습니다.",
+        "반면 철강, 기계 등 전통 제조업은 수요 부진으로 어려움을 겪고 있습니다.",
+        "업종별 펀더멘털 차이에 따른 명확한 종목 선별 전략이 필요합니다."
       ],
-      "summary_text": "2027년 국내 증시에서도 반도체 업황의 실적 개선세가 핵심 화두입니다. 반도체 외에도 인공지능(AI), 바이오, 2차전지 등 주도주 변화에 관심이 쏠립니다. 새해 포트폴리오 구성을 위한 업종별 차별화 전략이 필요합니다.",
-      "description": "굿모닝경제는 2027년 국내 증시에서 반도체 섹터의 독주가 지속될지 여부와 함께 새롭게 주목받을 유망 업종들을 분석했습니다.",
+      "summary_text": "AI 및 첨단 기술 관련 산업은 호조를 이어가고 있습니다. 반면 철강, 기계 등 전통 제조업은 수요 부진으로 어려움을 겪고 있습니다. 업종별 펀더멘털 차이에 따른 명확한 종목 선별 전략이 필요합니다.",
+      "description": "산업별로 AI 관련 투자는 활황을 보이는 반면, 전통 제조업인 기계와 철강은 부진을 면치 못하고 있습니다.",
       "category": "기업·산업",
       "importance": 8,
-      "market_impact": "긍정",
-      "related_sector": "반도체·IT",
+      "market_impact": "중립",
+      "related_sector": "철강·기계·반도체",
       "related_stocks": [
-        "삼성전자",
-        "SK하이닉스"
+        "POSCO홀딩스",
+        "현대제철"
       ],
-      "investment_view": "관심",
-      "investment_reason": "국내 증시 시가총액 상위를 차지하는 반도체 및 주도 업종의 향방이 지수 전체를 결정하기 때문입니다.",
-      "key_signal": "메모리 반도체 가격 반등 속도 및 수출 데이터 개선 여부를 확인해야 합니다.",
+      "investment_view": "주의",
+      "investment_reason": "전통 제조업의 실적 둔화 우려가 큰 만큼 해당 섹터는 보수적인 접근이 필요합니다.",
+      "key_signal": "철강 및 기계 부문 수출입 데이터",
       "keywords": [
-        "반도체",
-        "2027년증시",
-        "유망업종",
-        "주도주",
-        "실적개선"
+        "AI투자",
+        "철강",
+        "기계",
+        "업종양극화"
       ],
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54ZGNvUm5lM2otMDlSbmRSLWxVaXlfNENCQmhYNURrRmowSm0yYWtQMmJTS1ludFo3V2NXLThncEQtTlowY2NFZnpRU3dBSXBiczdTdVdpS2VBRkNzSWsxU3VTMGFLX2NQQ0JVNA?oc=5",
-      "published": "2027-01-01 07:00",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9lRzhnSnpHUGM5b2ZKbTZncHNkLVh6aG1BcEdvQ2dtWHVQMmt6UVdQc0ZFUDl1MGlLaVlPT0NkSUVGNUVt?oc=5",
+      "published": "2027-01-02 09:02",
       "quality": {
         "title_status": "원문한국어",
         "summary_status": "AI요약",
@@ -191,83 +186,80 @@
     },
     {
       "rank": 5,
-      "region": "국내",
-      "classification": "국내",
-      "source": "Google News Korea",
-      "title": "원화 강세 이어질까… 금융지주 회장들 환율 1300원대 전망",
-      "display_title": "원화 강세 이어질까… 금융지주 회장들 환율 1300원대 전망",
-      "original_title": "원화 강세 이어질까…금융지주 회장들 환율 1300원대 전망 - 재경일보",
+      "region": "해외",
+      "classification": "해외",
+      "source": "Google News Global",
+      "title": "글로벌 증시, 201x년 이후 최악의 연말 마지막 거래일 마감",
+      "display_title": "글로벌 증시, 201x년 이후 최악의 연말 마지막 거래일 마감",
+      "original_title": "Stocks close out year with worst final trading day since 201... - New Hampshire Union Leader",
       "summary": [
-        "국내 금융지주 수장들이 2027년 원/달러 환율이 1300원대를 기록할 것으로 내다봤습니다.",
-        "환율 안정화는 외국인 투자자들의 국내 증시 유입에 우호적인 환경을 제공합니다.",
-        "환율 하락(원화 강세)에 따른 수혜 업종과 수출주 간의 희비가 엇갈릴 수 있습니다."
+        "글로벌 증시가 연말 마지막 거래일에서 큰 부진을 겪었습니다.",
+        "시장 참여자들의 리스크 회피 심리가 연말 매도세로 이어졌습니다.",
+        "새해 초반 글로벌 증시의 변동성 확대 가능성에 대비해야 합니다."
       ],
-      "summary_text": "국내 금융지주 수장들이 2027년 원/달러 환율이 1300원대를 기록할 것으로 내다봤습니다. 환율 안정화는 외국인 투자자들의 국내 증시 유입에 우호적인 환경을 제공합니다. 환율 하락(원화 강세)에 따른 수혜 업종과 수출주 간의 희비가 엇갈릴 수 있습니다.",
-      "description": "재경일보는 주요 금융지주 회장들이 새해 원/달러 환율이 1300원대에서 안정세를 보이며 완만한 원화 강세 기조가 이어질 것으로 전망했다고 전했습니다.",
+      "summary_text": "글로벌 증시가 연말 마지막 거래일에서 큰 부진을 겪었습니다. 시장 참여자들의 리스크 회피 심리가 연말 매도세로 이어졌습니다. 새해 초반 글로벌 증시의 변동성 확대 가능성에 대비해야 합니다.",
+      "description": "글로벌 증시가 연말 마지막 거래일에 부진한 흐름을 보이며 불안정한 장세로 한 해를 마무리했습니다.",
       "category": "증시·금리",
-      "importance": 8,
-      "market_impact": "긍정",
-      "related_sector": "금융·환율",
+      "importance": 7,
+      "market_impact": "부정",
+      "related_sector": "글로벌 증시",
       "related_stocks": [
-        "KB금융",
-        "신한지주"
+        "미래에셋증권",
+        "한국금융지주",
+        "NH투자증권"
       ],
-      "investment_view": "관심",
-      "investment_reason": "환율 안정이 외국인 수급 개선으로 이어져 국내 증시 전반에 긍정적인 모멘텀을 주기 때문입니다.",
-      "key_signal": "원/달러 환율의 1300원선 안착 여부 및 외국인 순매수 추이를 점검해야 합니다.",
+      "investment_view": "주의",
+      "investment_reason": "연말 부진한 마무리가 새해 초반 투자 심리에 악영향을 줄 수 있습니다.",
+      "key_signal": "해외 증시의 연초 반등 여부 확인",
       "keywords": [
-        "원화강세",
-        "환율전망",
-        "금융지주",
-        "외국인수급",
-        "원달러환율"
+        "글로벌증시",
+        "연말마감",
+        "매도세"
       ],
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9YZ0lUajBDZm5oQVhJVFV0VEFMNzl3RHV4enZqRlFZRXNwQm1sRThha0c3eVFZbjdTa1QwRTJ6Uk9JZkk0VTk0clpzbw?oc=5",
-      "published": "2027-01-01 06:30",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMHByUXpscWMzOGRsZjZOQzNkT1Atc0lGVjM0Z0FpVWZUbFM5VXljaWRFZFJ5dG1UT3VkMjJva3VaZkp4X0JOZjAxcWxyR0pWaUNUZmNjVjduU1hXOUlvQnJ5ZlFoRlB3UDNYdTFkSGNIT0NQSkRyM1hTRjQ5UG8yazBqSTlEN0FwQ3ZXQjlmbWNDVnNSU3ZWcTE3ZXpzbjlGVVlpaDhhNHRCMDNMdG12OTlzMm51ODJa?oc=5",
+      "published": "2027-01-02 09:02",
       "quality": {
-        "title_status": "원문한국어",
+        "title_status": "번역완료",
         "summary_status": "AI요약",
         "analysis_status": "ai"
       }
     },
     {
       "rank": 6,
-      "region": "해외",
-      "classification": "해외",
-      "source": "Google News Global",
-      "title": "기술주 하락과 유가 급등 속 미 증시, 2026년 마지막 거래일 4일 연속 하락 마감",
-      "display_title": "기술주 하락과 유가 급등 속 미 증시, 2026년 마지막 거래일 4일 연속 하락 마감",
-      "original_title": "US stock market ends 2026 with fourth straight loss as tech shares slide, oil prices jump - The Financial Express",
+      "region": "국내",
+      "classification": "국내",
+      "source": "Google News Korea",
+      "title": "반도체 다음 단계로… 4만 달러 시대 맞아 미래 먹거리 육성 시급",
+      "display_title": "반도체 다음 단계로… 4만 달러 시대 맞아 미래 먹거리 육성 시급",
+      "original_title": "[4만달러 시대②]반도체 다음 단계로…미래 먹거리 키워야 - PRESS9",
       "summary": [
-        "미 증시가 2026년 마지막 날 기술주 부진과 유가 상승으로 하락 마감했습니다.",
-        "한 해의 마무리가 약세로 끝나면서 연초 투자 심리에 부담으로 작용할 수 있습니다.",
-        "에너지 가격 변동성과 기술주 조정 압력을 동시에 모니터링해야 합니다."
+        "한국 경제가 선진국 반열 진입을 위해 새로운 성장 동력을 찾아야 합니다.",
+        "반도체 산업 중심의 구조에서 벗어나 다각화된 산업 육성이 필수적입니다.",
+        "정부 정책과 연계된 신산업 관련 기업들의 중장기 성장이 기대됩니다."
       ],
-      "summary_text": "미 증시가 2026년 마지막 날 기술주 부진과 유가 상승으로 하락 마감했습니다. 한 해의 마무리가 약세로 끝나면서 연초 투자 심리에 부담으로 작용할 수 있습니다. 에너지 가격 변동성과 기술주 조정 압력을 동시에 모니터링해야 합니다.",
-      "description": "파이낸셜 익스프레스에 따르면 2026년 미국 증시는 기술주 약세와 유가 급등의 영향으로 4거래일 연속 하락하며 한 해를 마감했습니다.",
-      "category": "글로벌 경제",
+      "summary_text": "한국 경제가 선진국 반열 진입을 위해 새로운 성장 동력을 찾아야 합니다. 반도체 산업 중심의 구조에서 벗어나 다각화된 산업 육성이 필수적입니다. 정부 정책과 연계된 신산업 관련 기업들의 중장기 성장이 기대됩니다.",
+      "description": "한국 경제가 4만 달러 시대를 준비하며 반도체 의존도를 낮추고 새로운 미래 성장 동력을 확보해야 한다는 지적이 나옵니다.",
+      "category": "기업·산업",
       "importance": 7,
-      "market_impact": "부정",
-      "related_sector": "기술주·에너지",
+      "market_impact": "긍정",
+      "related_sector": "신성장산업",
       "related_stocks": [
-        "SK이노베이션",
-        "S-Oil",
-        "한국전력"
+        "삼성전자",
+        "SK하이닉스"
       ],
-      "investment_view": "주의",
-      "investment_reason": "연말 차익실현 및 기술주 조세 매물 출회 가능성을 확인하고 연초 반등 여부를 확인해야 합니다.",
-      "key_signal": "뉴욕증시 기술주의 단기 바닥 확인 및 유가 추이를 점검해야 합니다.",
+      "investment_view": "관심",
+      "investment_reason": "정부 정책과 맞물려 새롭게 부각되는 미래 먹거리 관련 섹터에 주목할 필요가 있습니다.",
+      "key_signal": "정부의 신산업 육성 예산 집행 방향",
       "keywords": [
-        "미국증시",
-        "기술주",
-        "유가급등",
-        "연말마감",
-        "증시조정"
+        "4만달러시대",
+        "미래먹거리",
+        "반도체",
+        "산업구조"
       ],
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNcS1USmJKbVlabmJXSl9QSERUeUlySmZKUElpb0pnYmI2V29LTHdCV0lScTk3aWV2V1BDem1tbEpkTFhnbElmZ3c1ODlEM05nSjlEaVBzQmVjVXJNZzdzYm8wT3JyZ1plMlhRdGhFY3k5dVRnY3lNY2t5aEFWZUZMQm1CR1h2Mlkwb0drRTRya0gzZ0lrWmpXNXVwWHkxQXJLdkhjWlowS3lIemdrdFhXVXhuS3hqa0NXM0M4cnN1di1LVVpNbl9xSmJCY1JTUlFLVkE3UktvcW5Kd1hIVmh4SGptTHV0aTMzOWlsdWlsV2M3Y1RhVFHSAfwBQVVfeXFMUE5WZmdXN3oxQ3BlaUpuT0otRWU5d1psNklZQWQ2X19SOGNWSU1hOVFkdUd0WFZjak9nVXNsVm44OXBCYjlQS0lTdFg2cVdoRXhEYW53VElCa29DOGtJSTRJTFA5SzlxTVBuUnZSNXdKaVZSNlpoam1MM05LVlRJazJEOTJUMlpHV2ZpWGF6Sll3c2JaWE5WQ0s5d1hyeFVHNnVldHZ0cldzWXpCSnZaNEF5amlVaW5wVG9BOHlyVHBMdmlhazBkQVQ2d25CQ2dfMkNEeEZ5VzVSMHMyaTl0NHZ1NFFBZWtHWERzbHF6WXRBTVdPLVp6TUkyQXk5?oc=5",
-      "published": "2027-01-01 09:48",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PbW02WWZkZXlqWVZxc0ZOOHo2SmNhRGJRUG1STDVmd1BSdmZXeGMzM2RyN2VqWUctRXI0X3R1OXlZbHlJWnY4Qk8tclczNTJjMGdsVXMyTGFxWUNjZDFFM0FVYU9XQQ?oc=5",
+      "published": "2027-01-02 09:00",
       "quality": {
-        "title_status": "번역완료",
+        "title_status": "원문한국어",
         "summary_status": "AI요약",
         "analysis_status": "ai"
       }
@@ -278,62 +270,64 @@
       "rank": 1,
       "name": "삼성전자",
       "market": "KOSPI",
-      "sector": "반도체·IT",
+      "sector": "전기전자",
       "opinion": "관심",
-      "reason": "새해 증시 대전망과 반도체 유망 업종 분석에서 지수 견인을 주도할 핵심 종목으로 거론되며 투자 심리에 긍정적 영향을 미치고 있습니다.",
+      "reason": "새해 첫 주 4대 시험대(장비 허가·CES·4분기 실적·미국 고용)와 AI 투자 성과 점검이 예정되어 있어 국내 증시 방향성 확인을 위해 모니터링이 필요합니다.",
       "check_points": [
-        "반도체 업종의 실적 개선 지속 여부",
-        "대형주 중심의 외국인 및 기관 수급 유입 상황"
+        "4분기 잠정 실적 발표 내용",
+        "CES 관련 AI 및 신기술 모멘텀"
       ],
       "related_news_titles": [
-        "[새해 증시 대전망①] 코스피, 다시 9000피 갈까… NH證 목표치 9200 제시",
-        "[2027 증시 전망] 반도체 독주 이어질까… 새해 눈여겨볼 유망 업종은"
+        "새해 첫 주 코스피, 장비 허가·CES·삼성 4분기 실적·미국 고용 등 4대 시험대 통과 주목",
+        "2027년 증시 성패는 금리와 AI 투자 성과가 가른다",
+        "반도체 다음 단계로… 4만 달러 시대 맞아 미래 먹거리 육성 시급"
       ]
     },
     {
       "rank": 2,
-      "name": "현대차",
+      "name": "SK하이닉스",
       "market": "KOSPI",
-      "sector": "자동차·대형주",
+      "sector": "전기전자",
       "opinion": "관심",
-      "reason": "증권사의 낙관적인 증시 전망과 함께 대형주 중심의 수급 견인 효과가 기대되기 때문입니다.",
+      "reason": "AI 투자 수요와 반도체 업황 개선 기대감이 지속되는 가운데, 새해 주요 증시 이벤트와 맞물려 주가 흐름을 주시할 필요가 있습니다.",
       "check_points": [
-        "코스피 대형주 전반의 수급 동향",
-        "글로벌 거시 경제 지표 발표에 따른 주가 변동성"
+        "글로벌 AI 투자 트렌드 및 실적 가시성",
+        "미국 고용 지표 및 매크로 환경 변화"
       ],
       "related_news_titles": [
-        "[새해 증시 대전망①] 코스피, 다시 9000피 갈까… NH證 목표치 9200 제시"
+        "새해 첫 주 코스피, 장비 허가·CES·삼성 4분기 실적·미국 고용 등 4대 시험대 통과 주목",
+        "2027년 증시 성패는 금리와 AI 투자 성과가 가른다",
+        "반도체 다음 단계로… 4만 달러 시대 맞아 미래 먹거리 육성 시급"
       ]
     },
     {
       "rank": 3,
-      "name": "KB금융",
+      "name": "네이버",
       "market": "KOSPI",
-      "sector": "금융",
-      "opinion": "관심",
-      "reason": "원화 강세 및 환율 안정 전망이 외국인 수급 개선으로 이어져 금융 업종에 긍정적인 모멘텀을 제공할 수 있습니다.",
+      "sector": "서비스업",
+      "opinion": "주의",
+      "reason": "고금리 환경 지속과 미국 국채금리 변동성 확대가 기술주 전반에 하방 압력으로 작용할 수 있어 보수적인 접근이 요구됩니다.",
       "check_points": [
-        "원/달러 환율 1300원대 안착 여부",
-        "외국인 투자자의 금융주 순매수세 지속 여부"
+        "미국 국채 금리 5% 인근 추이",
+        "성장주 및 빅테크 수급 동향"
       ],
       "related_news_titles": [
-        "원화 강세 이어질까… 금융지주 회장들 환율 1300원대 전망"
+        "AI·연준 정책·5% 국채금리, 나스닥과 다우 선물 위협하는 3대 리스크"
       ]
     },
     {
       "rank": 4,
-      "name": "SK이노베이션",
+      "name": "POSCO홀딩스",
       "market": "KOSPI",
-      "sector": "에너지",
+      "sector": "철강금속",
       "opinion": "주의",
-      "reason": "유가 급등 및 국채 금리 상승, 글로벌 기술주 하락 등 비우호적인 거시 경제 환경으로 인해 단기 변동성 확대가 예상되기 때문입니다.",
+      "reason": "전통 제조업 및 기계·철강 업종의 실적 둔화 우려가 제기되고 있어 관련 종목에 대한 신중한 대응이 필요합니다.",
       "check_points": [
-        "국제 유가 변동성 및 원자재 가격 추이",
-        "국채 금리 상승에 따른 밸류에이션 부담 영향"
+        "전방 산업 수요 회복 여부",
+        "업종별 실적 둔화 우려 완화 시점"
       ],
       "related_news_titles": [
-        "격동의 2026년 마감: 시장 하락, 유가 급등, 국채 금리 상승",
-        "기술주 하락과 유가 급등 속 미 증시, 2026년 마지막 거래일 4일 연속 하락 마감"
+        "AI 투자는 '맑음', 기계·철강은 '흐림'… 업종별 희비 엇갈려"
       ]
     }
   ],
